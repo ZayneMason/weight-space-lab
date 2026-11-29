@@ -1080,6 +1080,38 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_width_32_more_evidence(self):
+        """#93: the fixed repair on 38 fresh seeds at width 32 puts 37 under the line, 25 exact."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/width-32-more"
+        check = json.loads((folder / "check.json").read_text())
+        self.assertEqual((check["width"], check["seeds"]), (32, list(range(212, 250))))
+        self.assertEqual((check["repair65"]["under_0.01%"], check["repair65"]["exact"]), (28, 15))
+        self.assertEqual((check["pick"]["under_0.01%"], check["pick"]["exact"]), (37, 25))
+        self.assertEqual((check["result"]["under_0.01%"], check["result"]["exact"]), (37, 25))
+        self.assertEqual(check["result"]["over_line"], {"224": 0.000211})
+        self.assertEqual(check["result_vs_pick"]["gained_exact"], [213, 232, 234])
+        self.assertEqual(check["result_vs_pick"]["lost_exact"], [216, 239, 246])
+        self.assertEqual(check["result_vs_gated_line"]["closer"], [])
+        self.assertEqual(check["result_vs_gated_line"]["further"], [])
+        self.assertEqual(check["keep_one"], [219, 220, 225, 226, 228, 231, 242, 244, 249])
+        self.assertEqual(check["triples_fitted"], {"keep-one": 343449, "keep-two": 13862})
+        self.assertEqual(check["labels_asked"], {"duel": 2229, "line": 224})
+        self.assertAlmostEqual(sum(check["core_hours"].values()), 98.9, delta=0.05)
+        self.assertAlmostEqual(check["core_hours"]["keep_one_search"], 37.65, delta=0.01)
+        rows = {r["seed"]: r for r in json.loads((folder / "width-32-more.json").read_text())}
+        self.assertEqual(len(rows), 38)
+        short = sorted(s for s, r in rows.items() if r["every_winner"][1] < 3)
+        self.assertEqual(len(short), 13)
+        unreachable = sorted(s for s in short if not rows[s]["true_perfect"])
+        self.assertEqual(unreachable, [215, 224, 230])
+        self.assertEqual([rows[s]["pick"]["faults_found"] for s in unreachable], [1, 0, 1])
+        for s in check["keep_one"]:
+            self.assertEqual(rows[s]["searched"], 38161)
+            self.assertLess(check["per_case"][str(s)]["pick"][0], 1e-4)
+        self.assertEqual(sum(check["per_case"][str(s)]["pick"][1] == 3 for s in check["keep_one"]), 7)
+        self.assertEqual(sum(r["every_winner"][0] < 1e-4 for r in rows.values()), 37)
+
     def test_width_32_repair_evidence(self):
         """#92: #90's fixed repair at width 32 puts all 12 of #60's seeds under the line, 9 exact."""
         import json

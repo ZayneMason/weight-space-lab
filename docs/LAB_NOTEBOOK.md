@@ -8,6 +8,25 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-11-29 — Roadmap #93: run the fixed repair on 38 more fresh seeds at width 32
+
+Ran `width_32.py` unchanged on 38 fresh seeds (212 to 249) at H = 32, so that with #92 there are 50, as in #90.
+Details in [WIDTH_32_MORE.md](../experiments/locate-repair/WIDTH_32_MORE.md).
+
+**Measured.** 37 of 38 under 0.01% and 25 exact, median 0.0010%; #65's own repair alone has 28 and 15. With #92's
+12: 49 of 50 under and 34 exact (68%), against #90's 50 and 36 (72%) at H = 16. The one over the line is 224 at
+0.0211%, whose pick finds none of the three broken weights. Of the 13 short of exact, 10 are ties the duel loses with
+the true triple among the candidates, 2 (215, 230) are picks with one broken weight that the keep-two search cannot
+reach, and 1 is 224. The keep-one search ran on 9 cases (#92 had none), fitted 38,161 triples each and took 37.7 of
+the 98.9 core-hours, yet moved no case across the line or to exact; 7 of its 9 picks were already exact. The line step
+on any flat winner gives the same 38 networks as #90's gated order. 2.6 core-hours a case, 4.2 times #90's.
+
+**Interpretation.** The fixed order carries to width 32 at an exact rate within noise of H = 16. The keep-one search
+is the cost to cut (inferred: at H = 32 its gate fires mostly on label noise, not on a missing broken weight); #94
+tests a cheaper keep-one step on the 9 cases.
+
+---
+
 ## 2026-11-28 — Roadmap #92: run the fixed repair at width 32
 
 Ran #90's order, fixed in advance, on #60's 12 seeds (200 to 211) at H = 32, with the line step on any flat winner

@@ -1756,6 +1756,23 @@ keep-two search cannot repair, and the cost of each stage.
 
 **Cost.** CPU, about 50 core-hours (1.3 a case in #92), almost all of it #65's and #71's label stages.
 
+**Status (November 29): done on seeds 212 to 249, see [WIDTH_32_MORE.md](../experiments/locate-repair/WIDTH_32_MORE.md).** 37 of 38 under 0.01% and 25 exact (with #92, 49 of 50 and 34 exact, 68%, against #90's 50 and 36 at H = 16). 224 ends over the line at 0.0211%, its pick with no broken weight. Of the 13 short of exact, 10 are duel ties with the true triple among the candidates and 2 are picks with one broken weight. The keep-one search ran on 9 cases and took 37.7 of the 98.9 core-hours without moving any case across the line or to exact. A cheaper keep-one step moved to #94.
+
+## 94. Make the keep-one search cheap at width 32
+
+*Added November 29 after #93.*
+
+In #93 the keep-one search ran on 9 of 38 cases at H = 32, fitted 38,161 triples each (2.8 to 4.9 hours on one core)
+and took 37.7 of 98.9 core-hours, yet no case crossed the line or reached exact because of it; 7 of the 9 picks were
+already exact and only 242 and 249 gained a broken weight. Replay the 9 cases from their saved first parts with three
+cheaper versions, chosen before running: (a) the keep-two search in place of the keep-one search; (b) the keep-one
+search on only the 2,000 pairs whose fit loss is lowest after one fitting step; (c) the keep-one search only
+when the pick is over the line. Report each version's result on all 9 against #93's, under the line and exact, and its
+core-hours. Adopt the cheapest that loses no case under the line and no exact, and check it on whichever of #90's H = 16
+cases ran the keep-one search.
+
+**Cost.** CPU, about 5 core-hours; the first parts are saved, so only the searches and duels rerun.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
