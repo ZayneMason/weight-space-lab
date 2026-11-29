@@ -1080,6 +1080,36 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_cheap_keep_one_evidence(self):
+        """#94: screening the keep-one search keeps every gated case at a tenth of the CPU; keep-two fails 744."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/cheap-keep-one"
+        check = json.loads((folder / "check.json").read_text())
+        self.assertEqual(check["seeds"], [219, 220, 225, 226, 228, 231, 242, 244, 249])
+        self.assertEqual((check["coarse_points"], check["top"]), (7, 2000))
+        for arm, exact in (("keep-one (#93)", 7), ("keep-two", 7), ("screened", 8), ("none", 7)):
+            self.assertEqual((check[arm]["under_0.01%"], check[arm]["exact"]), (9, exact))
+        self.assertEqual(check["same_network_as_keep_one"]["keep-two"], [219, 220, 225, 226, 228, 231, 244, 249])
+        self.assertEqual(check["vs_keep_one"]["screened"]["gained_exact"], [242])
+        self.assertEqual(check["vs_keep_one"]["screened"]["further"], [228])
+        self.assertEqual(check["vs_keep_one"]["none"]["further"], [225, 228, 242, 244, 249])
+        self.assertEqual(sorted(v["true_rank"] for v in check["screen"].values()),
+                         [5, 27, 57, 75, 99, 1066, 2579, 3083, 3944])
+        self.assertEqual(sum(check["perfect_within"]["2000"]), 19)
+        self.assertEqual(sum(check["perfect_total"]), 62)
+        hours = check["core_hours"]
+        self.assertAlmostEqual(hours["keep-one (#93)"] / hours["screened"], 10.7, delta=0.05)
+        h16 = check["width_16"]
+        self.assertEqual(h16["pick (#90)"]["744"], [0.000125, 1])
+        self.assertEqual(h16["keep-two"]["744"], [0.000125, 1])
+        self.assertEqual(h16["none"]["744"], [0.000125, 1])
+        self.assertEqual(h16["screened"]["744"], [0.0, 3])
+        self.assertEqual({s: h16["screened"][s] for s in ("709", "724")},
+                         {s: h16["keep-one (#90)"][s] for s in ("709", "724")})
+        self.assertAlmostEqual(h16["keep-one (#90)_core_hours"] / h16["screened_core_hours"], 3.9, delta=0.05)
+        for arm in ("keep-two", "screened", "none", "h16-keep-two", "h16-screened", "h16-none"):
+            self.assertEqual(len(list((folder / arm).glob("case-*.repair.json"))), 3 if arm.startswith("h16") else 9)
+
     def test_width_32_more_evidence(self):
         """#93: the fixed repair on 38 fresh seeds at width 32 puts 37 under the line, 25 exact."""
         import json

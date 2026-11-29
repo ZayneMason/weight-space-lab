@@ -8,6 +8,27 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-11-29 — Roadmap #94: make the keep-one search cheap at width 32
+
+Replayed #93's 9 keep-one cases from their saved first parts with three cheaper searches, chosen in advance: the
+keep-two search instead, the keep-one search on only the 2,000 triples a coarse 7-point grid ranks best, and no search.
+Checked all three on #90's three keep-one cases at H = 16. Details in
+[CHEAP_KEEP_ONE.md](../experiments/locate-repair/CHEAP_KEEP_ONE.md).
+
+**Measured.** At H = 32 all three keep the 9 under 0.01% with no exact lost. The keep-two search gives #93's result on
+every case (identical edits on 7) for 0.62 core-hours against 37.7; the screened search gains 242 exact and loses
+228's small gain (0.0001% back to 0.0007%) for 3.53. At H = 16, #90's 744 has a pick over the line (0.0125%, one
+broken weight): the keep-two search and no search leave it there, while the screened search fixes it exactly. The
+coarse fit ranks the true triple between 5th and 3,944th of 38,161 at H = 32 and 70th to 368th of 9,481 at H = 16.
+The roadmap's gate "keep-one only where the pick is over the line" needs the true disagreement, which the repair
+cannot see, so it was not run; all 12 gated picks miss exactly one label.
+
+**Interpretation.** The keep-one search matters only for picks that are far off, and the repair cannot tell which
+those are, so it stays; screening it to 2,000 triples keeps every case here at 10.7 times less CPU at H = 32 and is
+adopted. #95 runs the whole repair with the screen on fresh seeds at H = 32.
+
+---
+
 ## 2026-11-29 — Roadmap #93: run the fixed repair on 38 more fresh seeds at width 32
 
 Ran `width_32.py` unchanged on 38 fresh seeds (212 to 249) at H = 32, so that with #92 there are 50, as in #90.

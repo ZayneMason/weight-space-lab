@@ -1773,6 +1773,20 @@ cases ran the keep-one search.
 
 **Cost.** CPU, about 5 core-hours; the first parts are saved, so only the searches and duels rerun.
 
+**Status (November 29): done, see [CHEAP_KEEP_ONE.md](../experiments/locate-repair/CHEAP_KEEP_ONE.md); the screened search is adopted.** At H = 32 all three versions keep the 9 under the line with no exact lost; the keep-two search matches #93 on all 9 for 0.62 core-hours (against 37.7), the screened search gains 242 exact for 3.53. At H = 16, #90's 744 (pick over the line) is fixed only by the screened search; the keep-two search and no search leave it at 0.0125%. Version (c) gates on the true disagreement, which the repair cannot see, so it was not run. 5.0 core-hours. A run of the whole repair with the screen moved to #95.
+
+## 95. Run the repair with the screened keep-one search on 50 fresh seeds at width 32
+
+*Added November 29 after #94.*
+
+#94 adopted the screened keep-one search (the 2,000 triples a coarse 7-point grid ranks best, refitted in full) on 12
+gated cases. Run `width_32.py`'s order with that one change, fixed in advance, on 50 seeds nothing has been run on at
+H = 32 (250 to 299). Report under the line and exact against #93's 50 at H = 32 and #90's 50 at H = 16, how many cases
+are gated and how many of those the screen changes, and the cost of each stage.
+
+**Cost.** CPU, about 85 core-hours (1.7 a case if the gate fires as often as in #93), almost all of it #65's and #71's
+label stages.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
