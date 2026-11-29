@@ -240,3 +240,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [TIE_BREAK.md](TIE_BREAK.md) (roadmap #91) asks labels where the duel's tied refits split, on a fresh pool: most ties never split, exact does not rise (35 of 50 fresh, 159 of 200), and the tie-break is not adopted.
 
 [WIDTH_32_REPAIR.md](WIDTH_32_REPAIR.md) (roadmap #92) runs #90's fixed repair on #60's 12 seeds at width 32: all 12 end under 0.01% and 9 exact, against #60's 8 and 5, at 2.1 times #90's cost a case; the misses are two duel ties and one pick with a single broken weight that the keep-two search cannot reach.
+
+[WIDTH_32_MORE.md](WIDTH_32_MORE.md) (roadmap #93) runs the same repair on 38 fresh seeds at width 32: 37 under 0.01% and 25 exact, so 49 of 50 and 34 exact with #92 against #90's 50 and 36 at width 16; the keep-one search took 38% of the CPU and changed no case across the line or to exact.

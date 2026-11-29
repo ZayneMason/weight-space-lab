@@ -33,7 +33,8 @@ import perfect_fit as pfit
 from wide_compare import EVIDENCE
 
 WIDTH = 32
-OUT = EVIDENCE / "width-32-repair"
+NAME = "width-32-repair"
+OUT = EVIDENCE / NAME
 SEEDS = tuple(range(200, 212))
 LINE = k.LINE
 _corrupt = ev.t3.corrupt
@@ -96,7 +97,7 @@ def main():
     if a.score:
         rows, result = score(a.score)
         OUT.mkdir(parents=True, exist_ok=True)
-        (OUT / "width-32-repair.json").write_text(json.dumps([rows[s] for s in result["seeds"]]) + "\n")
+        (OUT / f"{NAME}.json").write_text(json.dumps([rows[s] for s in result["seeds"]]) + "\n")
         (OUT / "check.json").write_text(json.dumps(result, indent=1) + "\n")
         print(json.dumps({key: v for key, v in result.items() if key not in ("per_case", "seeds")}, indent=1))
         return
