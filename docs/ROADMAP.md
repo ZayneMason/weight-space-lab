@@ -1787,6 +1787,21 @@ are gated and how many of those the screen changes, and the cost of each stage.
 **Cost.** CPU, about 85 core-hours (1.7 a case if the gate fires as often as in #93), almost all of it #65's and #71's
 label stages.
 
+**Status (November 30): done, see [WIDTH_32_SCREENED.md](../experiments/locate-repair/WIDTH_32_SCREENED.md).** 49 of 50 under 0.01% and 31 exact (62%), against #92 and #93's 49 and 34 and #90's 50 and 36; over all 100 seeds at H = 32, 98 under and 65 exact. The gate fired on 6 cases; the screened search rescued both picks over the line among them (257, 287) to exact, and dropped the true triple on 252 and 256, both already under the line. 281 ends over at 0.0224%. 16 of 19 short of exact are duel ties. 104.2 core-hours (2.08 a case), 95.0 of them the first part. A cheaper first part moved to #96.
+
+## 96. Find where the first part's hours go at width 32, and cut them
+
+*Added November 30 after #95.*
+
+In #95 the first part took 95.0 of 104.2 core-hours: 47.1 for #65's stage and 47.9 for #71's, median 0.83 a case but
+5.6 to 7.0 on four of the 16 cases that run three #65 stages. The search, duel and line step together are 0.18 a case.
+From #95's saved stages, time each step of #65's and #71's stages on the slowest 16 cases, then replay those cases with
+one cheaper version of the costliest step, chosen before running, and the rest of the order unchanged. Report how many
+picks and results change, under the line and exact, against #95's, and the core-hours saved; adopt it only if no case
+leaves the line and no exact is lost.
+
+**Cost.** CPU, about 20 to 40 core-hours; the timing pass reads saved stages, and only the replayed step reruns.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
