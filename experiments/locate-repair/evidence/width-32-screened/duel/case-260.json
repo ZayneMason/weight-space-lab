@@ -1,0 +1,1 @@
+{"seed": 260, "candidates": 4, "rounds": [], "asked": 0, "correct": {"pick": 0, "t0": 0, "t1": 0, "t2": 0}, "winner": "pick", "result": [8e-06, 3], "before": [8e-06, 3], "true_index": "t0", "edits": [["hidden_weight", 51, -0.12979328632354736], ["weight", 13, -0.07033875584602356], ["weight", 17, 0.23191095888614655]], "seconds": 2.0}

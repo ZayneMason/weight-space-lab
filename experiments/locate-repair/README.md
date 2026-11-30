@@ -244,3 +244,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [WIDTH_32_MORE.md](WIDTH_32_MORE.md) (roadmap #93) runs the same repair on 38 fresh seeds at width 32: 37 under 0.01% and 25 exact, so 49 of 50 and 34 exact with #92 against #90's 50 and 36 at width 16; the keep-one search took 38% of the CPU and changed no case across the line or to exact.
 
 [CHEAP_KEEP_ONE.md](CHEAP_KEEP_ONE.md) (roadmap #94) replays the 9 keep-one cases of width 32 and #90's 3 at width 16 with cheaper searches: only screening the keep-one search to the 2,000 triples a coarse grid ranks best keeps every case (and fixes #90's 744 exactly), at 10.7 times less CPU at width 32; it is adopted.
+
+[WIDTH_32_SCREENED.md](WIDTH_32_SCREENED.md) (roadmap #95) runs the repair with that screened search on 50 fresh seeds at width 32: 49 under 0.01% and 31 exact, against 49 and 34 with the full search, at 2.08 core-hours a case against 2.60; the screened search still rescues both picks over the line it meets, and the first part is now 91% of the cost.

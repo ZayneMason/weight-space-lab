@@ -8,6 +8,27 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-11-30 — Roadmap #95: the repair with the screened keep-one search on 50 fresh seeds at width 32
+
+Ran `width_32.py`'s fixed order with #94's one change (the keep-one search fits only the 2,000 triples a coarse grid
+ranks best) on seeds 250 to 299, which nothing had been run on at H = 32. Details in
+[WIDTH_32_SCREENED.md](../experiments/locate-repair/WIDTH_32_SCREENED.md).
+
+**Measured.** 49 of 50 end under 0.01% and 31 exact (62%), against 49 and 34 (68%) for #92 and #93's 50 with the full
+keep-one search, and #90's 50 and 36 at H = 16. Over all 100 seeds at H = 32: 98 under the line, 65 exact. The pick
+leaves 4 over; the screened keep-one search rescues the two worst, 257 (0.0406%, one broken weight) and 287 (0.0258%),
+both to exact. The gate fired on 6 cases; the screen kept the true triple on 4 (ranks 19 to 510) and dropped it on 252
+(already exact) and 256 (stays under the line). 281 ends over at 0.0224%: its true triple is in the keep-two list but
+does not fit every label. 16 of the 19 short of exact are duel ties with the true triple among the candidates. 104.2
+core-hours, 2.08 a case against 2.60 in #93; the first part is 91% of it, split evenly between #65's and #71's stages.
+
+**Interpretation.** The screen holds on fresh seeds: same count under the line, an exact rate within noise, and the
+two picks far over the line still rescued, at a tenth of the search's cost. What stops exact is now almost only ties
+among perfect fits, and what costs is the first part, whose slowest cases are the ones running three #65 stages. #96
+looks for a cheaper first part.
+
+---
+
 ## 2026-11-29 — Roadmap #94: make the keep-one search cheap at width 32
 
 Replayed #93's 9 keep-one cases from their saved first parts with three cheaper searches, chosen in advance: the

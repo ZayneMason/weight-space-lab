@@ -1080,6 +1080,42 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_width_32_screened_evidence(self):
+        """#95: the repair with the screened keep-one search on 50 fresh seeds at width 32: 49 under the line, 31 exact."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/width-32-screened"
+        check = json.loads((folder / "check.json").read_text())
+        self.assertEqual((check["width"], check["seeds"]), (32, list(range(250, 300))))
+        self.assertEqual((check["repair65"]["under_0.01%"], check["repair65"]["exact"]), (34, 21))
+        self.assertEqual((check["pick"]["under_0.01%"], check["pick"]["exact"]), (46, 29))
+        self.assertEqual((check["result"]["under_0.01%"], check["result"]["exact"]), (49, 31))
+        self.assertEqual(check["result"]["over_line"], {"281": 0.000224})
+        self.assertEqual(check["result_vs_pick"]["gained"], [257, 266, 287])
+        self.assertEqual(check["result_vs_pick"]["gained_exact"], [257, 284, 287, 289])
+        self.assertEqual(check["result_vs_pick"]["lost_exact"], [276, 295])
+        self.assertEqual(check["result_vs_gated_line"]["closer"], [253])
+        self.assertEqual(check["result_vs_gated_line"]["further"], [255, 273])
+        self.assertEqual(check["keep_one"], [252, 256, 257, 258, 275, 287])
+        self.assertEqual(check["triples_fitted"], {"keep-one": 12000, "keep-two": 21032})
+        self.assertEqual(check["labels_asked"], {"duel": 3261, "line": 256})
+        self.assertAlmostEqual(sum(check["core_hours"].values()), 104.15, delta=0.01)
+        self.assertAlmostEqual(check["core_hours"]["keep_one_search"], 2.29, delta=0.01)
+        rows = {r["seed"]: r for r in json.loads((folder / "width-32-screened.json").read_text())}
+        self.assertEqual(len(rows), 50)
+        short = sorted(s for s, r in rows.items() if r["every_winner"][1] < 3)
+        self.assertEqual(len(short), 19)
+        self.assertEqual(sorted(s for s in short if not rows[s]["true_perfect"]), [256, 281, 283])
+        for s in check["keep_one"]:
+            self.assertEqual(rows[s]["searched"], 2000)
+        self.assertEqual({s: check["per_case"][str(s)]["pick"] for s in (257, 287)},
+                         {257: [0.000406, 1], 287: [0.000258, 2]})
+        self.assertEqual({s: rows[s]["every_winner"] for s in (257, 287)}, {257: [4e-06, 3], 287: [2.5e-05, 3]})
+        self.assertEqual(len(list((folder / "first-part").glob("case-*.json"))), 50)
+        self.assertEqual(len(list((folder / "duel").glob("case-*.json"))), 49)
+        screen = json.loads((folder / "screen.json").read_text())
+        self.assertEqual({s: min(v["true_ranks"]) for s, v in screen.items()},
+                         {"252": 4733, "256": 2909, "257": 391, "258": 435, "275": 510, "287": 19})
+
     def test_cheap_keep_one_evidence(self):
         """#94: screening the keep-one search keeps every gated case at a tenth of the CPU; keep-two fails 744."""
         import json

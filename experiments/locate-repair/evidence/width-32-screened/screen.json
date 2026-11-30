@@ -1,0 +1,62 @@
+{
+ "252": {
+  "true_ranks": [
+   4733,
+   4774,
+   4821,
+   4822
+  ],
+  "searched": 38161,
+  "kept": 2000,
+  "screen_seconds": 412.9
+ },
+ "256": {
+  "true_ranks": [
+   2909,
+   3252
+  ],
+  "searched": 38161,
+  "kept": 2000,
+  "screen_seconds": 393.4
+ },
+ "257": {
+  "true_ranks": [
+   391
+  ],
+  "searched": 38161,
+  "kept": 2000,
+  "screen_seconds": 447.0
+ },
+ "258": {
+  "true_ranks": [
+   435
+  ],
+  "searched": 38161,
+  "kept": 2000,
+  "screen_seconds": 404.5
+ },
+ "275": {
+  "true_ranks": [
+   510,
+   541,
+   652,
+   683
+  ],
+  "searched": 38161,
+  "kept": 2000,
+  "screen_seconds": 419.9
+ },
+ "287": {
+  "true_ranks": [
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "searched": 38161,
+  "kept": 2000,
+  "screen_seconds": 360.7
+ }
+}
