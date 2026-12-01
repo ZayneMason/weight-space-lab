@@ -1857,6 +1857,26 @@ case leaves the line and no exact is lost against #95.
 **Cost.** CPU, about 18 core-hours for the 16 ranks (both starts refined, as in #98) and 35 to 50 for the rerun, if it
 is made.
 
+**Status (December 1): done, the rule failed.** On the 5 cases run, 812 of 1,000 members rank in the first pass's best
+200, but 115 rank past 20,000, so keeping the committee needs a second pass over 87.8% to 99.4% of the triples on four
+cases (21.0% on 258) and saves 6.3% of a build. Every cut from 1,000 triples up keeps #95's first member and both
+winners on all 5 but changes up to 76 members. The run was stopped after 5 cases and no rerun made. 6.78 core-hours.
+See [TWO_PASS.md](../experiments/locate-repair/TWO_PASS.md).
+
+## 100. Rerun #95's repair with a two-pass committee at 2,000 triples
+
+*Added December 1 after #99.*
+
+#99 found no two-pass build keeps #71's committee and saves much, but every cut it tried kept #95's first member and
+both winners while changing up to 76 of the 200 members. Whether those members matter is a question for the repair:
+#68's disagreement labels and the restarts arm use members beyond the first. Rerun the first part and the rest of
+#95's order on #95's 16 three-stage cases with every committee build refining all triples from the current values and
+only the first pass's best 2,000 from the coarse optimum, fixed before running, and record the time saved. Adopt it
+only if no case leaves the line and no exact is lost against #95.
+
+**Cost.** CPU, about 45 to 55 core-hours for the 16 cases (#95's first part was 68.8; the coarse start's refine is a
+third of each committee build).
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

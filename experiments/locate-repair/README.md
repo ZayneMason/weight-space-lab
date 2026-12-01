@@ -252,3 +252,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [COMMITTEE_RANKS.md](COMMITTEE_RANKS.md) (roadmap #97) measures where #95's picks rank in the committee build's coarse order: half in the best 1.4% but the worst at 84.8%, so a cut that keeps every pick refines 85% of the triples; no cut is worth rerunning, and every case #96 lost had a pick beyond 5,000.
 
 [REFINE_STARTS.md](REFINE_STARTS.md) (roadmap #98) refines each committee triple from its two starts separately: the coarse start wins on 55% of members and the current start on 45%, so neither one-start committee matches #95's on any of 9 cases, though the current start alone keeps #95's pick first on all 9.
+
+[TWO_PASS.md](TWO_PASS.md) (roadmap #99) ranks each committee member by its current-values fit alone: 812 of 1,000 sit in the best 200 but 115 past 20,000, so keeping the committee needs a second pass over most of the list and saves 6.3% of a build; every cut keeps #95's pick and winners.
