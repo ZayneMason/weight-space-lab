@@ -1080,6 +1080,25 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_two_pass_evidence(self):
+        """#99: a few members rank far down after the first pass, so a two-pass build saves little."""
+        import json
+        ranks = json.loads((ROOT / "experiments/locate-repair/evidence/two-pass/ranks.json").read_text())
+        self.assertEqual(ranks["seeds"], [250, 251, 252, 257, 258])
+        self.assertEqual(len(ranks["skipped"]), 11)
+        self.assertEqual(ranks["members_ranked_under"], {"200": 812, "1000": 832, "5000": 848, "20000": 885})
+        self.assertEqual(ranks["members_past_half"], 66)
+        self.assertEqual(ranks["smallest_k"]["252"], 98791)
+        self.assertAlmostEqual(ranks["largest_share"], 0.9937, delta=0.0001)
+        self.assertAlmostEqual(ranks["saving_at_smallest_k"], 0.063, delta=0.001)
+        self.assertEqual(ranks["second_pass_same"], ranks["seeds"])
+        for cut in ranks["cuts"].values():
+            self.assertEqual(cut["same_members"], [])
+            self.assertEqual(cut["same_first"], ranks["seeds"])
+            self.assertEqual(cut["winners_kept"], ranks["seeds"])
+        self.assertEqual(ranks["cuts"]["count_1000"]["shared_members_least"], 124)
+        self.assertEqual(ranks["core_hours"], 6.78)
+
     def test_refine_starts_evidence(self):
         """#98: neither refine start alone gives #95's committee, though the current start keeps the pick."""
         import json

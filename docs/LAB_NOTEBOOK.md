@@ -8,6 +8,26 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-01 — Roadmap #99: refine from the coarse optimum only where the first pass ranks a triple high
+
+Rebuilt #71's committee on #95's three-stage cases with both refine starts, recorded where each member of the
+both-starts committee ranks when the triples are ordered by the current-values refine alone, and timed a second pass
+from the coarse optimum over just the triples that keeps the committee. Details in
+[TWO_PASS.md](../experiments/locate-repair/TWO_PASS.md).
+
+**Measured.** On 5 cases, 812 of 1,000 committee members rank in the first pass's best 200 (median 99.5), but 115 rank
+past 20,000 and 66 in the worse half of the list. Keeping the committee needs a second pass over 87.8% to 99.4% of the
+triples on four cases (21.0% on 258), which saves 6.3% of a build against the fifth the rule asked for. Every cut
+tried, down to the best 1,000 triples, keeps #95's first member and both winners on all 5 while changing up to 76
+members. The second pass's fits match the full refine's. The rule failed on the first case, so the run was stopped
+after 5 cases and no rerun was made. 6.78 core-hours.
+
+**Interpretation.** The members the coarse start rescues are triples whose current-values refine ends far down the
+list, so no ranking by the first pass finds them. The committee's top survives any cut, so #100 asks whether the
+repair does: rerun #95's order with a two-pass committee at 2,000 triples.
+
+---
+
 ## 2026-12-01 — Roadmap #98: does one of the refine's two starts always win in the committee build?
 
 Rebuilt #71's committee on #95's three-stage cases, refining each triple from the current values and from the coarse
