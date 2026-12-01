@@ -1,0 +1,1140 @@
+{
+ "seeds": [
+  250,
+  251,
+  252,
+  257,
+  258,
+  259,
+  260,
+  262,
+  265,
+  266,
+  267,
+  277,
+  279,
+  281,
+  284,
+  291
+ ],
+ "calls": 52,
+ "picks": 564,
+ "not_in_list": [],
+ "over_5000": [
+  [
+   250,
+   "65-01"
+  ],
+  [
+   250,
+   "65-2"
+  ],
+  [
+   252,
+   "65-01"
+  ],
+  [
+   252,
+   "65-2"
+  ],
+  [
+   252,
+   "71"
+  ],
+  [
+   257,
+   "65-01"
+  ],
+  [
+   257,
+   "71"
+  ],
+  [
+   257,
+   "bigger"
+  ],
+  [
+   260,
+   "65-2"
+  ],
+  [
+   260,
+   "71"
+  ],
+  [
+   265,
+   "71"
+  ],
+  [
+   266,
+   "65-01"
+  ],
+  [
+   266,
+   "bigger"
+  ],
+  [
+   281,
+   "71"
+  ],
+  [
+   284,
+   "65-01"
+  ]
+ ],
+ "largest_rank": [
+  [
+   257,
+   "bigger",
+   "bigger",
+   109837,
+   182479
+  ],
+  [
+   257,
+   "71",
+   "pick68",
+   84809,
+   116354
+  ],
+  [
+   257,
+   "71",
+   "restarts",
+   84809,
+   116354
+  ],
+  [
+   252,
+   "71",
+   "pick68",
+   56050,
+   112474
+  ],
+  [
+   252,
+   "71",
+   "restarts",
+   56050,
+   112474
+  ],
+  [
+   250,
+   "65-2",
+   "stage2_round0",
+   45186,
+   126947
+  ],
+  [
+   266,
+   "bigger",
+   "bigger",
+   38030,
+   225358
+  ],
+  [
+   250,
+   "65-2",
+   "stage2_round2",
+   35628,
+   126947
+  ],
+  [
+   250,
+   "65-2",
+   "stage2_round1",
+   35624,
+   126947
+  ],
+  [
+   252,
+   "65-01",
+   "stage1_round8",
+   25391,
+   29934
+  ]
+ ],
+ "largest_share": [
+  [
+   252,
+   "65-01",
+   "stage1_round8",
+   25391,
+   0.8482
+  ],
+  [
+   252,
+   "65-01",
+   "stage1_extra_region",
+   25373,
+   0.8476
+  ],
+  [
+   252,
+   "65-01",
+   "stage1_round6",
+   25259,
+   0.8438
+  ],
+  [
+   252,
+   "65-01",
+   "stage1_extra_splits",
+   25241,
+   0.8432
+  ],
+  [
+   252,
+   "65-01",
+   "stage1_round7",
+   25207,
+   0.8421
+  ],
+  [
+   284,
+   "65-01",
+   "stage1_round6",
+   24746,
+   0.8364
+  ],
+  [
+   284,
+   "65-01",
+   "stage1_round7",
+   24745,
+   0.8363
+  ],
+  [
+   250,
+   "65-01",
+   "stage0_round5",
+   22197,
+   0.7595
+  ],
+  [
+   257,
+   "71",
+   "pick68",
+   84809,
+   0.7289
+  ],
+  [
+   257,
+   "71",
+   "restarts",
+   84809,
+   0.7289
+  ]
+ ],
+ "core_hours": 13.64,
+ "per_case": {
+  "250": {
+   "65-01": {
+    "triples": 29225,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 20728,
+     "stage0_round1": 20728,
+     "stage0_round2": 17628,
+     "stage0_round3": 17334,
+     "stage0_round4": 17334,
+     "stage0_round5": 22197,
+     "stage0_round6": 34,
+     "stage0_round7": 34,
+     "stage0_round8": 34,
+     "stage0_extra_splits": 49,
+     "stage0_extra_region": 49,
+     "stage1_round0": 20728,
+     "stage1_round1": 16737,
+     "stage1_round2": 16464,
+     "stage1_round3": 17077,
+     "stage1_round4": 17077,
+     "stage1_round5": 34,
+     "stage1_round6": 17074,
+     "stage1_round7": 17334,
+     "stage1_round8": 13883,
+     "stage1_extra_splits": 13883,
+     "stage1_extra_region": 16691
+    }
+   },
+   "65-2": {
+    "triples": 126947,
+    "ranks": {
+     "true": null,
+     "stage2_round0": 45186,
+     "stage2_round1": 35624,
+     "stage2_round2": 35628,
+     "stage2_round3": 11359,
+     "stage2_round4": 7961,
+     "stage2_round5": 7961,
+     "stage2_round6": 7961,
+     "stage2_round7": 7961,
+     "stage2_round8": 7961,
+     "stage2_extra_splits": 7961,
+     "stage2_extra_region": 7961
+    }
+   },
+   "71": {
+    "triples": 126692,
+    "ranks": {
+     "true": null,
+     "pick68": 1257,
+     "restarts": 1257
+    }
+   },
+   "bigger": {
+    "triples": 231849,
+    "ranks": {
+     "true": 3453,
+     "bigger": 3453
+    }
+   }
+  },
+  "251": {
+   "65-01": {
+    "triples": 28064,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 64,
+     "stage0_round1": 775,
+     "stage0_round2": 774,
+     "stage0_round3": 865,
+     "stage0_round4": 856,
+     "stage0_round5": 855,
+     "stage0_round6": 855,
+     "stage0_round7": 855,
+     "stage0_round8": 855,
+     "stage0_extra_splits": 855,
+     "stage0_extra_region": 866,
+     "stage1_round0": 64,
+     "stage1_round1": 775,
+     "stage1_round2": 774,
+     "stage1_round3": 865,
+     "stage1_round4": 856,
+     "stage1_round5": 855,
+     "stage1_round6": 855,
+     "stage1_round7": 855,
+     "stage1_round8": 855,
+     "stage1_extra_splits": 855,
+     "stage1_extra_region": 866
+    }
+   },
+   "65-2": {
+    "triples": 116637,
+    "ranks": {
+     "true": 576,
+     "stage2_round0": 576,
+     "stage2_round1": 564,
+     "stage2_round2": 576,
+     "stage2_round3": 576,
+     "stage2_round4": 564,
+     "stage2_round5": 564,
+     "stage2_round6": 564,
+     "stage2_round7": 564,
+     "stage2_round8": 564,
+     "stage2_extra_splits": 564,
+     "stage2_extra_region": 564
+    }
+   },
+   "71": {
+    "triples": 116889,
+    "ranks": {
+     "true": 520,
+     "pick68": 511,
+     "restarts": 511
+    }
+   }
+  },
+  "252": {
+   "65-01": {
+    "triples": 29934,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 13782,
+     "stage0_round1": 13779,
+     "stage0_round2": 11150,
+     "stage0_round3": 8097,
+     "stage0_round4": 8433,
+     "stage0_round5": 8099,
+     "stage0_round6": 8099,
+     "stage0_round7": 8097,
+     "stage0_round8": 8097,
+     "stage0_extra_splits": 8097,
+     "stage0_extra_region": 8097,
+     "stage1_round0": 13782,
+     "stage1_round1": 11161,
+     "stage1_round2": 11146,
+     "stage1_round3": 16517,
+     "stage1_round4": 16635,
+     "stage1_round5": 16405,
+     "stage1_round6": 25259,
+     "stage1_round7": 25207,
+     "stage1_round8": 25391,
+     "stage1_extra_splits": 25241,
+     "stage1_extra_region": 25373
+    }
+   },
+   "65-2": {
+    "triples": 111365,
+    "ranks": {
+     "true": 51330,
+     "stage2_round0": 2873,
+     "stage2_round1": 2873,
+     "stage2_round2": 5050,
+     "stage2_round3": 1650,
+     "stage2_round4": 5502,
+     "stage2_round5": 5216,
+     "stage2_round6": 5502,
+     "stage2_round7": 5216,
+     "stage2_round8": 5502,
+     "stage2_extra_splits": 5216,
+     "stage2_extra_region": 5216
+    }
+   },
+   "71": {
+    "triples": 112474,
+    "ranks": {
+     "true": 55426,
+     "pick68": 56050,
+     "restarts": 56050
+    }
+   }
+  },
+  "257": {
+   "65-01": {
+    "triples": 27328,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 921,
+     "stage0_round1": 921,
+     "stage0_round2": 767,
+     "stage0_round3": 322,
+     "stage0_round4": 205,
+     "stage0_round5": 271,
+     "stage0_round6": 351,
+     "stage0_round7": 767,
+     "stage0_round8": 767,
+     "stage0_extra_splits": 767,
+     "stage0_extra_region": 767,
+     "stage1_round0": 14648,
+     "stage1_round1": 391,
+     "stage1_round2": 391,
+     "stage1_round3": 391,
+     "stage1_round4": 391,
+     "stage1_round5": 391,
+     "stage1_round6": 383,
+     "stage1_round7": 391,
+     "stage1_round8": 391,
+     "stage1_extra_splits": 383,
+     "stage1_extra_region": 383
+    }
+   },
+   "65-2": {
+    "triples": 114011,
+    "ranks": {
+     "true": null,
+     "stage2_round0": 389,
+     "stage2_round1": 823,
+     "stage2_round2": 823,
+     "stage2_round3": 823,
+     "stage2_round4": 823,
+     "stage2_round5": 823,
+     "stage2_round6": 823,
+     "stage2_round7": 823,
+     "stage2_round8": 823,
+     "stage2_extra_splits": 823,
+     "stage2_extra_region": 823
+    }
+   },
+   "71": {
+    "triples": 116354,
+    "ranks": {
+     "true": null,
+     "pick68": 84809,
+     "restarts": 84809
+    }
+   },
+   "bigger": {
+    "triples": 182479,
+    "ranks": {
+     "true": null,
+     "bigger": 109837
+    }
+   }
+  },
+  "258": {
+   "65-01": {
+    "triples": 28434,
+    "ranks": {
+     "true": 8254,
+     "stage0_round0": 43,
+     "stage0_round1": 43,
+     "stage0_round2": 43,
+     "stage0_round3": 138,
+     "stage0_round4": 138,
+     "stage0_round5": 138,
+     "stage0_round6": 86,
+     "stage0_round7": 138,
+     "stage0_round8": 138,
+     "stage0_extra_splits": 138,
+     "stage0_extra_region": 86,
+     "stage1_round0": 1468,
+     "stage1_round1": 1468,
+     "stage1_round2": 18,
+     "stage1_round3": 18,
+     "stage1_round4": 1467,
+     "stage1_round5": 1447,
+     "stage1_round6": 945,
+     "stage1_round7": 1447,
+     "stage1_round8": 1447,
+     "stage1_extra_splits": 945,
+     "stage1_extra_region": 1447
+    }
+   },
+   "65-2": {
+    "triples": 104687,
+    "ranks": {
+     "true": 8645,
+     "stage2_round0": 43,
+     "stage2_round1": 43,
+     "stage2_round2": 43,
+     "stage2_round3": 138,
+     "stage2_round4": 138,
+     "stage2_round5": 138,
+     "stage2_round6": 86,
+     "stage2_round7": 138,
+     "stage2_round8": 138,
+     "stage2_extra_splits": 138,
+     "stage2_extra_region": 86
+    }
+   },
+   "71": {
+    "triples": 105300,
+    "ranks": {
+     "true": 1095,
+     "pick68": 57,
+     "restarts": 57
+    }
+   }
+  },
+  "259": {
+   "65-01": {
+    "triples": 29465,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 29,
+     "stage0_round1": 28,
+     "stage0_round2": 55,
+     "stage0_round3": 29,
+     "stage0_round4": 93,
+     "stage0_round5": 195,
+     "stage0_round6": 195,
+     "stage0_round7": 194,
+     "stage0_round8": 195,
+     "stage0_extra_splits": 191,
+     "stage0_extra_region": 191,
+     "stage1_round0": 29,
+     "stage1_round1": 1649,
+     "stage1_round2": 434,
+     "stage1_round3": 428,
+     "stage1_round4": 465,
+     "stage1_round5": 1684,
+     "stage1_round6": 1688,
+     "stage1_round7": 1701,
+     "stage1_round8": 1268,
+     "stage1_extra_splits": 1268,
+     "stage1_extra_region": 1684
+    }
+   },
+   "65-2": {
+    "triples": 121554,
+    "ranks": {
+     "true": null,
+     "stage2_round0": 29,
+     "stage2_round1": 28,
+     "stage2_round2": 55,
+     "stage2_round3": 29,
+     "stage2_round4": 93,
+     "stage2_round5": 195,
+     "stage2_round6": 195,
+     "stage2_round7": 194,
+     "stage2_round8": 195,
+     "stage2_extra_splits": 191,
+     "stage2_extra_region": 191
+    }
+   },
+   "71": {
+    "triples": 121994,
+    "ranks": {
+     "true": 1019,
+     "pick68": 1019,
+     "restarts": 1019
+    }
+   }
+  },
+  "260": {
+   "65-01": {
+    "triples": 28819,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 397,
+     "stage0_round1": 6,
+     "stage0_round2": 650,
+     "stage0_round3": 650,
+     "stage0_round4": 650,
+     "stage0_round5": 650,
+     "stage0_round6": 650,
+     "stage0_round7": 650,
+     "stage0_round8": 650,
+     "stage0_extra_splits": 650,
+     "stage0_extra_region": 650,
+     "stage1_round0": 397,
+     "stage1_round1": 387,
+     "stage1_round2": 739,
+     "stage1_round3": 397,
+     "stage1_round4": 5,
+     "stage1_round5": 650,
+     "stage1_round6": 650,
+     "stage1_round7": 650,
+     "stage1_round8": 650,
+     "stage1_extra_splits": 650,
+     "stage1_extra_region": 650
+    }
+   },
+   "65-2": {
+    "triples": 99227,
+    "ranks": {
+     "true": 5319,
+     "stage2_round0": 5318,
+     "stage2_round1": 5318,
+     "stage2_round2": 5318,
+     "stage2_round3": 5318,
+     "stage2_round4": 5318,
+     "stage2_round5": 5320,
+     "stage2_round6": 5319,
+     "stage2_round7": 5319,
+     "stage2_round8": 5319,
+     "stage2_extra_splits": 5319,
+     "stage2_extra_region": 5319
+    }
+   },
+   "71": {
+    "triples": 99234,
+    "ranks": {
+     "true": 6145,
+     "pick68": 6144,
+     "restarts": 6144
+    }
+   }
+  },
+  "262": {
+   "65-01": {
+    "triples": 29162,
+    "ranks": {
+     "true": 19408,
+     "stage0_round0": 931,
+     "stage0_round1": 15,
+     "stage0_round2": 15,
+     "stage0_round3": 770,
+     "stage0_round4": 260,
+     "stage0_round5": 260,
+     "stage0_round6": 260,
+     "stage0_round7": 260,
+     "stage0_round8": 256,
+     "stage0_extra_splits": 260,
+     "stage0_extra_region": 256,
+     "stage1_round0": 931,
+     "stage1_round1": 4289,
+     "stage1_round2": 4648,
+     "stage1_round3": 256,
+     "stage1_round4": 373,
+     "stage1_round5": 4662,
+     "stage1_round6": 4718,
+     "stage1_round7": 3800,
+     "stage1_round8": 3801,
+     "stage1_extra_splits": 1335,
+     "stage1_extra_region": 3690
+    }
+   },
+   "65-2": {
+    "triples": 114189,
+    "ranks": {
+     "true": 55491,
+     "stage2_round0": 534,
+     "stage2_round1": 121,
+     "stage2_round2": 486,
+     "stage2_round3": 230,
+     "stage2_round4": 230,
+     "stage2_round5": 230,
+     "stage2_round6": 418,
+     "stage2_round7": 418,
+     "stage2_round8": 418,
+     "stage2_extra_splits": 418,
+     "stage2_extra_region": 418
+    }
+   },
+   "71": {
+    "triples": 113556,
+    "ranks": {
+     "true": 4860,
+     "pick68": 4859,
+     "restarts": 4859
+    }
+   }
+  },
+  "265": {
+   "65-01": {
+    "triples": 29054,
+    "ranks": {
+     "true": 19815,
+     "stage0_round0": 76,
+     "stage0_round1": 106,
+     "stage0_round2": 141,
+     "stage0_round3": 145,
+     "stage0_round4": 133,
+     "stage0_round5": 107,
+     "stage0_round6": 94,
+     "stage0_round7": 107,
+     "stage0_round8": 107,
+     "stage0_extra_splits": 95,
+     "stage0_extra_region": 108,
+     "stage1_round0": 662,
+     "stage1_round1": 664,
+     "stage1_round2": 74,
+     "stage1_round3": 25,
+     "stage1_round4": 134,
+     "stage1_round5": 142,
+     "stage1_round6": 142,
+     "stage1_round7": 138,
+     "stage1_round8": 407,
+     "stage1_extra_splits": 1084,
+     "stage1_extra_region": 573
+    }
+   },
+   "65-2": {
+    "triples": 120177,
+    "ranks": {
+     "true": 23909,
+     "stage2_round0": 97,
+     "stage2_round1": 163,
+     "stage2_round2": 172,
+     "stage2_round3": 95,
+     "stage2_round4": 115,
+     "stage2_round5": 116,
+     "stage2_round6": 132,
+     "stage2_round7": 115,
+     "stage2_round8": 116,
+     "stage2_extra_splits": 116,
+     "stage2_extra_region": 116
+    }
+   },
+   "71": {
+    "triples": 118933,
+    "ranks": {
+     "true": 13086,
+     "pick68": 13085,
+     "restarts": 13085
+    }
+   }
+  },
+  "266": {
+   "65-01": {
+    "triples": 29804,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 8316,
+     "stage0_round1": 8314,
+     "stage0_round2": 8316,
+     "stage0_round3": 1330,
+     "stage0_round4": 0,
+     "stage0_round5": 0,
+     "stage0_round6": 1330,
+     "stage0_round7": 1330,
+     "stage0_round8": 1330,
+     "stage0_extra_splits": 1330,
+     "stage0_extra_region": 1330,
+     "stage1_round0": 8316,
+     "stage1_round1": 5324,
+     "stage1_round2": 5322,
+     "stage1_round3": 1567,
+     "stage1_round4": 13145,
+     "stage1_round5": 8774,
+     "stage1_round6": 8774,
+     "stage1_round7": 8774,
+     "stage1_round8": 8774,
+     "stage1_extra_splits": 2944,
+     "stage1_extra_region": 8748
+    }
+   },
+   "65-2": {
+    "triples": 128479,
+    "ranks": {
+     "true": null,
+     "stage2_round0": 1291,
+     "stage2_round1": 1311,
+     "stage2_round2": 858,
+     "stage2_round3": 623,
+     "stage2_round4": 623,
+     "stage2_round5": 623,
+     "stage2_round6": 623,
+     "stage2_round7": 623,
+     "stage2_round8": 624,
+     "stage2_extra_splits": 624,
+     "stage2_extra_region": 623
+    }
+   },
+   "71": {
+    "triples": 133319,
+    "ranks": {
+     "true": null,
+     "pick68": 556,
+     "restarts": 556
+    }
+   },
+   "bigger": {
+    "triples": 225358,
+    "ranks": {
+     "true": 38030,
+     "bigger": 38030
+    }
+   }
+  },
+  "267": {
+   "65-01": {
+    "triples": 27092,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 102,
+     "stage0_round1": 102,
+     "stage0_round2": 114,
+     "stage0_round3": 5,
+     "stage0_round4": 16,
+     "stage0_round5": 16,
+     "stage0_round6": 53,
+     "stage0_round7": 53,
+     "stage0_round8": 107,
+     "stage0_extra_splits": 53,
+     "stage0_extra_region": 107,
+     "stage1_round0": 950,
+     "stage1_round1": 950,
+     "stage1_round2": 356,
+     "stage1_round3": 871,
+     "stage1_round4": 819,
+     "stage1_round5": 848,
+     "stage1_round6": 1629,
+     "stage1_round7": 1629,
+     "stage1_round8": 1629,
+     "stage1_extra_splits": 342,
+     "stage1_extra_region": 1629
+    }
+   },
+   "65-2": {
+    "triples": 105284,
+    "ranks": {
+     "true": 28589,
+     "stage2_round0": 105,
+     "stage2_round1": 105,
+     "stage2_round2": 117,
+     "stage2_round3": 5,
+     "stage2_round4": 16,
+     "stage2_round5": 16,
+     "stage2_round6": 75,
+     "stage2_round7": 109,
+     "stage2_round8": 53,
+     "stage2_extra_splits": 53,
+     "stage2_extra_region": 53
+    }
+   },
+   "71": {
+    "triples": 105414,
+    "ranks": {
+     "true": 2412,
+     "pick68": 9,
+     "restarts": 9
+    }
+   }
+  },
+  "277": {
+   "65-01": {
+    "triples": 29900,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 314,
+     "stage0_round1": 314,
+     "stage0_round2": 227,
+     "stage0_round3": 287,
+     "stage0_round4": 241,
+     "stage0_round5": 344,
+     "stage0_round6": 338,
+     "stage0_round7": 277,
+     "stage0_round8": 277,
+     "stage0_extra_splits": 277,
+     "stage0_extra_region": 277,
+     "stage1_round0": 1535,
+     "stage1_round1": 63,
+     "stage1_round2": 475,
+     "stage1_round3": 475,
+     "stage1_round4": 1537,
+     "stage1_round5": 1464,
+     "stage1_round6": 1514,
+     "stage1_round7": 1549,
+     "stage1_round8": 1460,
+     "stage1_extra_splits": 1460,
+     "stage1_extra_region": 1460
+    }
+   },
+   "65-2": {
+    "triples": 132215,
+    "ranks": {
+     "true": null,
+     "stage2_round0": 457,
+     "stage2_round1": 379,
+     "stage2_round2": 130,
+     "stage2_round3": 102,
+     "stage2_round4": 413,
+     "stage2_round5": 102,
+     "stage2_round6": 102,
+     "stage2_round7": 102,
+     "stage2_round8": 420,
+     "stage2_extra_splits": 420,
+     "stage2_extra_region": 420
+    }
+   },
+   "71": {
+    "triples": 133657,
+    "ranks": {
+     "true": 154,
+     "pick68": 154,
+     "restarts": 154
+    }
+   }
+  },
+  "279": {
+   "65-01": {
+    "triples": 29708,
+    "ranks": {
+     "true": 8187,
+     "stage0_round0": 57,
+     "stage0_round1": 55,
+     "stage0_round2": 55,
+     "stage0_round3": 55,
+     "stage0_round4": 523,
+     "stage0_round5": 1,
+     "stage0_round6": 90,
+     "stage0_round7": 86,
+     "stage0_round8": 90,
+     "stage0_extra_splits": 468,
+     "stage0_extra_region": 90,
+     "stage1_round0": 606,
+     "stage1_round1": 606,
+     "stage1_round2": 1523,
+     "stage1_round3": 1523,
+     "stage1_round4": 1417,
+     "stage1_round5": 1573,
+     "stage1_round6": 1162,
+     "stage1_round7": 1566,
+     "stage1_round8": 1125,
+     "stage1_extra_splits": 1338,
+     "stage1_extra_region": 1457
+    }
+   },
+   "65-2": {
+    "triples": 111598,
+    "ranks": {
+     "true": 10774,
+     "stage2_round0": 62,
+     "stage2_round1": 60,
+     "stage2_round2": 60,
+     "stage2_round3": 555,
+     "stage2_round4": 1,
+     "stage2_round5": 2,
+     "stage2_round6": 1,
+     "stage2_round7": 96,
+     "stage2_round8": 77,
+     "stage2_extra_splits": 77,
+     "stage2_extra_region": 77
+    }
+   },
+   "71": {
+    "triples": 123516,
+    "ranks": {
+     "true": 0,
+     "pick68": 0,
+     "restarts": 0
+    }
+   }
+  },
+  "281": {
+   "65-01": {
+    "triples": 27707,
+    "ranks": {
+     "true": 254,
+     "stage0_round0": 10,
+     "stage0_round1": 10,
+     "stage0_round2": 133,
+     "stage0_round3": 133,
+     "stage0_round4": 133,
+     "stage0_round5": 133,
+     "stage0_round6": 163,
+     "stage0_round7": 189,
+     "stage0_round8": 163,
+     "stage0_extra_splits": 187,
+     "stage0_extra_region": 163,
+     "stage1_round0": 965,
+     "stage1_round1": 616,
+     "stage1_round2": 616,
+     "stage1_round3": 966,
+     "stage1_round4": 669,
+     "stage1_round5": 669,
+     "stage1_round6": 669,
+     "stage1_round7": 669,
+     "stage1_round8": 669,
+     "stage1_extra_splits": 669,
+     "stage1_extra_region": 669
+    }
+   },
+   "65-2": {
+    "triples": 110576,
+    "ranks": {
+     "true": 256,
+     "stage2_round0": 10,
+     "stage2_round1": 10,
+     "stage2_round2": 133,
+     "stage2_round3": 133,
+     "stage2_round4": 133,
+     "stage2_round5": 133,
+     "stage2_round6": 163,
+     "stage2_round7": 191,
+     "stage2_round8": 163,
+     "stage2_extra_splits": 189,
+     "stage2_extra_region": 163
+    }
+   },
+   "71": {
+    "triples": 109774,
+    "ranks": {
+     "true": 2458,
+     "pick68": 7758,
+     "restarts": 7758
+    }
+   }
+  },
+  "284": {
+   "65-01": {
+    "triples": 29587,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 1096,
+     "stage0_round1": 247,
+     "stage0_round2": 247,
+     "stage0_round3": 4105,
+     "stage0_round4": 3712,
+     "stage0_round5": 3712,
+     "stage0_round6": 3712,
+     "stage0_round7": 3712,
+     "stage0_round8": 128,
+     "stage0_extra_splits": 1,
+     "stage0_extra_region": 162,
+     "stage1_round0": 1096,
+     "stage1_round1": 5020,
+     "stage1_round2": 265,
+     "stage1_round3": 499,
+     "stage1_round4": 7341,
+     "stage1_round5": 7339,
+     "stage1_round6": 24746,
+     "stage1_round7": 24745,
+     "stage1_round8": 10155,
+     "stage1_extra_splits": 10155,
+     "stage1_extra_region": 7252
+    }
+   },
+   "65-2": {
+    "triples": 134678,
+    "ranks": {
+     "true": null,
+     "stage2_round0": 86,
+     "stage2_round1": 17,
+     "stage2_round2": 17,
+     "stage2_round3": 131,
+     "stage2_round4": 131,
+     "stage2_round5": 131,
+     "stage2_round6": 406,
+     "stage2_round7": 1,
+     "stage2_round8": 406,
+     "stage2_extra_splits": 17,
+     "stage2_extra_region": 406
+    }
+   },
+   "71": {
+    "triples": 134622,
+    "ranks": {
+     "true": null,
+     "pick68": 6,
+     "restarts": 6
+    }
+   },
+   "bigger": {
+    "triples": 241849,
+    "ranks": {
+     "true": 517,
+     "bigger": 37
+    }
+   }
+  },
+  "291": {
+   "65-01": {
+    "triples": 29450,
+    "ranks": {
+     "true": null,
+     "stage0_round0": 3708,
+     "stage0_round1": 3732,
+     "stage0_round2": 3732,
+     "stage0_round3": 3732,
+     "stage0_round4": 3732,
+     "stage0_round5": 3708,
+     "stage0_round6": 3708,
+     "stage0_round7": 3708,
+     "stage0_round8": 3708,
+     "stage0_extra_splits": 3732,
+     "stage0_extra_region": 3708,
+     "stage1_round0": 3708,
+     "stage1_round1": 3732,
+     "stage1_round2": 3732,
+     "stage1_round3": 3732,
+     "stage1_round4": 1351,
+     "stage1_round5": 1346,
+     "stage1_round6": 1345,
+     "stage1_round7": 3708,
+     "stage1_round8": 3732,
+     "stage1_extra_splits": 3708,
+     "stage1_extra_region": 3732
+    }
+   },
+   "65-2": {
+    "triples": 130942,
+    "ranks": {
+     "true": 0,
+     "stage2_round0": 3997,
+     "stage2_round1": 3997,
+     "stage2_round2": 4021,
+     "stage2_round3": 1,
+     "stage2_round4": 1,
+     "stage2_round5": 1,
+     "stage2_round6": 1,
+     "stage2_round7": 0,
+     "stage2_round8": 0,
+     "stage2_extra_splits": 0,
+     "stage2_extra_region": 1
+    }
+   },
+   "71": {
+    "triples": 131043,
+    "ranks": {
+     "true": 0,
+     "pick68": 0,
+     "restarts": 0
+    }
+   }
+  }
+ }
+}

@@ -8,6 +8,23 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-01 — Roadmap #97: where #95's picks rank under the committee build's coarse fit
+
+Reran only the coarse half of every committee build #95 made on its 16 three-stage cases (52 builds) and recorded where
+each triple #95 picked ranks in the coarse order, to set #96's cut from data. Details in
+[COMMITTEE_RANKS.md](../experiments/locate-repair/COMMITTEE_RANKS.md).
+
+**Measured.** All 564 recorded picks are in the coarse list; half rank in the best 1.4%, but the 90th percentile is at
+27% and the worst at 84.8% (252, stage 1); the largest rank is 109,837 (257, the bigger committee). 82% rank inside
+5,000. Every case #96 lost had a pick beyond 5,000, and none of the 8 cases with every pick inside lost. A cut that
+keeps every pick refines 85% of the triples, so the rerun was not made. 13.64 core-hours.
+
+**Interpretation.** The coarse order is no screen for the committee: the fits it needs sit across nearly the whole
+order on some cases. A cheaper build has to make each refine cheaper, not refine fewer. #98 checks whether one of the
+refine's two starts always wins, which would halve the refine.
+
+---
+
 ## 2026-12-01 — Roadmap #96: where the first part's hours go at width 32, and a cheaper committee build
 
 Timed each step of #71's stage on four of #95's cases, then reran the whole first part on #95's 16 three-stage cases

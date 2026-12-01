@@ -1817,6 +1817,25 @@ if no case leaves the line and no exact is lost against #95.
 
 **Cost.** CPU, about 6 core-hours for the ranks (coarse fits only) and 25 to 40 for the rerun, depending on the cut.
 
+**Status (December 1): done, no cut adopted.** All 564 of #95's picks on the 16 cases are in the coarse list, but the
+worst ranks at 84.8% of it and the largest rank is 109,837, so a cut that keeps every pick refines 85% of the triples
+and would save at most about 9% of a build (inferred from #96's timing). The rerun was not made. Every case #96 lost had
+a pick beyond 5,000. 13.64 core-hours. See [COMMITTEE_RANKS.md](../experiments/locate-repair/COMMITTEE_RANKS.md).
+
+## 98. Refine each committee triple from one start, not two
+
+*Added December 1 after #97.*
+
+#97 found that no cut on the coarse order keeps #95's picks and saves much, so a cheaper committee build has to make
+each triple's refine cheaper. The refine starts every triple from two points, the current values and the coarse
+optimum, and keeps the better fit; it is 58% of a build. On #95's 16 three-stage cases, rerun #71's committee build
+from #95's saved inputs and record, for every triple, which start's fit wins, and whether the committee, its order and
+the pick are the same when only one start is used. If one start gives the same committee and pick on all 16, rerun the
+first part and the rest of #95's order with only that start and adopt it only if no case leaves the line and no exact
+is lost against #95.
+
+**Cost.** CPU, about 5 core-hours for the 16 builds and 35 to 45 for the rerun, if it is made.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

@@ -248,3 +248,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [WIDTH_32_SCREENED.md](WIDTH_32_SCREENED.md) (roadmap #95) runs the repair with that screened search on 50 fresh seeds at width 32: 49 under 0.01% and 31 exact, against 49 and 34 with the full search, at 2.08 core-hours a case against 2.60; the screened search still rescues both picks over the line it meets, and the first part is now 91% of the cost.
 
 [FIRST_PART_TIME.md](FIRST_PART_TIME.md) (roadmap #96) finds the committee build is 96% of #71's stage and tries refining only the 5,000 triples a coarse fit ranks best: the first part is 2.87 times cheaper on #95's 16 slowest cases, but 4 cases exact in #95 end over the line, so it is not adopted.
+
+[COMMITTEE_RANKS.md](COMMITTEE_RANKS.md) (roadmap #97) measures where #95's picks rank in the committee build's coarse order: half in the best 1.4% but the worst at 84.8%, so a cut that keeps every pick refines 85% of the triples; no cut is worth rerunning, and every case #96 lost had a pick beyond 5,000.

@@ -1080,6 +1080,20 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_committee_ranks_evidence(self):
+        """#97: #95's picks rank up to 84.8% down the coarse order, so no cut on it is worth rerunning."""
+        import json
+        ranks = json.loads((ROOT / "experiments/locate-repair/evidence/committee-ranks/ranks.json").read_text())
+        self.assertEqual(len(ranks["seeds"]), 16)
+        self.assertEqual((ranks["calls"], ranks["picks"]), (52, 564))
+        self.assertEqual(ranks["not_in_list"], [])
+        self.assertEqual(ranks["largest_rank"][0][:4], [257, "bigger", "bigger", 109837])
+        self.assertEqual(ranks["largest_share"][0][:3], [252, "65-01", "stage1_round8"])
+        self.assertAlmostEqual(ranks["largest_share"][0][4], 0.8482, delta=0.0001)
+        lost = {252, 260, 265, 266}
+        self.assertTrue(lost <= {s for s, _ in ranks["over_5000"]})
+        self.assertEqual(ranks["core_hours"], 13.64)
+
     def test_first_part_time_evidence(self):
         """#96: committee builds are 96% of #71's stage; refining only the best 5,000 loses the line on 4 of 16."""
         import json
