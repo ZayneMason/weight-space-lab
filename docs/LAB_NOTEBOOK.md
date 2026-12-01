@@ -8,6 +8,24 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-01 — Roadmap #96: where the first part's hours go at width 32, and a cheaper committee build
+
+Timed each step of #71's stage on four of #95's cases, then reran the whole first part on #95's 16 three-stage cases
+with one change fixed before running: the committee build refines only the 5,000 triples its coarse fit ranks best.
+Details in [FIRST_PART_TIME.md](../experiments/locate-repair/FIRST_PART_TIME.md).
+
+**Measured.** Committee builds are 96.4% of #71's stage; inside one build, refining every triple from two starts is
+58%, the coarse fit 24% and the joint scores 17%. The cheaper build cuts the first part 2.87 times on the 16 cases
+(23.2 core-hours against 66.5) and the whole repair 2.65 times, but 4 cases that were exact in #95 end over the line
+(252, 260, 265, 266; 260 at 0.51%). Results: 11 under 0.01% and 9 exact, against #95's 15 and 13. 8 of 16 end on the
+same network as #95. Not adopted.
+
+**Interpretation.** The first part's cost is the committee build, so that is where any saving has to come from, but
+a fixed cut on the coarse rank drops fits the committee needs (inferred: ties the coarse grid ranks poorly). #97 sets
+the cut from where #95's committee members actually rank, then reruns.
+
+---
+
 ## 2026-11-30 — Roadmap #95: the repair with the screened keep-one search on 50 fresh seeds at width 32
 
 Ran `width_32.py`'s fixed order with #94's one change (the keep-one search fits only the 2,000 triples a coarse grid

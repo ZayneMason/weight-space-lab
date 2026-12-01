@@ -1080,6 +1080,30 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_first_part_time_evidence(self):
+        """#96: committee builds are 96% of #71's stage; refining only the best 5,000 loses the line on 4 of 16."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence"
+        timing = json.loads((folder / "first-part-time/time.json").read_text())
+        self.assertEqual(timing["seeds"], [257, 258, 277, 299])
+        self.assertAlmostEqual(timing["committee_share"], 0.964, delta=0.001)
+        self.assertTrue(timing["all_same_candidates"])
+        inner = json.loads((folder / "first-part-time/inner-299.json").read_text())["inner"]
+        self.assertGreater(inner["batch_refine"], inner["fit_triple"] + inner["joint_scores"])
+        compare = json.loads((folder / "first-part-screen/compare.json").read_text())
+        self.assertEqual(compare["keep"], 5000)
+        self.assertEqual(len(compare["seeds"]), 16)
+        self.assertEqual((compare["result_95"]["under_0.01%"], compare["result_95"]["exact"]), (15, 13))
+        self.assertEqual((compare["result"]["under_0.01%"], compare["result"]["exact"]), (11, 9))
+        self.assertEqual(compare["result_vs_95"]["lost"], [252, 260, 265, 266])
+        self.assertEqual(compare["result_vs_95"]["lost_exact"], [252, 260, 265, 266])
+        self.assertEqual(compare["result_vs_95"]["gained"], [])
+        self.assertEqual(compare["stages_changed"], [])
+        self.assertEqual(compare["same_result_network"], [251, 258, 259, 262, 267, 277, 279, 284])
+        self.assertEqual((compare["core_hours_first_95"], compare["core_hours_first"], compare["speedup_first"]),
+                         (66.48, 23.18, 2.87))
+        self.assertEqual(len(list((folder / "first-part-screen/first-part").glob("case-*.json"))), 16)
+
     def test_width_32_screened_evidence(self):
         """#95: the repair with the screened keep-one search on 50 fresh seeds at width 32: 49 under the line, 31 exact."""
         import json
