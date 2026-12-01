@@ -8,6 +8,25 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-01 — Roadmap #98: does one of the refine's two starts always win in the committee build?
+
+Rebuilt #71's committee on #95's three-stage cases, refining each triple from the current values and from the coarse
+optimum as two timed batches, and compared the committee from each start alone with #95's. Details in
+[REFINE_STARTS.md](../experiments/locate-repair/REFINE_STARTS.md).
+
+**Measured.** On 9 cases, the coarse start's fit is strictly better on 55.6% of 1,031,426 triples and 55.2% of 1,800
+committee members (47% to 66% per case). Neither one-start committee has #95's 200 members on any case; the current
+start alone shares as few as 118 (257), the coarse start alone as few as 163 (262). The current start alone keeps
+#95's pick first on all 9 (on 250 with a worse fit, 99.18% of the labels against 99.91%); the coarse start alone drops
+it on 252 and 258. The coarse start's refine is 32.9% of a build. The rule had failed on every case, so the run was
+stopped after 9 cases and no rerun was made. 9.86 core-hours.
+
+**Interpretation.** Both starts are needed for the committee, but the pick survives the current start alone. #99 tries
+a two-pass build: refine every triple from the current values, then from the coarse optimum only those the first pass
+ranks near the top.
+
+---
+
 ## 2026-12-01 — Roadmap #97: where #95's picks rank under the committee build's coarse fit
 
 Reran only the coarse half of every committee build #95 made on its 16 three-stage cases (52 builds) and recorded where

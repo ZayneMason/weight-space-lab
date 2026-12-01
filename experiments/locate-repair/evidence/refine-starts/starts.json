@@ -1,0 +1,1138 @@
+{
+ "seeds": [
+  250,
+  251,
+  252,
+  257,
+  258,
+  259,
+  260,
+  262,
+  265
+ ],
+ "skipped": [
+  266,
+  267,
+  277,
+  279,
+  281,
+  284,
+  291
+ ],
+ "size": 200,
+ "pairs_kept": 1000,
+ "members_coarse_better_share": [
+  0.47,
+  0.66
+ ],
+ "shared_members_least": {
+  "current": 118,
+  "coarse": 163
+ },
+ "shared_members_median": {
+  "current": 169.0,
+  "coarse": 187.0
+ },
+ "triples": 1031426,
+ "coarse_better": 573050,
+ "current_better": 452314,
+ "equal": 6062,
+ "members": 1800,
+ "members_coarse_better": 994,
+ "members_current_better": 804,
+ "same_members": {
+  "current": [],
+  "coarse": []
+ },
+ "same_order": {
+  "current": [],
+  "coarse": []
+ },
+ "same_first": {
+  "current": [
+   250,
+   251,
+   252,
+   257,
+   258,
+   259,
+   260,
+   262,
+   265
+  ],
+  "coarse": [
+   250,
+   251,
+   257,
+   259,
+   260,
+   262,
+   265
+  ]
+ },
+ "winners_in_both": [
+  250,
+  251,
+  252,
+  257,
+  258,
+  259,
+  260,
+  262,
+  265
+ ],
+ "winners_kept": {
+  "current": [
+   250,
+   251,
+   252,
+   257,
+   258,
+   259,
+   260,
+   262,
+   265
+  ],
+  "coarse": [
+   250,
+   251,
+   257,
+   259,
+   260,
+   262,
+   265
+  ]
+ },
+ "seconds": {
+  "joint": 1150.6,
+  "coarse": 8732.3,
+  "refine_current": 13922.7,
+  "refine_coarse": 11690.0
+ },
+ "share": {
+  "joint": 0.032,
+  "coarse": 0.246,
+  "refine_current": 0.392,
+  "refine_coarse": 0.329
+ },
+ "core_hours": 9.86,
+ "per_case": {
+  "250": {
+   "seed": 250,
+   "triples": 126692,
+   "labels": 1096,
+   "coarse_better": 68774,
+   "current_better": 56947,
+   "equal": 971,
+   "members_coarse_better": 103,
+   "members_current_better": 96,
+   "same_members": {
+    "current": false,
+    "coarse": false
+   },
+   "same_order": {
+    "current": false,
+    "coarse": false
+   },
+   "same_first": {
+    "current": true,
+    "coarse": true
+   },
+   "shared_members": {
+    "current": 172,
+    "coarse": 177
+   },
+   "top_accuracy": {
+    "both": 0.9990875912408759,
+    "current": 0.9917883211678832,
+    "coarse": 0.9990875912408759
+   },
+   "first": {
+    "both": [
+     [
+      "hidden_weight",
+      6
+     ],
+     [
+      "hidden_weight",
+      48
+     ],
+     [
+      "hidden_weight",
+      57
+     ]
+    ],
+    "current": [
+     [
+      "hidden_weight",
+      6
+     ],
+     [
+      "hidden_weight",
+      48
+     ],
+     [
+      "hidden_weight",
+      57
+     ]
+    ],
+    "coarse": [
+     [
+      "hidden_weight",
+      6
+     ],
+     [
+      "hidden_weight",
+      48
+     ],
+     [
+      "hidden_weight",
+      57
+     ]
+    ]
+   },
+   "winners": {
+    "pick68": {
+     "rank7": 1257,
+     "both": {
+      "in_committee": true,
+      "accuracy": 0.9990875912408759
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 0.9917883211678832
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 0.9990875912408759
+     }
+    },
+    "restarts": {
+     "rank7": 1257,
+     "both": {
+      "in_committee": true,
+      "accuracy": 0.9990875912408759
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 0.9917883211678832
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 0.9990875912408759
+     }
+    }
+   },
+   "seconds": {
+    "joint": 125.1,
+    "coarse": 1027.0,
+    "refine_current": 1813.9,
+    "refine_coarse": 1442.8
+   }
+  },
+  "251": {
+   "seed": 251,
+   "triples": 116889,
+   "labels": 1096,
+   "coarse_better": 60420,
+   "current_better": 55121,
+   "equal": 1348,
+   "members_coarse_better": 94,
+   "members_current_better": 106,
+   "same_members": {
+    "current": false,
+    "coarse": false
+   },
+   "same_order": {
+    "current": false,
+    "coarse": false
+   },
+   "same_first": {
+    "current": true,
+    "coarse": true
+   },
+   "shared_members": {
+    "current": 196,
+    "coarse": 199
+   },
+   "top_accuracy": {
+    "both": 1.0,
+    "current": 1.0,
+    "coarse": 1.0
+   },
+   "first": {
+    "both": [
+     [
+      "hidden_weight",
+      4
+     ],
+     [
+      "hidden_weight",
+      42
+     ],
+     [
+      "weight",
+      18
+     ]
+    ],
+    "current": [
+     [
+      "hidden_weight",
+      4
+     ],
+     [
+      "hidden_weight",
+      42
+     ],
+     [
+      "weight",
+      18
+     ]
+    ],
+    "coarse": [
+     [
+      "hidden_weight",
+      4
+     ],
+     [
+      "hidden_weight",
+      42
+     ],
+     [
+      "weight",
+      18
+     ]
+    ]
+   },
+   "winners": {
+    "pick68": {
+     "rank7": 511,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    },
+    "restarts": {
+     "rank7": 511,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    }
+   },
+   "seconds": {
+    "joint": 120.8,
+    "coarse": 932.6,
+    "refine_current": 1547.8,
+    "refine_coarse": 1280.7
+   }
+  },
+  "252": {
+   "seed": 252,
+   "triples": 112474,
+   "labels": 1096,
+   "coarse_better": 62879,
+   "current_better": 49072,
+   "equal": 523,
+   "members_coarse_better": 112,
+   "members_current_better": 88,
+   "same_members": {
+    "current": false,
+    "coarse": false
+   },
+   "same_order": {
+    "current": false,
+    "coarse": false
+   },
+   "same_first": {
+    "current": true,
+    "coarse": false
+   },
+   "shared_members": {
+    "current": 154,
+    "coarse": 188
+   },
+   "top_accuracy": {
+    "both": 1.0,
+    "current": 1.0,
+    "coarse": 0.9945255474452555
+   },
+   "first": {
+    "both": [
+     [
+      "hidden_weight",
+      42
+     ],
+     [
+      "weight",
+      38
+     ],
+     [
+      "weight",
+      63
+     ]
+    ],
+    "current": [
+     [
+      "hidden_weight",
+      42
+     ],
+     [
+      "weight",
+      38
+     ],
+     [
+      "weight",
+      63
+     ]
+    ],
+    "coarse": [
+     [
+      "hidden_weight",
+      42
+     ],
+     [
+      "weight",
+      31
+     ],
+     [
+      "weight",
+      32
+     ]
+    ]
+   },
+   "winners": {
+    "pick68": {
+     "rank7": 56050,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": false,
+      "accuracy": 0.9571167883211679
+     }
+    },
+    "restarts": {
+     "rank7": 56050,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": false,
+      "accuracy": 0.9571167883211679
+     }
+    }
+   },
+   "seconds": {
+    "joint": 126.0,
+    "coarse": 912.0,
+    "refine_current": 1502.7,
+    "refine_coarse": 1293.1
+   }
+  },
+  "257": {
+   "seed": 257,
+   "triples": 116354,
+   "labels": 1096,
+   "coarse_better": 64016,
+   "current_better": 52049,
+   "equal": 289,
+   "members_coarse_better": 132,
+   "members_current_better": 67,
+   "same_members": {
+    "current": false,
+    "coarse": false
+   },
+   "same_order": {
+    "current": false,
+    "coarse": false
+   },
+   "same_first": {
+    "current": true,
+    "coarse": true
+   },
+   "shared_members": {
+    "current": 118,
+    "coarse": 189
+   },
+   "top_accuracy": {
+    "both": 0.9954379562043796,
+    "current": 0.9954379562043796,
+    "coarse": 0.9954379562043796
+   },
+   "first": {
+    "both": [
+     [
+      "hidden_bias",
+      22
+     ],
+     [
+      "hidden_weight",
+      51
+     ],
+     [
+      "weight",
+      8
+     ]
+    ],
+    "current": [
+     [
+      "hidden_bias",
+      22
+     ],
+     [
+      "hidden_weight",
+      51
+     ],
+     [
+      "weight",
+      8
+     ]
+    ],
+    "coarse": [
+     [
+      "hidden_bias",
+      22
+     ],
+     [
+      "hidden_weight",
+      51
+     ],
+     [
+      "weight",
+      8
+     ]
+    ]
+   },
+   "winners": {
+    "pick68": {
+     "rank7": 84809,
+     "both": {
+      "in_committee": true,
+      "accuracy": 0.9954379562043796
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 0.9954379562043796
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 0.9954379562043796
+     }
+    },
+    "restarts": {
+     "rank7": 84809,
+     "both": {
+      "in_committee": true,
+      "accuracy": 0.9954379562043796
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 0.9954379562043796
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 0.9954379562043796
+     }
+    }
+   },
+   "seconds": {
+    "joint": 125.5,
+    "coarse": 1021.0,
+    "refine_current": 1548.9,
+    "refine_coarse": 1392.7
+   }
+  },
+  "258": {
+   "seed": 258,
+   "triples": 105300,
+   "labels": 1096,
+   "coarse_better": 68873,
+   "current_better": 36147,
+   "equal": 280,
+   "members_coarse_better": 120,
+   "members_current_better": 80,
+   "same_members": {
+    "current": false,
+    "coarse": false
+   },
+   "same_order": {
+    "current": false,
+    "coarse": false
+   },
+   "same_first": {
+    "current": true,
+    "coarse": false
+   },
+   "shared_members": {
+    "current": 172,
+    "coarse": 183
+   },
+   "top_accuracy": {
+    "both": 1.0,
+    "current": 1.0,
+    "coarse": 1.0
+   },
+   "first": {
+    "both": [
+     [
+      "hidden_bias",
+      0
+     ],
+     [
+      "hidden_bias",
+      29
+     ],
+     [
+      "weight",
+      1
+     ]
+    ],
+    "current": [
+     [
+      "hidden_bias",
+      0
+     ],
+     [
+      "hidden_bias",
+      29
+     ],
+     [
+      "weight",
+      1
+     ]
+    ],
+    "coarse": [
+     [
+      "hidden_bias",
+      0
+     ],
+     [
+      "hidden_bias",
+      14
+     ],
+     [
+      "hidden_bias",
+      29
+     ]
+    ]
+   },
+   "winners": {
+    "pick68": {
+     "rank7": 57,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": false,
+      "accuracy": 0.9854014598540146
+     }
+    },
+    "restarts": {
+     "rank7": 57,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": false,
+      "accuracy": 0.9854014598540146
+     }
+    }
+   },
+   "seconds": {
+    "joint": 134.1,
+    "coarse": 945.0,
+    "refine_current": 1200.0,
+    "refine_coarse": 1038.9
+   }
+  },
+  "259": {
+   "seed": 259,
+   "triples": 121994,
+   "labels": 1096,
+   "coarse_better": 66107,
+   "current_better": 55570,
+   "equal": 317,
+   "members_coarse_better": 110,
+   "members_current_better": 90,
+   "same_members": {
+    "current": false,
+    "coarse": false
+   },
+   "same_order": {
+    "current": false,
+    "coarse": false
+   },
+   "same_first": {
+    "current": true,
+    "coarse": true
+   },
+   "shared_members": {
+    "current": 169,
+    "coarse": 191
+   },
+   "top_accuracy": {
+    "both": 1.0,
+    "current": 1.0,
+    "coarse": 1.0
+   },
+   "first": {
+    "both": [
+     [
+      "hidden_weight",
+      0
+     ],
+     [
+      "hidden_weight",
+      11
+     ],
+     [
+      "weight",
+      31
+     ]
+    ],
+    "current": [
+     [
+      "hidden_weight",
+      0
+     ],
+     [
+      "hidden_weight",
+      11
+     ],
+     [
+      "weight",
+      31
+     ]
+    ],
+    "coarse": [
+     [
+      "hidden_weight",
+      0
+     ],
+     [
+      "hidden_weight",
+      11
+     ],
+     [
+      "weight",
+      31
+     ]
+    ]
+   },
+   "winners": {
+    "pick68": {
+     "rank7": 1019,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    },
+    "restarts": {
+     "rank7": 1019,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    }
+   },
+   "seconds": {
+    "joint": 130.5,
+    "coarse": 1014.2,
+    "refine_current": 1816.1,
+    "refine_coarse": 1427.2
+   }
+  },
+  "260": {
+   "seed": 260,
+   "triples": 99234,
+   "labels": 1096,
+   "coarse_better": 51814,
+   "current_better": 46572,
+   "equal": 848,
+   "members_coarse_better": 105,
+   "members_current_better": 95,
+   "same_members": {
+    "current": false,
+    "coarse": false
+   },
+   "same_order": {
+    "current": false,
+    "coarse": false
+   },
+   "same_first": {
+    "current": true,
+    "coarse": true
+   },
+   "shared_members": {
+    "current": 180,
+    "coarse": 187
+   },
+   "top_accuracy": {
+    "both": 1.0,
+    "current": 1.0,
+    "coarse": 1.0
+   },
+   "first": {
+    "both": [
+     [
+      "hidden_weight",
+      51
+     ],
+     [
+      "weight",
+      13
+     ],
+     [
+      "weight",
+      17
+     ]
+    ],
+    "current": [
+     [
+      "hidden_weight",
+      51
+     ],
+     [
+      "weight",
+      13
+     ],
+     [
+      "weight",
+      17
+     ]
+    ],
+    "coarse": [
+     [
+      "hidden_weight",
+      51
+     ],
+     [
+      "weight",
+      13
+     ],
+     [
+      "weight",
+      17
+     ]
+    ]
+   },
+   "winners": {
+    "pick68": {
+     "rank7": 6144,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    },
+    "restarts": {
+     "rank7": 6144,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    }
+   },
+   "seconds": {
+    "joint": 129.9,
+    "coarse": 892.6,
+    "refine_current": 1486.6,
+    "refine_coarse": 1224.3
+   }
+  },
+  "262": {
+   "seed": 262,
+   "triples": 113556,
+   "labels": 1096,
+   "coarse_better": 68580,
+   "current_better": 44743,
+   "equal": 233,
+   "members_coarse_better": 116,
+   "members_current_better": 84,
+   "same_members": {
+    "current": false,
+    "coarse": false
+   },
+   "same_order": {
+    "current": false,
+    "coarse": false
+   },
+   "same_first": {
+    "current": true,
+    "coarse": true
+   },
+   "shared_members": {
+    "current": 141,
+    "coarse": 163
+   },
+   "top_accuracy": {
+    "both": 1.0,
+    "current": 1.0,
+    "coarse": 1.0
+   },
+   "first": {
+    "both": [
+     [
+      "hidden_weight",
+      7
+     ],
+     [
+      "hidden_weight",
+      23
+     ],
+     [
+      "weight",
+      27
+     ]
+    ],
+    "current": [
+     [
+      "hidden_weight",
+      7
+     ],
+     [
+      "hidden_weight",
+      23
+     ],
+     [
+      "weight",
+      27
+     ]
+    ],
+    "coarse": [
+     [
+      "hidden_weight",
+      7
+     ],
+     [
+      "hidden_weight",
+      23
+     ],
+     [
+      "weight",
+      27
+     ]
+    ]
+   },
+   "winners": {
+    "pick68": {
+     "rank7": 4859,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    },
+    "restarts": {
+     "rank7": 4859,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    }
+   },
+   "seconds": {
+    "joint": 128.4,
+    "coarse": 1030.7,
+    "refine_current": 1390.7,
+    "refine_coarse": 1159.3
+   }
+  },
+  "265": {
+   "seed": 265,
+   "triples": 118933,
+   "labels": 1096,
+   "coarse_better": 61587,
+   "current_better": 56093,
+   "equal": 1253,
+   "members_coarse_better": 102,
+   "members_current_better": 98,
+   "same_members": {
+    "current": false,
+    "coarse": false
+   },
+   "same_order": {
+    "current": false,
+    "coarse": false
+   },
+   "same_first": {
+    "current": true,
+    "coarse": true
+   },
+   "shared_members": {
+    "current": 161,
+    "coarse": 177
+   },
+   "top_accuracy": {
+    "both": 1.0,
+    "current": 1.0,
+    "coarse": 1.0
+   },
+   "first": {
+    "both": [
+     [
+      "hidden_weight",
+      20
+     ],
+     [
+      "weight",
+      13
+     ],
+     [
+      "weight",
+      28
+     ]
+    ],
+    "current": [
+     [
+      "hidden_weight",
+      20
+     ],
+     [
+      "weight",
+      13
+     ],
+     [
+      "weight",
+      28
+     ]
+    ],
+    "coarse": [
+     [
+      "hidden_weight",
+      20
+     ],
+     [
+      "weight",
+      13
+     ],
+     [
+      "weight",
+      28
+     ]
+    ]
+   },
+   "winners": {
+    "pick68": {
+     "rank7": 13085,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    },
+    "restarts": {
+     "rank7": 13085,
+     "both": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "current": {
+      "in_committee": true,
+      "accuracy": 1.0
+     },
+     "coarse": {
+      "in_committee": true,
+      "accuracy": 1.0
+     }
+    }
+   },
+   "seconds": {
+    "joint": 130.3,
+    "coarse": 957.2,
+    "refine_current": 1616.0,
+    "refine_coarse": 1431.0
+   }
+  }
+ }
+}
