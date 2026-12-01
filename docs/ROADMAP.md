@@ -1836,6 +1836,27 @@ is lost against #95.
 
 **Cost.** CPU, about 5 core-hours for the 16 builds and 35 to 45 for the rerun, if it is made.
 
+**Status (December 1): done, the rule failed.** On the 9 cases run, the coarse start wins on 55% of committee members
+and the current start on 45%; neither one-start committee has #95's members on any case (the current start alone
+shares as few as 118 of 200). The current start alone keeps #95's pick first on all 9; the coarse start alone loses it
+on 252 and 258. The run was stopped after 9 cases and no rerun made. 9.86 core-hours. See
+[REFINE_STARTS.md](../experiments/locate-repair/REFINE_STARTS.md).
+
+## 99. Refine from the coarse optimum only where the current-values refine ranks a triple high
+
+*Added December 1 after #98.*
+
+#98 found both starts are needed: each wins on about half of the committee's members. The coarse start's refine is a
+third of a build. A two-pass build would refine every triple from the current values, then refine from the coarse
+optimum only the triples the first pass ranks in its best K, and keep the better fit. Rebuild #71's committee on #95's
+16 three-stage cases, record where each member of the both-starts committee ranks after the first pass, and set K, as
+a count or a share, to the smallest that keeps every member on every case, fixed before rerunning. If K saves at least
+a fifth of a build, rerun the first part and the rest of #95's order with the two-pass build and adopt it only if no
+case leaves the line and no exact is lost against #95.
+
+**Cost.** CPU, about 18 core-hours for the 16 ranks (both starts refined, as in #98) and 35 to 50 for the rerun, if it
+is made.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

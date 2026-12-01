@@ -1080,6 +1080,21 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_refine_starts_evidence(self):
+        """#98: neither refine start alone gives #95's committee, though the current start keeps the pick."""
+        import json
+        starts = json.loads((ROOT / "experiments/locate-repair/evidence/refine-starts/starts.json").read_text())
+        self.assertEqual(starts["seeds"], [250, 251, 252, 257, 258, 259, 260, 262, 265])
+        self.assertEqual(starts["skipped"], [266, 267, 277, 279, 281, 284, 291])
+        self.assertEqual(starts["same_members"], {"current": [], "coarse": []})
+        self.assertEqual((starts["members"], starts["members_coarse_better"], starts["members_current_better"]),
+                         (1800, 994, 804))
+        self.assertEqual(starts["shared_members_least"], {"current": 118, "coarse": 163})
+        self.assertEqual(starts["winners_in_both"], starts["seeds"])
+        self.assertEqual(starts["winners_kept"]["current"], starts["seeds"])
+        self.assertEqual(sorted(set(starts["seeds"]) - set(starts["winners_kept"]["coarse"])), [252, 258])
+        self.assertEqual(starts["core_hours"], 9.86)
+
     def test_committee_ranks_evidence(self):
         """#97: #95's picks rank up to 84.8% down the coarse order, so no cut on it is worth rerunning."""
         import json

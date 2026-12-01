@@ -250,3 +250,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [FIRST_PART_TIME.md](FIRST_PART_TIME.md) (roadmap #96) finds the committee build is 96% of #71's stage and tries refining only the 5,000 triples a coarse fit ranks best: the first part is 2.87 times cheaper on #95's 16 slowest cases, but 4 cases exact in #95 end over the line, so it is not adopted.
 
 [COMMITTEE_RANKS.md](COMMITTEE_RANKS.md) (roadmap #97) measures where #95's picks rank in the committee build's coarse order: half in the best 1.4% but the worst at 84.8%, so a cut that keeps every pick refines 85% of the triples; no cut is worth rerunning, and every case #96 lost had a pick beyond 5,000.
+
+[REFINE_STARTS.md](REFINE_STARTS.md) (roadmap #98) refines each committee triple from its two starts separately: the coarse start wins on 55% of members and the current start on 45%, so neither one-start committee matches #95's on any of 9 cases, though the current start alone keeps #95's pick first on all 9.
