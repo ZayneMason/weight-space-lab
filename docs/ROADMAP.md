@@ -1802,6 +1802,21 @@ leaves the line and no exact is lost.
 
 **Cost.** CPU, about 20 to 40 core-hours; the timing pass reads saved stages, and only the replayed step reruns.
 
+**Status (December 1): done, not adopted, see [FIRST_PART_TIME.md](../experiments/locate-repair/FIRST_PART_TIME.md).** Committee builds are 96.4% of #71's stage, and refitting every triple is 58% of a build. Refining only the 5,000 triples the coarse fit ranks best cuts the first part 2.87 times on #95's 16 three-stage cases (23.2 core-hours against 66.5), but 4 cases exact in #95 end over the line (252, 260, 265, 266): 11 under and 9 exact against 15 and 13. Setting the cut from measured ranks moved to #97.
+
+## 97. Set the committee build's cut from where #95's committee members rank
+
+*Added December 1 after #96.*
+
+#96 found the committee build is almost all of the first part, and that refining only the 5,000 triples a coarse
+7-point fit ranks best cuts it 2.87 times but loses the line on 4 of 16 cases. From #95's saved stages on those 16
+cases, rerun only the coarse fit and record where each member of #95's committee, and #95's pick, ranks under it at
+each stage. Set the cut, as a count or as a share of the triples, to the smallest that keeps every pick and nearly all
+members, fixed before rerunning; then rerun the first part and the rest of #95's order on the 16 cases. Adopt it only
+if no case leaves the line and no exact is lost against #95.
+
+**Cost.** CPU, about 6 core-hours for the ranks (coarse fits only) and 25 to 40 for the rerun, depending on the cut.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

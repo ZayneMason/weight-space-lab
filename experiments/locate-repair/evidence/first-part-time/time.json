@@ -1,0 +1,206 @@
+{
+ "seeds": [
+  257,
+  258,
+  277,
+  299
+ ],
+ "seconds_71": 22079.5,
+ "share": {
+  "run_case": 0.688,
+  "bigger": 0.299,
+  "final_edits": 0.01,
+  "disagreement": 0.001,
+  "with_65": 0.0,
+  "choosers": 0.0,
+  "restarts": 0.0,
+  "fit": 0.0,
+  "duel": 0.0,
+  "boundary": 0.0,
+  "final_65": 0.0,
+  "pick": 0.0
+ },
+ "committee_share": 0.964,
+ "all_same_candidates": true,
+ "per_case": {
+  "257": {
+   "seed": 257,
+   "stages_run": 3,
+   "seconds_71": 11578.2,
+   "seconds_71_in_95": 12898.8,
+   "wall": 11578.4,
+   "steps": {
+    "final_65": 0.0,
+    "run_case": 4889.4,
+    "pick": 0.0,
+    "restarts": 0.4,
+    "boundary": 0.3,
+    "bigger": 6610.9,
+    "fit": 0.5,
+    "final_edits": 62.5,
+    "disagreement": 8.2,
+    "choosers": 0.9,
+    "with_65": 2.2,
+    "duel": 0.4
+   },
+   "calls": {
+    "final_65": 1,
+    "run_case": 1,
+    "pick": 1,
+    "restarts": 1,
+    "boundary": 1,
+    "bigger": 1,
+    "fit": 1,
+    "final_edits": 5,
+    "disagreement": 6,
+    "choosers": 1,
+    "with_65": 2,
+    "duel": 1
+   },
+   "inner": {
+    "committee": 11229.6
+   },
+   "same_candidates": {
+    "pick68": true,
+    "restarts": true,
+    "boundary": true,
+    "bigger": true,
+    "rebuilt65": true,
+    "repair65": true
+   },
+   "same_picks": true
+  },
+  "258": {
+   "seed": 258,
+   "stages_run": 3,
+   "seconds_71": 4164.6,
+   "seconds_71_in_95": 4074.5,
+   "wall": 4164.7,
+   "steps": {
+    "final_65": 0.0,
+    "run_case": 4101.6,
+    "pick": 0.0,
+    "restarts": 0.6,
+    "boundary": 0.2,
+    "fit": 0.3,
+    "final_edits": 52.7,
+    "disagreement": 5.3,
+    "choosers": 0.5,
+    "with_65": 1.0,
+    "duel": 0.2
+   },
+   "calls": {
+    "final_65": 1,
+    "run_case": 1,
+    "pick": 1,
+    "restarts": 1,
+    "boundary": 1,
+    "fit": 1,
+    "final_edits": 4,
+    "disagreement": 5,
+    "choosers": 1,
+    "with_65": 2,
+    "duel": 1
+   },
+   "inner": {
+    "committee": 4005.5
+   },
+   "same_candidates": {
+    "pick68": true,
+    "restarts": true,
+    "boundary": true,
+    "rebuilt65": true,
+    "repair65": true
+   },
+   "same_picks": true
+  },
+  "277": {
+   "seed": 277,
+   "stages_run": 3,
+   "seconds_71": 5343.4,
+   "seconds_71_in_95": 5703.3,
+   "wall": 5343.6,
+   "steps": {
+    "final_65": 0.0,
+    "run_case": 5274.2,
+    "pick": 0.0,
+    "restarts": 0.3,
+    "boundary": 0.3,
+    "fit": 0.6,
+    "final_edits": 55.3,
+    "disagreement": 8.0,
+    "choosers": 0.5,
+    "with_65": 1.4,
+    "duel": 0.4
+   },
+   "calls": {
+    "final_65": 1,
+    "run_case": 1,
+    "pick": 1,
+    "restarts": 1,
+    "boundary": 1,
+    "fit": 1,
+    "final_edits": 4,
+    "disagreement": 5,
+    "choosers": 1,
+    "with_65": 2,
+    "duel": 1
+   },
+   "inner": {
+    "committee": 5176.8
+   },
+   "same_candidates": {
+    "pick68": true,
+    "restarts": true,
+    "boundary": true,
+    "rebuilt65": true,
+    "repair65": true
+   },
+   "same_picks": true
+  },
+  "299": {
+   "seed": 299,
+   "stages_run": 1,
+   "seconds_71": 993.3,
+   "seconds_71_in_95": 1042.7,
+   "wall": 993.4,
+   "steps": {
+    "final_65": 0.0,
+    "run_case": 920.2,
+    "pick": 0.0,
+    "restarts": 0.7,
+    "boundary": 0.3,
+    "fit": 0.4,
+    "final_edits": 58.3,
+    "disagreement": 8.9,
+    "choosers": 0.5,
+    "with_65": 1.1,
+    "duel": 0.3
+   },
+   "calls": {
+    "final_65": 1,
+    "run_case": 1,
+    "pick": 1,
+    "restarts": 1,
+    "boundary": 1,
+    "fit": 1,
+    "final_edits": 4,
+    "disagreement": 5,
+    "choosers": 1,
+    "with_65": 2,
+    "duel": 1
+   },
+   "inner": {
+    "committee": 883.2
+   },
+   "same_candidates": {
+    "pick68": true,
+    "restarts": true,
+    "boundary": true,
+    "rebuilt65": true,
+    "repair65": true
+   },
+   "same_picks": true
+  }
+ }
+}
