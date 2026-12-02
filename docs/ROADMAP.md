@@ -1946,6 +1946,26 @@ no exact is lost.
 
 **Cost.** CPU, about 1 to 3 core-hours (each case's lists are screened once more; only true triples are refitted).
 
+**Status (December 2): done, the rule failed.** 46 of #95's 50 cases have a true triple in the search list that fits
+every final label. Two fits come up short, 272's (23 labels, with a perfect twin) and 281's (12, its only true triple);
+the raised nudge fixes 272's and not 281's, whose fit sits 3.07 spreads from the original value on one weight. 0.55
+core-hours. See [NUDGE_LIMIT.md](../experiments/locate-repair/NUDGE_LIMIT.md).
+
+## 105. Restart the fitter from more of its grid's best points
+
+*Added December 2 after #104.*
+
+#104 found that 281's true triple fits 12 of #95's labels short because the fit lands in another basin, about 3
+spreads from the original values on one weight, and the nudge's small steps cannot leave it. The fitter runs its two
+local grids, polish and refine from only the best point of its 21-per-weight grid. On 281's true triple and #95's final
+labels, rerun those local steps from each of the grid's 20 best points, ranked by the fitter's own score, and record
+which starts reach a perfect fit. As a control, do the same on the pick's own triple and on the keep-two list's other
+triples for 281, and count how many of them become perfect fits too. The rule, fixed before running: if a start other
+than the best point fits 281's true triple perfectly and fewer than 10 of the control triples become perfect, a later
+item adds the restarts to fits that miss 1 to 30 labels in #95's search and reruns its 50 cases.
+
+**Cost.** CPU, about 1 to 2 core-hours (20 restarts on up to 478 triples of one case).
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

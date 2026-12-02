@@ -1080,6 +1080,24 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_nudge_limit_evidence(self):
+        """#104: only 281 has its one true triple fitted short, and a raised nudge limit does not fix it."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/nudge-limit"
+        result = json.loads((folder / "nudge-limit.json").read_text())
+        self.assertEqual((result["near"], result["raised"]), (3, 30))
+        self.assertEqual(len(result["seeds"]), 50)
+        self.assertEqual(len(result["true_fits_perfectly"]), 46)
+        self.assertEqual(result["no_true_in_list"], [252, 256, 283])
+        self.assertEqual(result["true_short"], {"272": [23], "281": [12]})
+        self.assertEqual(result["short_with_no_perfect_true"], [281])
+        self.assertEqual(result["fixed_by_raised_limit"], [272])
+        self.assertFalse(result["rule_holds"])
+        self.assertEqual(result["per_case"]["281"]["fits"][0]["nudged"], 12)
+        (row,) = json.loads((folder / "values-281.json").read_text())
+        self.assertEqual(row["original_accuracy"], 1.0)
+        self.assertEqual([w["fit_minus_original_spreads"] for w in row["weights"]], [0.024, 3.068, -0.775])
+
     def test_keep_one_95_evidence(self):
         """#103: forcing the keep-one search on #95's picks changes nothing; 281's true triple is fitted 12 labels short."""
         import json

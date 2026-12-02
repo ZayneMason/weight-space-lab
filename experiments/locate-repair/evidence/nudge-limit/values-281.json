@@ -1,0 +1,52 @@
+[
+ {
+  "triple": [
+   [
+    "hidden_weight",
+    41
+   ],
+   [
+    "hidden_weight",
+    54
+   ],
+   [
+    "hidden_weight",
+    56
+   ]
+  ],
+  "fit_accuracy": 0.9890510948905109,
+  "original_accuracy": 1.0,
+  "weights": [
+   {
+    "weight": [
+     "hidden_weight",
+     41
+    ],
+    "fit": -0.7684,
+    "original": -0.7929,
+    "broken": -2.8858,
+    "fit_minus_original_spreads": 0.024
+   },
+   {
+    "weight": [
+     "hidden_weight",
+     54
+    ],
+    "fit": 2.0436,
+    "original": -1.1272,
+    "broken": 0.9201,
+    "fit_minus_original_spreads": 3.068
+   },
+   {
+    "weight": [
+     "hidden_weight",
+     56
+    ],
+    "fit": 0.1652,
+    "original": 0.9666,
+    "broken": 2.3933,
+    "fit_minus_original_spreads": -0.775
+   }
+  ]
+ }
+]

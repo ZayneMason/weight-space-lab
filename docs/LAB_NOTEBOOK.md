@@ -8,6 +8,23 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-02 — Roadmap #104: raise the nudge limit where a true triple fits a few labels short
+
+On each of #95's 50 cases, refit every true triple in the list its search draws from, on its final labels, and nudged
+each fit that misses 1 to 30 labels with #85's limit raised from 3 to 30. Details in
+[NUDGE_LIMIT.md](../experiments/locate-repair/NUDGE_LIMIT.md).
+
+**Measured.** 46 of 50 cases have a true triple in the list that fits every label; 252, 256 and 283 have none in it.
+Two fits come up short: 272 (23 labels, but its other true triple fits perfectly) and 281 (12, its only one). The
+raised nudge fixes 272's and leaves 281's at 12, so the rule fails. 281's fit gets hidden weight 41 right to 0.024
+spreads but puts 54 3.07 spreads and 56 0.78 spreads from the original values, which get every label right.
+0.55 core-hours.
+
+**Interpretation.** 281 is a fitter that starts in the wrong basin, not a nudge that stops too soon (inferred: the
+nudge's steps are 0.05 spreads at most). #105 restarts the fitter's local steps from more of its grid's best points.
+
+---
+
 ## 2026-12-02 — Roadmap #103: run the keep-one search on #95's picks where the keep-two search fell short
 
 Reran #95's search, duel and line step on #95's own first parts and labels for 281, 258 and 267 with the screened
