@@ -1894,6 +1894,22 @@ lost against #95, fixed before running.
 
 **Cost.** CPU, about 3 to 4 core-hours per cut on 257, and about 35 to 50 for the 16-case rerun, if it is made.
 
+**Status (December 2): done.** 10,000 triples is the smallest cut that keeps 257 exact (the same pick and result as
+#95); 5,000 keeps it under the line with two faults found. 10,000 is 8.6% of 257's triples, so the rerun is allowed and
+is #102. The first part's time barely changed with the cut. 9.46 core-hours. See
+[TWO_PASS_CUT.md](../experiments/locate-repair/TWO_PASS_CUT.md).
+
+## 102. Rerun #95's repair with a two-pass committee at 10,000 triples
+
+*Added December 2 after #101.*
+
+#101 found that a 10,000-triple two-pass cut keeps 257 on #95's path, with the first part about as cheap as #100's
+2,000-triple cut on that case. Rerun #95's whole order on its 16 three-stage cases with the cut at 10,000 and compare
+each case with #95, as #100 did. The rule, from #100 and fixed before running: adopt the cut only if no case leaves the
+line and no exact is lost against #95.
+
+**Cost.** CPU, about 32 to 40 core-hours, near #100's 32.59.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

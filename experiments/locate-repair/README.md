@@ -256,3 +256,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [TWO_PASS.md](TWO_PASS.md) (roadmap #99) ranks each committee member by its current-values fit alone: 812 of 1,000 sit in the best 200 but 115 past 20,000, so keeping the committee needs a second pass over most of the list and saves 6.3% of a build; every cut keeps #95's pick and winners.
 
 [TWO_PASS_REPAIR.md](TWO_PASS_REPAIR.md) (roadmap #100) reruns #95's repair on its 16 three-stage cases with a two-pass committee at 2,000 triples: the first part is 2.16 times cheaper, but 257 leaves the line (its pick shares no edit with the broken weights), so 14 of 16 are under it against 15 and the change is not adopted.
+
+[TWO_PASS_CUT.md](TWO_PASS_CUT.md) (roadmap #101) reruns case 257 at two-pass cuts of 5,000, 10,000 and 20,000 triples: 10,000 is the smallest that keeps it exact, on #95's pick, at about #100's cost, so #102 reruns the 16 cases at 10,000.
