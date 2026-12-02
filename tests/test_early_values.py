@@ -1080,6 +1080,28 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_keep_one_95_evidence(self):
+        """#103: forcing the keep-one search on #95's picks changes nothing; 281's true triple is fitted 12 labels short."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/keep-one-95"
+        summary = json.loads((folder / "summary.json").read_text())
+        self.assertEqual(summary["seeds"], [258, 267, 281])
+        self.assertEqual(summary["exact"], [])
+        self.assertFalse(summary["rule_holds"])
+        for case in summary["per_case"].values():
+            self.assertEqual(case["result"], case["result_95"])
+            self.assertEqual(case["duel_winner"], "pick")
+            self.assertTrue(case["true_in_keep_two"])
+            self.assertTrue(case["true_in_screened_keep_one"])
+        c281 = summary["per_case"]["281"]
+        self.assertEqual(c281["result"], [0.000224, 2])
+        self.assertFalse(c281["true_perfect"])
+        self.assertEqual(c281["labels"], 1096)
+        (accuracy,) = c281["true_fit_accuracy"].values()
+        self.assertEqual(round((1 - accuracy) * c281["labels"]), 12)
+        self.assertTrue(summary["per_case"]["258"]["true_perfect"])
+        self.assertTrue(summary["per_case"]["267"]["true_perfect"])
+
     def test_two_pass_10k_evidence(self):
         """#102: a 10,000-triple two-pass committee keeps every case under the line and is adopted."""
         import json

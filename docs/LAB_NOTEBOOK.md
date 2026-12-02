@@ -8,6 +8,22 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-02 — Roadmap #103: run the keep-one search on #95's picks where the keep-two search fell short
+
+Reran #95's search, duel and line step on #95's own first parts and labels for 281, 258 and 267 with the screened
+keep-one search forced on, and recorded where each true triple sits and how well it fits. Details in
+[KEEP_ONE_95.md](../experiments/locate-repair/KEEP_ONE_95.md).
+
+**Measured.** Every result is #95's: 281 stays at 0.0224% with two faults found, so the rule fails. 281's true triple is
+in both #95's keep-two list and the screened keep-one list, but on #95's 1,096 final labels the fitter gets 12 wrong
+on it, past the 3 that #85's nudge step handles; the original values get all of them right. 258's and 267's true
+triples fit every label in both searches, and the duel keeps the pick each time. 1.37 core-hours.
+
+**Interpretation.** This corrects #102: 281's gain came from the fit on #102's labels, not from which search ran. #104
+raises the nudge step's limit on 281 and counts how often #95's searches hold a true triple fitted short.
+
+---
+
 ## 2026-12-02 — Roadmap #102: rerun #95's repair with a two-pass committee at 10,000 triples
 
 Reran #95's whole order on its 16 three-stage cases with the two-pass cut at 10,000 triples, the smallest #101 found

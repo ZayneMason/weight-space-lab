@@ -80,6 +80,8 @@ line in all three runs, with the same faults found (3, except 258 and 267 with 2
 - 281's gain comes from which search ran, not from a better pick (inferred: #102's pick is further from the truth than
   #95's, but it missed a label and so got the keep-one search, which can keep one true edit and replace the other two).
   That suggests #95's keep-two search, not its committee, is what left 281 over the line. #103 tests that directly.
+  (Corrected in #103: the true triple is in #95's keep-two list too; on #95's labels the fitter gets 12 of 1,096
+  wrong on it, so the difference is the fit on #102's labels, not the search.)
 - Like #100, this changes every later step through the labels each stage asks for, so the gain on 281 may not repeat
   on new cases (inferred: one case out of 16).
 - `committee` was checked in #100 against `batched_refine.committee` with nothing cut and the coarse tie-break only; the

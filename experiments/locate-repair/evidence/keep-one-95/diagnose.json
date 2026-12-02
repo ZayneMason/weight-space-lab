@@ -1,0 +1,208 @@
+{
+ "258": {
+  "pick_wrong_95": 1,
+  "labels": 1096,
+  "true_in_keep_two": [
+   [
+    [
+     "hidden_weight",
+     55
+    ],
+    [
+     "hidden_bias",
+     0
+    ],
+    [
+     "hidden_bias",
+     29
+    ]
+   ]
+  ],
+  "true_in_screened_keep_one": [
+   [
+    [
+     "hidden_weight",
+     55
+    ],
+    [
+     "hidden_bias",
+     0
+    ],
+    [
+     "hidden_bias",
+     29
+    ]
+   ]
+  ],
+  "true_fit_accuracy": {
+   "[[\"hidden_weight\", 55], [\"hidden_bias\", 0], [\"hidden_bias\", 29]]": 1.0
+  }
+ },
+ "267": {
+  "pick_wrong_95": 0,
+  "labels": 1096,
+  "true_in_keep_two": [
+   [
+    [
+     "weight",
+     4
+    ],
+    [
+     "weight",
+     8
+    ],
+    [
+     "bias",
+     0
+    ]
+   ],
+   [
+    [
+     "weight",
+     4
+    ],
+    [
+     "weight",
+     8
+    ],
+    [
+     "bias",
+     1
+    ]
+   ]
+  ],
+  "true_in_screened_keep_one": [
+   [
+    [
+     "weight",
+     4
+    ],
+    [
+     "weight",
+     8
+    ],
+    [
+     "bias",
+     0
+    ]
+   ],
+   [
+    [
+     "weight",
+     4
+    ],
+    [
+     "weight",
+     8
+    ],
+    [
+     "bias",
+     1
+    ]
+   ],
+   [
+    [
+     "weight",
+     4
+    ],
+    [
+     "weight",
+     40
+    ],
+    [
+     "bias",
+     0
+    ]
+   ],
+   [
+    [
+     "weight",
+     4
+    ],
+    [
+     "weight",
+     40
+    ],
+    [
+     "bias",
+     1
+    ]
+   ],
+   [
+    [
+     "weight",
+     8
+    ],
+    [
+     "weight",
+     36
+    ],
+    [
+     "bias",
+     0
+    ]
+   ],
+   [
+    [
+     "weight",
+     8
+    ],
+    [
+     "weight",
+     36
+    ],
+    [
+     "bias",
+     1
+    ]
+   ]
+  ],
+  "true_fit_accuracy": {
+   "[[\"weight\", 4], [\"weight\", 8], [\"bias\", 0]]": 1.0,
+   "[[\"weight\", 4], [\"weight\", 8], [\"bias\", 1]]": 1.0,
+   "[[\"weight\", 4], [\"weight\", 40], [\"bias\", 0]]": 1.0,
+   "[[\"weight\", 4], [\"weight\", 40], [\"bias\", 1]]": 1.0,
+   "[[\"weight\", 8], [\"weight\", 36], [\"bias\", 0]]": 1.0,
+   "[[\"weight\", 8], [\"weight\", 36], [\"bias\", 1]]": 1.0
+  }
+ },
+ "281": {
+  "pick_wrong_95": 0,
+  "labels": 1096,
+  "true_in_keep_two": [
+   [
+    [
+     "hidden_weight",
+     41
+    ],
+    [
+     "hidden_weight",
+     54
+    ],
+    [
+     "hidden_weight",
+     56
+    ]
+   ]
+  ],
+  "true_in_screened_keep_one": [
+   [
+    [
+     "hidden_weight",
+     41
+    ],
+    [
+     "hidden_weight",
+     54
+    ],
+    [
+     "hidden_weight",
+     56
+    ]
+   ]
+  ],
+  "true_fit_accuracy": {
+   "[[\"hidden_weight\", 41], [\"hidden_weight\", 54], [\"hidden_weight\", 56]]": 0.9890510948905109
+  }
+ }
+}
