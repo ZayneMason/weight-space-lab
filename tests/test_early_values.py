@@ -1080,6 +1080,24 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_grid_restarts_evidence(self):
+        """#105: restarts from the grid's 20 best points fit 281's true triple; one other triple becomes perfect."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/grid-restarts/grid-restarts.json").read_text())
+        self.assertEqual((result["seed"], result["starts"], result["labels"]), (281, 20, 1096))
+        self.assertEqual((result["triples"], result["control"]), (478, 477))
+        (true,) = result["true"]
+        self.assertEqual(true["stock_missed"], 12)
+        self.assertEqual(result["true_perfect_starts"], [4, 5, 8, 12, 14, 15, 18])
+        self.assertEqual(result["control_perfect_stock"],
+                         [[["hidden_weight", 54], ["hidden_weight", 55], ["hidden_weight", 56]]])
+        self.assertEqual(result["control_newly_perfect"],
+                         [[["hidden_weight", 13], ["hidden_weight", 54], ["hidden_weight", 56]]])
+        self.assertTrue(result["rule_holds"])
+        rows = result["per_triple"]
+        self.assertEqual(sum(r["start_missed"][0] == r["stock_missed"] for r in rows), 476)
+        self.assertEqual(sum(min(r["start_missed"]) < r["stock_missed"] for r in rows if not r["true"]), 204)
+
     def test_nudge_limit_evidence(self):
         """#104: only 281 has its one true triple fitted short, and a raised nudge limit does not fix it."""
         import json
