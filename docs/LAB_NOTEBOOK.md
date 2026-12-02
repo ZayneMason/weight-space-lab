@@ -8,6 +8,22 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-02 — Roadmap #106: add grid restarts to #95's search
+
+Reran #95's search, refit duel and line step on its 50 cases from its own first parts and final labels, with every
+search fit that misses 1 to 30 labels restarted from the fitter's grid's 20 best points. Details in
+[RESTART_SEARCH.md](../experiments/locate-repair/RESTART_SEARCH.md).
+
+**Measured.** All 50 cases end under the line, up from 49, and 32 are exact, up from 31: case 281 goes from 0.0224%
+with 2 faults found to 0.0003% with all 3, as its search now fits the true triple and the duel takes it. No case
+leaves the line or loses an exact, so the rule holds and the restarts are adopted. 45 cases end as in #95. The search
+takes 21.6 core-hours against #95's 4.9, and the duel asks 997 more labels. 25.8 core-hours in all.
+
+**Interpretation.** Restarts fix #95's last case at a large cost spent mostly on cases that did not need them. On 281
+the stock search's only perfect fit was the pick; #107 restarts only where the stock search finds at most one.
+
+---
+
 ## 2026-12-02 — Roadmap #105: restart the fitter from more of its grid's best points
 
 On case 281 and #95's final labels, reran the fitter's local grids, polish, refine and nudge from each of its grid's 20

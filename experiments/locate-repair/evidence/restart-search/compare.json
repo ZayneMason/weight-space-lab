@@ -1,0 +1,1363 @@
+{
+ "seeds": [
+  250,
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299
+ ],
+ "raised": 30,
+ "starts": 20,
+ "result_95": {
+  "under_0.01%": 49,
+  "under_0.1%": 50,
+  "exact": 31,
+  "median": 8.5e-06,
+  "over_line": {
+   "281": 0.000224
+  }
+ },
+ "result": {
+  "under_0.01%": 50,
+  "under_0.1%": 50,
+  "exact": 32,
+  "median": 8e-06,
+  "over_line": {}
+ },
+ "result_vs_95": {
+  "closer": [
+   271,
+   281,
+   293
+  ],
+  "further": [
+   275,
+   298
+  ],
+  "gained": [
+   281
+  ],
+  "lost": [],
+  "gained_exact": [
+   281
+  ],
+  "lost_exact": []
+ },
+ "rule_holds": true,
+ "perfect_changed": [
+  256,
+  258,
+  263,
+  264,
+  267,
+  269,
+  271,
+  272,
+  275,
+  281,
+  283,
+  285,
+  293,
+  297,
+  298
+ ],
+ "true_perfect_95": [
+  250,
+  251,
+  253,
+  254,
+  255,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  282,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299
+ ],
+ "true_perfect": [
+  250,
+  251,
+  253,
+  254,
+  255,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299
+ ],
+ "same_result": [
+  250,
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  272,
+  273,
+  274,
+  276,
+  277,
+  278,
+  279,
+  280,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  294,
+  295,
+  296,
+  297,
+  299
+ ],
+ "calls": {
+  "fits": 33032,
+  "restarted": 15295,
+  "improved": 8747,
+  "made_perfect": 99
+ },
+ "search_core_hours_95": 4.895,
+ "search_core_hours": 21.62,
+ "per_case": {
+  "250": {
+   "result_95": [
+    2e-06,
+    3
+   ],
+   "result": [
+    2e-06,
+    3
+   ],
+   "perfect_95": 1,
+   "perfect": 1,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 96,
+    "improved": 25,
+    "made_perfect": 0
+   }
+  },
+  "251": {
+   "result_95": [
+    1e-05,
+    3
+   ],
+   "result": [
+    1e-05,
+    3
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 478,
+    "restarted": 47,
+    "improved": 30,
+    "made_perfect": 0
+   }
+  },
+  "252": {
+   "result_95": [
+    2.1e-05,
+    3
+   ],
+   "result": [
+    2.1e-05,
+    3
+   ],
+   "perfect_95": 0,
+   "perfect": 0,
+   "true_perfect_95": false,
+   "true_perfect": false,
+   "search": "keep-one",
+   "duel_winner": null,
+   "calls": {
+    "fits": 2000,
+    "restarted": 954,
+    "improved": 527,
+    "made_perfect": 0
+   }
+  },
+  "253": {
+   "result_95": [
+    1.2e-05,
+    3
+   ],
+   "result": [
+    1.2e-05,
+    3
+   ],
+   "perfect_95": 5,
+   "perfect": 5,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 173,
+    "improved": 97,
+    "made_perfect": 0
+   }
+  },
+  "254": {
+   "result_95": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 152,
+    "improved": 81,
+    "made_perfect": 0
+   }
+  },
+  "255": {
+   "result_95": [
+    2.3e-05,
+    3
+   ],
+   "result": [
+    2.3e-05,
+    3
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 200,
+    "improved": 122,
+    "made_perfect": 0
+   }
+  },
+  "256": {
+   "result_95": [
+    2e-06,
+    1
+   ],
+   "result": [
+    2e-06,
+    1
+   ],
+   "perfect_95": 926,
+   "perfect": 946,
+   "true_perfect_95": false,
+   "true_perfect": false,
+   "search": "keep-one",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 2000,
+    "restarted": 1037,
+    "improved": 373,
+    "made_perfect": 20
+   }
+  },
+  "257": {
+   "result_95": [
+    4e-06,
+    3
+   ],
+   "result": [
+    4e-06,
+    3
+   ],
+   "perfect_95": 9,
+   "perfect": 9,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-one",
+   "duel_winner": "t1",
+   "calls": {
+    "fits": 2000,
+    "restarted": 880,
+    "improved": 537,
+    "made_perfect": 0
+   }
+  },
+  "258": {
+   "result_95": [
+    1.5e-05,
+    2
+   ],
+   "result": [
+    1.5e-05,
+    2
+   ],
+   "perfect_95": 141,
+   "perfect": 159,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-one",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 2000,
+    "restarted": 1619,
+    "improved": 841,
+    "made_perfect": 18
+   }
+  },
+  "259": {
+   "result_95": [
+    1.5e-05,
+    3
+   ],
+   "result": [
+    1.5e-05,
+    3
+   ],
+   "perfect_95": 5,
+   "perfect": 5,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 292,
+    "improved": 112,
+    "made_perfect": 0
+   }
+  },
+  "260": {
+   "result_95": [
+    8e-06,
+    3
+   ],
+   "result": [
+    8e-06,
+    3
+   ],
+   "perfect_95": 3,
+   "perfect": 3,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 478,
+    "restarted": 25,
+    "improved": 25,
+    "made_perfect": 0
+   }
+  },
+  "261": {
+   "result_95": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "perfect_95": 4,
+   "perfect": 4,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 478,
+    "restarted": 107,
+    "improved": 39,
+    "made_perfect": 0
+   }
+  },
+  "262": {
+   "result_95": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 218,
+    "improved": 207,
+    "made_perfect": 0
+   }
+  },
+  "263": {
+   "result_95": [
+    1e-06,
+    2
+   ],
+   "result": [
+    1e-06,
+    2
+   ],
+   "perfect_95": 159,
+   "perfect": 160,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 44,
+    "improved": 33,
+    "made_perfect": 1
+   }
+  },
+  "264": {
+   "result_95": [
+    5e-06,
+    2
+   ],
+   "result": [
+    5e-06,
+    2
+   ],
+   "perfect_95": 160,
+   "perfect": 162,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 307,
+    "improved": 96,
+    "made_perfect": 2
+   }
+  },
+  "265": {
+   "result_95": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "perfect_95": 3,
+   "perfect": 3,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 222,
+    "improved": 218,
+    "made_perfect": 0
+   }
+  },
+  "266": {
+   "result_95": [
+    6e-06,
+    3
+   ],
+   "result": [
+    6e-06,
+    3
+   ],
+   "perfect_95": 3,
+   "perfect": 3,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 84,
+    "improved": 41,
+    "made_perfect": 0
+   }
+  },
+  "267": {
+   "result_95": [
+    1.2e-05,
+    2
+   ],
+   "result": [
+    1.2e-05,
+    2
+   ],
+   "perfect_95": 18,
+   "perfect": 19,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 478,
+    "restarted": 418,
+    "improved": 179,
+    "made_perfect": 1
+   }
+  },
+  "268": {
+   "result_95": [
+    9e-06,
+    2
+   ],
+   "result": [
+    9e-06,
+    2
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 478,
+    "restarted": 218,
+    "improved": 249,
+    "made_perfect": 0
+   }
+  },
+  "269": {
+   "result_95": [
+    0.0,
+    3
+   ],
+   "result": [
+    0.0,
+    3
+   ],
+   "perfect_95": 22,
+   "perfect": 25,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t14",
+   "calls": {
+    "fits": 478,
+    "restarted": 451,
+    "improved": 175,
+    "made_perfect": 3
+   }
+  },
+  "270": {
+   "result_95": [
+    4e-06,
+    2
+   ],
+   "result": [
+    4e-06,
+    2
+   ],
+   "perfect_95": 5,
+   "perfect": 5,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 189,
+    "improved": 150,
+    "made_perfect": 0
+   }
+  },
+  "271": {
+   "result_95": [
+    5e-06,
+    2
+   ],
+   "result": [
+    4e-06,
+    2
+   ],
+   "perfect_95": 156,
+   "perfect": 160,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 89,
+    "improved": 55,
+    "made_perfect": 4
+   }
+  },
+  "272": {
+   "result_95": [
+    4e-06,
+    3
+   ],
+   "result": [
+    4e-06,
+    3
+   ],
+   "perfect_95": 1,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 285,
+    "improved": 157,
+    "made_perfect": 1
+   }
+  },
+  "273": {
+   "result_95": [
+    3.1e-05,
+    3
+   ],
+   "result": [
+    3.1e-05,
+    3
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 363,
+    "improved": 109,
+    "made_perfect": 0
+   }
+  },
+  "274": {
+   "result_95": [
+    1.4e-05,
+    3
+   ],
+   "result": [
+    1.4e-05,
+    3
+   ],
+   "perfect_95": 3,
+   "perfect": 3,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 83,
+    "improved": 57,
+    "made_perfect": 0
+   }
+  },
+  "275": {
+   "result_95": [
+    1e-05,
+    2
+   ],
+   "result": [
+    2.5e-05,
+    2
+   ],
+   "perfect_95": 293,
+   "perfect": 319,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-one",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 2000,
+    "restarted": 1353,
+    "improved": 980,
+    "made_perfect": 26
+   }
+  },
+  "276": {
+   "result_95": [
+    1.3e-05,
+    2
+   ],
+   "result": [
+    1.3e-05,
+    2
+   ],
+   "perfect_95": 8,
+   "perfect": 8,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t3",
+   "calls": {
+    "fits": 478,
+    "restarted": 211,
+    "improved": 81,
+    "made_perfect": 0
+   }
+  },
+  "277": {
+   "result_95": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "perfect_95": 5,
+   "perfect": 5,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t2",
+   "calls": {
+    "fits": 478,
+    "restarted": 187,
+    "improved": 126,
+    "made_perfect": 0
+   }
+  },
+  "278": {
+   "result_95": [
+    5e-06,
+    3
+   ],
+   "result": [
+    5e-06,
+    3
+   ],
+   "perfect_95": 3,
+   "perfect": 3,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 95,
+    "improved": 69,
+    "made_perfect": 0
+   }
+  },
+  "279": {
+   "result_95": [
+    2e-05,
+    3
+   ],
+   "result": [
+    2e-05,
+    3
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 133,
+    "improved": 55,
+    "made_perfect": 0
+   }
+  },
+  "280": {
+   "result_95": [
+    1.6e-05,
+    3
+   ],
+   "result": [
+    1.6e-05,
+    3
+   ],
+   "perfect_95": 4,
+   "perfect": 4,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 112,
+    "improved": 70,
+    "made_perfect": 0
+   }
+  },
+  "281": {
+   "result_95": [
+    0.000224,
+    2
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "perfect_95": 1,
+   "perfect": 3,
+   "true_perfect_95": false,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t1",
+   "calls": {
+    "fits": 478,
+    "restarted": 197,
+    "improved": 74,
+    "made_perfect": 2
+   }
+  },
+  "282": {
+   "result_95": [
+    1.3e-05,
+    3
+   ],
+   "result": [
+    1.3e-05,
+    3
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 316,
+    "improved": 142,
+    "made_perfect": 0
+   }
+  },
+  "283": {
+   "result_95": [
+    9e-06,
+    1
+   ],
+   "result": [
+    9e-06,
+    1
+   ],
+   "perfect_95": 317,
+   "perfect": 319,
+   "true_perfect_95": false,
+   "true_perfect": false,
+   "search": "keep-two",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 478,
+    "restarted": 161,
+    "improved": 154,
+    "made_perfect": 2
+   }
+  },
+  "284": {
+   "result_95": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "perfect_95": 13,
+   "perfect": 13,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t1",
+   "calls": {
+    "fits": 478,
+    "restarted": 89,
+    "improved": 37,
+    "made_perfect": 0
+   }
+  },
+  "285": {
+   "result_95": [
+    3e-06,
+    2
+   ],
+   "result": [
+    3e-06,
+    2
+   ],
+   "perfect_95": 154,
+   "perfect": 162,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 47,
+    "improved": 34,
+    "made_perfect": 8
+   }
+  },
+  "286": {
+   "result_95": [
+    9e-06,
+    3
+   ],
+   "result": [
+    9e-06,
+    3
+   ],
+   "perfect_95": 3,
+   "perfect": 3,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 478,
+    "restarted": 22,
+    "improved": 10,
+    "made_perfect": 0
+   }
+  },
+  "287": {
+   "result_95": [
+    2.5e-05,
+    3
+   ],
+   "result": [
+    2.5e-05,
+    3
+   ],
+   "perfect_95": 13,
+   "perfect": 13,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-one",
+   "duel_winner": "t4",
+   "calls": {
+    "fits": 2000,
+    "restarted": 1469,
+    "improved": 751,
+    "made_perfect": 0
+   }
+  },
+  "288": {
+   "result_95": [
+    6e-06,
+    3
+   ],
+   "result": [
+    6e-06,
+    3
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 407,
+    "improved": 243,
+    "made_perfect": 0
+   }
+  },
+  "289": {
+   "result_95": [
+    2.4e-05,
+    3
+   ],
+   "result": [
+    2.4e-05,
+    3
+   ],
+   "perfect_95": 4,
+   "perfect": 4,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t1",
+   "calls": {
+    "fits": 478,
+    "restarted": 306,
+    "improved": 196,
+    "made_perfect": 0
+   }
+  },
+  "290": {
+   "result_95": [
+    1.8e-05,
+    3
+   ],
+   "result": [
+    1.8e-05,
+    3
+   ],
+   "perfect_95": 3,
+   "perfect": 3,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 181,
+    "improved": 114,
+    "made_perfect": 0
+   }
+  },
+  "291": {
+   "result_95": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "perfect_95": 2,
+   "perfect": 2,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 60,
+    "improved": 55,
+    "made_perfect": 0
+   }
+  },
+  "292": {
+   "result_95": [
+    1.5e-05,
+    3
+   ],
+   "result": [
+    1.5e-05,
+    3
+   ],
+   "perfect_95": 1,
+   "perfect": 1,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 478,
+    "restarted": 159,
+    "improved": 109,
+    "made_perfect": 0
+   }
+  },
+  "293": {
+   "result_95": [
+    1e-06,
+    2
+   ],
+   "result": [
+    0.0,
+    2
+   ],
+   "perfect_95": 157,
+   "perfect": 161,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 53,
+    "improved": 27,
+    "made_perfect": 4
+   }
+  },
+  "294": {
+   "result_95": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "perfect_95": 3,
+   "perfect": 3,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 148,
+    "improved": 107,
+    "made_perfect": 0
+   }
+  },
+  "295": {
+   "result_95": [
+    1e-06,
+    2
+   ],
+   "result": [
+    1e-06,
+    2
+   ],
+   "perfect_95": 4,
+   "perfect": 4,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 326,
+    "improved": 269,
+    "made_perfect": 0
+   }
+  },
+  "296": {
+   "result_95": [
+    2e-06,
+    2
+   ],
+   "result": [
+    2e-06,
+    2
+   ],
+   "perfect_95": 160,
+   "perfect": 160,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 167,
+    "improved": 137,
+    "made_perfect": 0
+   }
+  },
+  "297": {
+   "result_95": [
+    6e-06,
+    2
+   ],
+   "result": [
+    6e-06,
+    2
+   ],
+   "perfect_95": 157,
+   "perfect": 161,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t0",
+   "calls": {
+    "fits": 478,
+    "restarted": 68,
+    "improved": 40,
+    "made_perfect": 4
+   }
+  },
+  "298": {
+   "result_95": [
+    7e-06,
+    2
+   ],
+   "result": [
+    8e-06,
+    2
+   ],
+   "perfect_95": 159,
+   "perfect": 162,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "t1",
+   "calls": {
+    "fits": 478,
+    "restarted": 185,
+    "improved": 70,
+    "made_perfect": 3
+   }
+  },
+  "299": {
+   "result_95": [
+    1.8e-05,
+    2
+   ],
+   "result": [
+    1.8e-05,
+    2
+   ],
+   "perfect_95": 8,
+   "perfect": 8,
+   "true_perfect_95": true,
+   "true_perfect": true,
+   "search": "keep-two",
+   "duel_winner": "pick",
+   "calls": {
+    "fits": 478,
+    "restarted": 290,
+    "improved": 262,
+    "made_perfect": 0
+   }
+  }
+ }
+}

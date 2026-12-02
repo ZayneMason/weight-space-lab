@@ -1080,6 +1080,26 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_restart_search_evidence(self):
+        """#106: restarts in #95's search put all 50 cases under the line and make 281 exact; none lost."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/restart-search"
+        result = json.loads((folder / "compare.json").read_text())
+        self.assertEqual((result["raised"], result["starts"], len(result["seeds"])), (30, 20, 50))
+        self.assertEqual((result["result_95"]["under_0.01%"], result["result_95"]["exact"]), (49, 31))
+        self.assertEqual((result["result"]["under_0.01%"], result["result"]["exact"]), (50, 32))
+        moves = result["result_vs_95"]
+        self.assertEqual((moves["gained"], moves["gained_exact"], moves["lost"], moves["lost_exact"]),
+                         ([281], [281], [], []))
+        self.assertTrue(result["rule_holds"])
+        self.assertEqual(len(result["same_result"]), 45)
+        self.assertEqual(sorted(set(result["true_perfect"]) - set(result["true_perfect_95"])), [281])
+        self.assertEqual(result["calls"], {"fits": 33032, "restarted": 15295, "improved": 8747, "made_perfect": 99})
+        case = result["per_case"]["281"]
+        self.assertEqual((case["perfect_95"], case["perfect"], case["result"]), (1, 3, [3e-06, 3]))
+        self.assertGreater(result["search_core_hours"], 4 * result["search_core_hours_95"])
+        self.assertEqual(len(list((folder / "calls").glob("case-*.json"))), 50)
+
     def test_grid_restarts_evidence(self):
         """#105: restarts from the grid's 20 best points fit 281's true triple; one other triple becomes perfect."""
         import json

@@ -1,0 +1,1658 @@
+{
+ "seeds": [
+  250,
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299
+ ],
+ "width": 32,
+ "repair65": {
+  "under_0.01%": 34,
+  "under_0.1%": 48,
+  "exact": 21,
+  "median": 3.4e-05,
+  "over_line": {
+   "250": 0.00067,
+   "252": 0.000541,
+   "257": 0.000406,
+   "258": 0.001323,
+   "259": 0.000167,
+   "262": 0.000597,
+   "265": 0.000437,
+   "266": 0.000601,
+   "267": 0.001202,
+   "277": 0.000342,
+   "279": 0.00092,
+   "281": 0.000666,
+   "284": 0.000974,
+   "286": 0.000292,
+   "287": 0.000305,
+   "298": 0.00011
+  }
+ },
+ "pick": {
+  "under_0.01%": 46,
+  "under_0.1%": 50,
+  "exact": 29,
+  "median": 1.5e-05,
+  "over_line": {
+   "257": 0.000406,
+   "266": 0.000113,
+   "281": 0.000224,
+   "287": 0.000258
+  }
+ },
+ "duel": {
+  "under_0.01%": 50,
+  "under_0.1%": 50,
+  "exact": 32,
+  "median": 7e-06,
+  "over_line": {}
+ },
+ "gated_line": {
+  "under_0.01%": 50,
+  "under_0.1%": 50,
+  "exact": 32,
+  "median": 7.499999999999999e-06,
+  "over_line": {}
+ },
+ "result": {
+  "under_0.01%": 50,
+  "under_0.1%": 50,
+  "exact": 32,
+  "median": 8e-06,
+  "over_line": {}
+ },
+ "result_vs_pick": {
+  "closer": [
+   250,
+   254,
+   256,
+   257,
+   263,
+   265,
+   266,
+   269,
+   270,
+   271,
+   272,
+   274,
+   276,
+   278,
+   280,
+   281,
+   282,
+   284,
+   285,
+   287,
+   288,
+   289,
+   291,
+   293,
+   294,
+   295,
+   296,
+   297
+  ],
+  "further": [
+   255,
+   259,
+   262,
+   264,
+   273,
+   277,
+   283,
+   290
+  ],
+  "gained": [
+   257,
+   266,
+   281,
+   287
+  ],
+  "lost": [],
+  "gained_exact": [
+   257,
+   281,
+   284,
+   287,
+   289
+  ],
+  "lost_exact": [
+   276,
+   295
+  ]
+ },
+ "result_vs_gated_line": {
+  "closer": [
+   253
+  ],
+  "further": [
+   255,
+   273
+  ],
+  "gained": [],
+  "lost": [],
+  "gained_exact": [],
+  "lost_exact": []
+ },
+ "keep_one": [
+  252,
+  256,
+  257,
+  258,
+  275,
+  287
+ ],
+ "with_candidates": [
+  250,
+  251,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299
+ ],
+ "true_perfect": [
+  250,
+  251,
+  253,
+  254,
+  255,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299
+ ],
+ "took_other": [
+  250,
+  253,
+  254,
+  255,
+  256,
+  257,
+  259,
+  262,
+  263,
+  264,
+  265,
+  266,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  284,
+  285,
+  287,
+  288,
+  289,
+  290,
+  291,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298
+ ],
+ "flat": [
+  253,
+  255,
+  256,
+  257,
+  263,
+  273,
+  283
+ ],
+ "triples_fitted": {
+  "keep-one": 12000,
+  "keep-two": 21032
+ },
+ "labels_asked": {
+  "duel": 4258,
+  "line": 224
+ },
+ "core_hours": {
+  "first_part": 94.98774999999999,
+  "keep_one_search": 10.173194444444444,
+  "keep_two_search": 11.446611111111112,
+  "duel_and_line": 4.170055555555556
+ },
+ "per_case": {
+  "250": {
+   "repair65": [
+    0.00067,
+    0
+   ],
+   "pick": [
+    3.6e-05,
+    3
+   ],
+   "duel": [
+    2e-06,
+    3
+   ],
+   "gated_line": [
+    2e-06,
+    3
+   ],
+   "result": [
+    2e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 1,
+   "winner": "t0"
+  },
+  "251": {
+   "repair65": [
+    3.4e-05,
+    3
+   ],
+   "pick": [
+    1e-05,
+    3
+   ],
+   "duel": [
+    1e-05,
+    3
+   ],
+   "gated_line": [
+    1e-05,
+    3
+   ],
+   "result": [
+    1e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "pick"
+  },
+  "252": {
+   "repair65": [
+    0.000541,
+    2
+   ],
+   "pick": [
+    2.1e-05,
+    3
+   ],
+   "duel": [
+    2.1e-05,
+    3
+   ],
+   "gated_line": [
+    2.1e-05,
+    3
+   ],
+   "result": [
+    2.1e-05,
+    3
+   ],
+   "search": "keep-one",
+   "searched": 2000,
+   "candidates": 0,
+   "winner": null
+  },
+  "253": {
+   "repair65": [
+    3.4e-05,
+    3
+   ],
+   "pick": [
+    1.2e-05,
+    3
+   ],
+   "duel": [
+    1.6e-05,
+    3
+   ],
+   "gated_line": [
+    1.6e-05,
+    3
+   ],
+   "result": [
+    1.2e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 5,
+   "winner": "t0"
+  },
+  "254": {
+   "repair65": [
+    2.9e-05,
+    3
+   ],
+   "pick": [
+    2.9e-05,
+    3
+   ],
+   "duel": [
+    7e-06,
+    3
+   ],
+   "gated_line": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "t0"
+  },
+  "255": {
+   "repair65": [
+    1.7e-05,
+    3
+   ],
+   "pick": [
+    1.9e-05,
+    3
+   ],
+   "duel": [
+    7e-06,
+    3
+   ],
+   "gated_line": [
+    7e-06,
+    3
+   ],
+   "result": [
+    2.3e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "t0"
+  },
+  "256": {
+   "repair65": [
+    7e-06,
+    1
+   ],
+   "pick": [
+    1.1e-05,
+    1
+   ],
+   "duel": [
+    2e-06,
+    1
+   ],
+   "gated_line": [
+    2e-06,
+    1
+   ],
+   "result": [
+    2e-06,
+    1
+   ],
+   "search": "keep-one",
+   "searched": 2000,
+   "candidates": 946,
+   "winner": "t0"
+  },
+  "257": {
+   "repair65": [
+    0.000406,
+    1
+   ],
+   "pick": [
+    0.000406,
+    1
+   ],
+   "duel": [
+    4e-06,
+    3
+   ],
+   "gated_line": [
+    4e-06,
+    3
+   ],
+   "result": [
+    4e-06,
+    3
+   ],
+   "search": "keep-one",
+   "searched": 2000,
+   "candidates": 9,
+   "winner": "t1"
+  },
+  "258": {
+   "repair65": [
+    0.001323,
+    0
+   ],
+   "pick": [
+    1.5e-05,
+    2
+   ],
+   "duel": [
+    1.5e-05,
+    2
+   ],
+   "gated_line": [
+    1.5e-05,
+    2
+   ],
+   "result": [
+    1.5e-05,
+    2
+   ],
+   "search": "keep-one",
+   "searched": 2000,
+   "candidates": 159,
+   "winner": "pick"
+  },
+  "259": {
+   "repair65": [
+    0.000167,
+    0
+   ],
+   "pick": [
+    1.3e-05,
+    3
+   ],
+   "duel": [
+    1.5e-05,
+    3
+   ],
+   "gated_line": [
+    1.5e-05,
+    3
+   ],
+   "result": [
+    1.5e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 5,
+   "winner": "t0"
+  },
+  "260": {
+   "repair65": [
+    8e-06,
+    3
+   ],
+   "pick": [
+    8e-06,
+    3
+   ],
+   "duel": [
+    8e-06,
+    3
+   ],
+   "gated_line": [
+    8e-06,
+    3
+   ],
+   "result": [
+    8e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 3,
+   "winner": "pick"
+  },
+  "261": {
+   "repair65": [
+    5.2e-05,
+    3
+   ],
+   "pick": [
+    3e-06,
+    3
+   ],
+   "duel": [
+    3e-06,
+    3
+   ],
+   "gated_line": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 4,
+   "winner": "pick"
+  },
+  "262": {
+   "repair65": [
+    0.000597,
+    1
+   ],
+   "pick": [
+    8e-06,
+    3
+   ],
+   "duel": [
+    1.1e-05,
+    3
+   ],
+   "gated_line": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "t0"
+  },
+  "263": {
+   "repair65": [
+    1.4e-05,
+    2
+   ],
+   "pick": [
+    1.4e-05,
+    2
+   ],
+   "duel": [
+    1e-06,
+    2
+   ],
+   "gated_line": [
+    1e-06,
+    2
+   ],
+   "result": [
+    1e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 160,
+   "winner": "t0"
+  },
+  "264": {
+   "repair65": [
+    1.5e-05,
+    2
+   ],
+   "pick": [
+    3e-06,
+    2
+   ],
+   "duel": [
+    5e-06,
+    2
+   ],
+   "gated_line": [
+    5e-06,
+    2
+   ],
+   "result": [
+    5e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 162,
+   "winner": "t0"
+  },
+  "265": {
+   "repair65": [
+    0.000437,
+    1
+   ],
+   "pick": [
+    4e-06,
+    3
+   ],
+   "duel": [
+    3e-06,
+    3
+   ],
+   "gated_line": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 3,
+   "winner": "t0"
+  },
+  "266": {
+   "repair65": [
+    0.000601,
+    1
+   ],
+   "pick": [
+    0.000113,
+    3
+   ],
+   "duel": [
+    6e-06,
+    3
+   ],
+   "gated_line": [
+    6e-06,
+    3
+   ],
+   "result": [
+    6e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 3,
+   "winner": "t0"
+  },
+  "267": {
+   "repair65": [
+    0.001202,
+    0
+   ],
+   "pick": [
+    1.2e-05,
+    2
+   ],
+   "duel": [
+    1.2e-05,
+    2
+   ],
+   "gated_line": [
+    1.2e-05,
+    2
+   ],
+   "result": [
+    1.2e-05,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 19,
+   "winner": "pick"
+  },
+  "268": {
+   "repair65": [
+    1.6e-05,
+    3
+   ],
+   "pick": [
+    9e-06,
+    2
+   ],
+   "duel": [
+    9e-06,
+    2
+   ],
+   "gated_line": [
+    9e-06,
+    2
+   ],
+   "result": [
+    9e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "pick"
+  },
+  "269": {
+   "repair65": [
+    5.6e-05,
+    2
+   ],
+   "pick": [
+    6e-06,
+    3
+   ],
+   "duel": [
+    0.0,
+    3
+   ],
+   "gated_line": [
+    0.0,
+    3
+   ],
+   "result": [
+    0.0,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 25,
+   "winner": "t14"
+  },
+  "270": {
+   "repair65": [
+    3.8e-05,
+    2
+   ],
+   "pick": [
+    3.6e-05,
+    2
+   ],
+   "duel": [
+    4e-06,
+    2
+   ],
+   "gated_line": [
+    4e-06,
+    2
+   ],
+   "result": [
+    4e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 5,
+   "winner": "t0"
+  },
+  "271": {
+   "repair65": [
+    1.4e-05,
+    2
+   ],
+   "pick": [
+    5e-06,
+    2
+   ],
+   "duel": [
+    4e-06,
+    2
+   ],
+   "gated_line": [
+    4e-06,
+    2
+   ],
+   "result": [
+    4e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 160,
+   "winner": "t0"
+  },
+  "272": {
+   "repair65": [
+    4.5e-05,
+    3
+   ],
+   "pick": [
+    1.5e-05,
+    3
+   ],
+   "duel": [
+    4e-06,
+    3
+   ],
+   "gated_line": [
+    4e-06,
+    3
+   ],
+   "result": [
+    4e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "t0"
+  },
+  "273": {
+   "repair65": [
+    1.6e-05,
+    3
+   ],
+   "pick": [
+    2.1e-05,
+    3
+   ],
+   "duel": [
+    3e-05,
+    3
+   ],
+   "gated_line": [
+    3e-05,
+    3
+   ],
+   "result": [
+    3.1e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "t0"
+  },
+  "274": {
+   "repair65": [
+    2.8e-05,
+    3
+   ],
+   "pick": [
+    1.6e-05,
+    3
+   ],
+   "duel": [
+    1.4e-05,
+    3
+   ],
+   "gated_line": [
+    1.4e-05,
+    3
+   ],
+   "result": [
+    1.4e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 3,
+   "winner": "t0"
+  },
+  "275": {
+   "repair65": [
+    2.3e-05,
+    2
+   ],
+   "pick": [
+    2.5e-05,
+    2
+   ],
+   "duel": [
+    2.5e-05,
+    2
+   ],
+   "gated_line": [
+    2.5e-05,
+    2
+   ],
+   "result": [
+    2.5e-05,
+    2
+   ],
+   "search": "keep-one",
+   "searched": 2000,
+   "candidates": 319,
+   "winner": "pick"
+  },
+  "276": {
+   "repair65": [
+    9e-05,
+    2
+   ],
+   "pick": [
+    1.9e-05,
+    3
+   ],
+   "duel": [
+    1.3e-05,
+    2
+   ],
+   "gated_line": [
+    1.3e-05,
+    2
+   ],
+   "result": [
+    1.3e-05,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 8,
+   "winner": "t3"
+  },
+  "277": {
+   "repair65": [
+    0.000342,
+    1
+   ],
+   "pick": [
+    2e-06,
+    3
+   ],
+   "duel": [
+    3e-06,
+    3
+   ],
+   "gated_line": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 5,
+   "winner": "t2"
+  },
+  "278": {
+   "repair65": [
+    2.8e-05,
+    3
+   ],
+   "pick": [
+    7e-06,
+    3
+   ],
+   "duel": [
+    5e-06,
+    3
+   ],
+   "gated_line": [
+    5e-06,
+    3
+   ],
+   "result": [
+    5e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 3,
+   "winner": "t0"
+  },
+  "279": {
+   "repair65": [
+    0.00092,
+    1
+   ],
+   "pick": [
+    2e-05,
+    3
+   ],
+   "duel": [
+    2e-05,
+    3
+   ],
+   "gated_line": [
+    2e-05,
+    3
+   ],
+   "result": [
+    2e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "t0"
+  },
+  "280": {
+   "repair65": [
+    5.1e-05,
+    3
+   ],
+   "pick": [
+    3.9e-05,
+    3
+   ],
+   "duel": [
+    1.6e-05,
+    3
+   ],
+   "gated_line": [
+    1.6e-05,
+    3
+   ],
+   "result": [
+    1.6e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 4,
+   "winner": "t0"
+  },
+  "281": {
+   "repair65": [
+    0.000666,
+    1
+   ],
+   "pick": [
+    0.000224,
+    2
+   ],
+   "duel": [
+    3e-06,
+    3
+   ],
+   "gated_line": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 3,
+   "winner": "t1"
+  },
+  "282": {
+   "repair65": [
+    2.8e-05,
+    3
+   ],
+   "pick": [
+    2.3e-05,
+    3
+   ],
+   "duel": [
+    1.3e-05,
+    3
+   ],
+   "gated_line": [
+    1.3e-05,
+    3
+   ],
+   "result": [
+    1.3e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "t0"
+  },
+  "283": {
+   "repair65": [
+    1.9e-05,
+    1
+   ],
+   "pick": [
+    1e-06,
+    1
+   ],
+   "duel": [
+    1e-06,
+    1
+   ],
+   "gated_line": [
+    9e-06,
+    1
+   ],
+   "result": [
+    9e-06,
+    1
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 319,
+   "winner": "pick"
+  },
+  "284": {
+   "repair65": [
+    0.000974,
+    1
+   ],
+   "pick": [
+    9.6e-05,
+    2
+   ],
+   "duel": [
+    7e-06,
+    3
+   ],
+   "gated_line": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 13,
+   "winner": "t1"
+  },
+  "285": {
+   "repair65": [
+    1.5e-05,
+    2
+   ],
+   "pick": [
+    4e-06,
+    2
+   ],
+   "duel": [
+    3e-06,
+    2
+   ],
+   "gated_line": [
+    3e-06,
+    2
+   ],
+   "result": [
+    3e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 162,
+   "winner": "t0"
+  },
+  "286": {
+   "repair65": [
+    0.000292,
+    3
+   ],
+   "pick": [
+    9e-06,
+    3
+   ],
+   "duel": [
+    9e-06,
+    3
+   ],
+   "gated_line": [
+    9e-06,
+    3
+   ],
+   "result": [
+    9e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 3,
+   "winner": "pick"
+  },
+  "287": {
+   "repair65": [
+    0.000305,
+    2
+   ],
+   "pick": [
+    0.000258,
+    2
+   ],
+   "duel": [
+    2.5e-05,
+    3
+   ],
+   "gated_line": [
+    2.5e-05,
+    3
+   ],
+   "result": [
+    2.5e-05,
+    3
+   ],
+   "search": "keep-one",
+   "searched": 2000,
+   "candidates": 13,
+   "winner": "t4"
+  },
+  "288": {
+   "repair65": [
+    2.8e-05,
+    3
+   ],
+   "pick": [
+    1.2e-05,
+    3
+   ],
+   "duel": [
+    6e-06,
+    3
+   ],
+   "gated_line": [
+    6e-06,
+    3
+   ],
+   "result": [
+    6e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "t0"
+  },
+  "289": {
+   "repair65": [
+    5e-05,
+    2
+   ],
+   "pick": [
+    3.2e-05,
+    2
+   ],
+   "duel": [
+    2.4e-05,
+    3
+   ],
+   "gated_line": [
+    2.4e-05,
+    3
+   ],
+   "result": [
+    2.4e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 4,
+   "winner": "t1"
+  },
+  "290": {
+   "repair65": [
+    2.9e-05,
+    3
+   ],
+   "pick": [
+    1.7e-05,
+    3
+   ],
+   "duel": [
+    1.8e-05,
+    3
+   ],
+   "gated_line": [
+    1.8e-05,
+    3
+   ],
+   "result": [
+    1.8e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 3,
+   "winner": "t0"
+  },
+  "291": {
+   "repair65": [
+    3.1e-05,
+    3
+   ],
+   "pick": [
+    1.9e-05,
+    3
+   ],
+   "duel": [
+    7e-06,
+    3
+   ],
+   "gated_line": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 2,
+   "winner": "t0"
+  },
+  "292": {
+   "repair65": [
+    3.8e-05,
+    3
+   ],
+   "pick": [
+    1.5e-05,
+    3
+   ],
+   "duel": [
+    1.5e-05,
+    3
+   ],
+   "gated_line": [
+    1.5e-05,
+    3
+   ],
+   "result": [
+    1.5e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 1,
+   "winner": "pick"
+  },
+  "293": {
+   "repair65": [
+    1.9e-05,
+    2
+   ],
+   "pick": [
+    7e-06,
+    2
+   ],
+   "duel": [
+    0.0,
+    2
+   ],
+   "gated_line": [
+    0.0,
+    2
+   ],
+   "result": [
+    0.0,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 161,
+   "winner": "t0"
+  },
+  "294": {
+   "repair65": [
+    2.7e-05,
+    3
+   ],
+   "pick": [
+    2.3e-05,
+    3
+   ],
+   "duel": [
+    1.1e-05,
+    3
+   ],
+   "gated_line": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 3,
+   "winner": "t0"
+  },
+  "295": {
+   "repair65": [
+    1.9e-05,
+    3
+   ],
+   "pick": [
+    1.9e-05,
+    3
+   ],
+   "duel": [
+    1e-06,
+    2
+   ],
+   "gated_line": [
+    1e-06,
+    2
+   ],
+   "result": [
+    1e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 4,
+   "winner": "t0"
+  },
+  "296": {
+   "repair65": [
+    2.8e-05,
+    2
+   ],
+   "pick": [
+    1.2e-05,
+    2
+   ],
+   "duel": [
+    2e-06,
+    2
+   ],
+   "gated_line": [
+    2e-06,
+    2
+   ],
+   "result": [
+    2e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 160,
+   "winner": "t0"
+  },
+  "297": {
+   "repair65": [
+    2e-05,
+    2
+   ],
+   "pick": [
+    1.3e-05,
+    2
+   ],
+   "duel": [
+    6e-06,
+    2
+   ],
+   "gated_line": [
+    6e-06,
+    2
+   ],
+   "result": [
+    6e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 161,
+   "winner": "t0"
+  },
+  "298": {
+   "repair65": [
+    0.00011,
+    2
+   ],
+   "pick": [
+    8e-06,
+    2
+   ],
+   "duel": [
+    8e-06,
+    2
+   ],
+   "gated_line": [
+    8e-06,
+    2
+   ],
+   "result": [
+    8e-06,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 162,
+   "winner": "t1"
+  },
+  "299": {
+   "repair65": [
+    2.8e-05,
+    3
+   ],
+   "pick": [
+    1.8e-05,
+    2
+   ],
+   "duel": [
+    1.8e-05,
+    2
+   ],
+   "gated_line": [
+    1.8e-05,
+    2
+   ],
+   "result": [
+    1.8e-05,
+    2
+   ],
+   "search": "keep-two",
+   "searched": 478,
+   "candidates": 8,
+   "winner": "pick"
+  }
+ }
+}
