@@ -8,6 +8,21 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-02 — Roadmap #105: restart the fitter from more of its grid's best points
+
+On case 281 and #95's final labels, reran the fitter's local grids, polish, refine and nudge from each of its grid's 20
+best points, on the true triple and on the other 477 triples of 281's keep-two list. Details in
+[GRID_RESTARTS.md](../experiments/locate-repair/GRID_RESTARTS.md).
+
+**Measured.** 7 of 20 starts fit the true triple perfectly; the best grid point, the stock fitter's only start, is not
+one of them. Of the 477 other triples, one becomes a new perfect fit (hidden weights 13, 54 and 56, the triple #102's
+pick edited) and 204 get fewer labels wrong. The rule holds. 0.80 core-hours.
+
+**Interpretation.** 281's miss is a start problem the fitter's own grid can fix. #106 adds the restarts to fits that
+miss 1 to 30 labels in #95's search and reruns its 50 cases under #95's rule.
+
+---
+
 ## 2026-12-02 — Roadmap #104: raise the nudge limit where a true triple fits a few labels short
 
 On each of #95's 50 cases, refit every true triple in the list its search draws from, on its final labels, and nudged

@@ -264,3 +264,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [KEEP_ONE_95.md](KEEP_ONE_95.md) (roadmap #103) forces the screened keep-one search on #95's picks for 281, 258 and 267: no result changes, because 281's true triple was in both search lists but the fitter gets 12 of 1,096 labels wrong on it, which corrects #102's reading of 281.
 
 [NUDGE_LIMIT.md](NUDGE_LIMIT.md) (roadmap #104) refits the true triples in each of #95's 50 search lists: 46 cases have one that fits every label, and of the two that fit short, a nudge with the limit raised from 3 to 30 fixes 272's but not 281's, whose fit sits in another basin about 3 spreads from the original values.
+
+[GRID_RESTARTS.md](GRID_RESTARTS.md) (roadmap #105) restarts the fitter from its grid's 20 best points on case 281's keep-two list: 7 starts fit the true triple perfectly on #95's labels, where the grid's best point does not, and only one other triple of 477 becomes a new perfect fit.

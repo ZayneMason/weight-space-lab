@@ -1966,6 +1966,22 @@ item adds the restarts to fits that miss 1 to 30 labels in #95's search and reru
 
 **Cost.** CPU, about 1 to 2 core-hours (20 restarts on up to 478 triples of one case).
 
+**Status (December 2): done, the rule holds.** 7 of 20 starts fit 281's true triple perfectly on #95's labels, though
+the grid's best point does not; of the 477 other triples in 281's keep-two list, only one becomes a new perfect fit
+(#102's pick's triple). 0.80 core-hours. See [GRID_RESTARTS.md](../experiments/locate-repair/GRID_RESTARTS.md).
+
+## 106. Add grid restarts to #95's search
+
+*Added December 2 after #105.*
+
+#105 found that restarting the fitter from its grid's 20 best points fits 281's true triple perfectly on #95's labels
+and makes one other triple of 477 perfect. Rerun #95's search, refit duel and line step on its 50 cases, from #95's own
+first parts and final labels, with one change: in the keep-one or keep-two search, every fit that misses 1 to 30
+labels is refitted from the 20 starts and the best kept. The rule, fixed before running: adopt the restarts only if no
+case leaves the line and no exact is lost against #95.
+
+**Cost.** CPU, about 15 to 25 core-hours (about 200 refits of 6 seconds per keep-two case, more on keep-one cases).
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
