@@ -1877,6 +1877,23 @@ only if no case leaves the line and no exact is lost against #95.
 **Cost.** CPU, about 45 to 55 core-hours for the 16 cases (#95's first part was 68.8; the coarse start's refine is a
 third of each committee build).
 
+**Status (December 2): done, the rule failed.** 14 of 16 results are under the line (#95: 15) and 12 exact (#95: 13):
+257 leaves the line at 0.0439% because its pick, from another arm, edits none of the broken weights, so the keep-one
+search had nothing to keep. The first part took 30.82 core-hours against #95's 66.48 (2.16 times). Not adopted.
+32.59 core-hours. See [TWO_PASS_REPAIR.md](../experiments/locate-repair/TWO_PASS_REPAIR.md).
+
+## 101. Find a two-pass cut that keeps 257 exact
+
+*Added December 2 after #100.*
+
+#100's 2,000-triple two-pass committee kept 14 of 16 cases under the line but lost 257, where the changed committees
+led to a pick that shares no edit with the broken weights. Rerun #100's order on 257 alone with the cut at 5,000,
+10,000 and 20,000 triples, smallest first, and stop at the first cut that keeps 257 exact. If one does and it is under
+a fifth of 257's triples, rerun the 16 cases at that cut and adopt it only if no case leaves the line and no exact is
+lost against #95, fixed before running.
+
+**Cost.** CPU, about 3 to 4 core-hours per cut on 257, and about 35 to 50 for the 16-case rerun, if it is made.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
