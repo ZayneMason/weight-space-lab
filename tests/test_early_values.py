@@ -1080,6 +1080,30 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_two_pass_repair_evidence(self):
+        """#100: a 2,000-triple two-pass committee halves the first part but loses 257, so it is not adopted."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/two-pass-repair"
+        compare = json.loads((folder / "compare.json").read_text())
+        self.assertEqual(compare["keep"], 2000)
+        self.assertEqual(len(compare["seeds"]), 16)
+        self.assertEqual((compare["result_95"]["under_0.01%"], compare["result_95"]["exact"]), (15, 13))
+        self.assertEqual((compare["result"]["under_0.01%"], compare["result"]["exact"]), (14, 12))
+        self.assertEqual(compare["result"]["over_line"], {"257": 0.000439, "281": 0.000263})
+        self.assertEqual(compare["result_vs_95"]["lost"], [257])
+        self.assertEqual(compare["result_vs_95"]["lost_exact"], [257])
+        self.assertEqual(compare["result_vs_95"]["gained"], [])
+        self.assertEqual(compare["pick_vs_95"]["lost"], [250, 284])
+        self.assertEqual(compare["stages_changed"], [259, 281])
+        self.assertEqual(compare["same_pick_network"], [251])
+        self.assertEqual(compare["same_result_network"], [251, 265])
+        self.assertEqual((compare["core_hours_first_95"], compare["core_hours_first"], compare["speedup_first"]),
+                         (66.48, 30.82, 2.16))
+        self.assertEqual(compare["per_case"]["257"]["result"][1], [0.000439, 0])
+        check = json.loads((folder / "check.json").read_text())
+        self.assertAlmostEqual(sum(check["core_hours"].values()), 32.59, delta=0.01)
+        self.assertEqual(len(list((folder / "first-part").glob("case-*.json"))), 16)
+
     def test_two_pass_evidence(self):
         """#99: a few members rank far down after the first pass, so a two-pass build saves little."""
         import json

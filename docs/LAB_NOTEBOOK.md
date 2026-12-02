@@ -8,6 +8,25 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-02 — Roadmap #100: rerun #95's repair with a two-pass committee at 2,000 triples
+
+Reran #95's whole order on its 16 three-stage cases with one change: every committee build refines all triples from
+the current values and only the first pass's best 2,000 from the coarse optimum. Compared each case with #95. Details
+in [TWO_PASS_REPAIR.md](../experiments/locate-repair/TWO_PASS_REPAIR.md).
+
+**Measured.** 14 of 16 results are under the line (#95: 15) and 12 exact (#95: 13). 257 leaves the line: its pick
+came from a different arm and edits none of the broken weights, so the keep-one search found nothing and the result
+stayed at 0.0439% with no fault found. The rest of the order rescues three worse picks (250, 259, 284). Only 251's
+pick is the same network as #95's; 259 and 281 ran two stages instead of three. The first part took 30.82
+core-hours against #95's recorded 66.48 (2.16 times). The rule failed, so the change is not adopted. 32.59
+core-hours.
+
+**Interpretation.** The committee's top survives a cut on fixed labels (#99), but a changed committee steers the
+earlier stages' labels and so the pick, and a pick that shares no edit with the truth cannot be rescued by the keep-one
+search. #101 asks whether a larger cut keeps 257 exact.
+
+---
+
 ## 2026-12-01 — Roadmap #99: refine from the coarse optimum only where the first pass ranks a triple high
 
 Rebuilt #71's committee on #95's three-stage cases with both refine starts, recorded where each member of the

@@ -254,3 +254,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [REFINE_STARTS.md](REFINE_STARTS.md) (roadmap #98) refines each committee triple from its two starts separately: the coarse start wins on 55% of members and the current start on 45%, so neither one-start committee matches #95's on any of 9 cases, though the current start alone keeps #95's pick first on all 9.
 
 [TWO_PASS.md](TWO_PASS.md) (roadmap #99) ranks each committee member by its current-values fit alone: 812 of 1,000 sit in the best 200 but 115 past 20,000, so keeping the committee needs a second pass over most of the list and saves 6.3% of a build; every cut keeps #95's pick and winners.
+
+[TWO_PASS_REPAIR.md](TWO_PASS_REPAIR.md) (roadmap #100) reruns #95's repair on its 16 three-stage cases with a two-pass committee at 2,000 triples: the first part is 2.16 times cheaper, but 257 leaves the line (its pick shares no edit with the broken weights), so 14 of 16 are under it against 15 and the change is not adopted.
