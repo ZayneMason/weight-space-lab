@@ -262,3 +262,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [TWO_PASS_10K.md](TWO_PASS_10K.md) (roadmap #102) reruns #95's repair on its 16 three-stage cases with a two-pass committee at 10,000 triples: all 16 results are under the line and 14 exact (#95: 15 and 13), 281 becomes exact through the keep-one search, and the first part is 1.75 times cheaper, so the cut is adopted.
 
 [KEEP_ONE_95.md](KEEP_ONE_95.md) (roadmap #103) forces the screened keep-one search on #95's picks for 281, 258 and 267: no result changes, because 281's true triple was in both search lists but the fitter gets 12 of 1,096 labels wrong on it, which corrects #102's reading of 281.
+
+[NUDGE_LIMIT.md](NUDGE_LIMIT.md) (roadmap #104) refits the true triples in each of #95's 50 search lists: 46 cases have one that fits every label, and of the two that fit short, a nudge with the limit raised from 3 to 30 fixes 272's but not 281's, whose fit sits in another basin about 3 spreads from the original values.
