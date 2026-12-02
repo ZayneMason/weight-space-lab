@@ -1928,6 +1928,24 @@ on #95's pick, a later item tests running both searches on every case where the 
 
 **Cost.** CPU, about 1 to 2 core-hours.
 
+**Status (December 2): done, the rule failed.** On #95's pick and labels the keep-one search leaves 281 at #95's
+0.0224% with two faults found. The true triple was in #95's keep-two list all along, but the fitter gets 12 of 1,096
+labels wrong on it, past #85's nudge limit of 3; 258's and 267's true triples fit perfectly and the duel keeps the pick.
+This corrects #102's reading of 281. 1.37 core-hours. See [KEEP_ONE_95.md](../experiments/locate-repair/KEEP_ONE_95.md).
+
+## 104. Raise the nudge limit where a true triple fits a few labels short
+
+*Added December 2 after #103.*
+
+#103 found that 281's true triple is in both of #95's search lists but fits 12 of #95's 1,096 final labels wrong,
+while #85's nudge step only runs on fits that miss 1 to 3. On #95's 50 cases, refit every true triple in each case's
+search list on its final labels, count those that miss between 1 and 30, and nudge each with the limit raised to 30.
+The rule, fixed before running: if the raised limit fits 281's true triple perfectly, a later item reruns #95's search
+with that limit on every case where it changes a true triple's fit, and adopts it only if no case leaves the line and
+no exact is lost.
+
+**Cost.** CPU, about 1 to 3 core-hours (each case's lists are screened once more; only true triples are refitted).
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
