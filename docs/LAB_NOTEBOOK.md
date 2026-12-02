@@ -8,6 +8,25 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-02 — Roadmap #102: rerun #95's repair with a two-pass committee at 10,000 triples
+
+Reran #95's whole order on its 16 three-stage cases with the two-pass cut at 10,000 triples, the smallest #101 found
+to keep 257 exact, and compared each case with #95 and #100. Details in
+[TWO_PASS_10K.md](../experiments/locate-repair/TWO_PASS_10K.md).
+
+**Measured.** All 16 results are under the line (#95: 15, #100: 14) and 14 exact (#95: 13, #100: 12). No case leaves
+the line and no exact is lost, so the rule holds and the cut is adopted. 257 keeps #95's pick and result. 281, the one
+case #95 left over the line, is now exact (0.0002%, three faults found): its pick is still over the line but misses one
+final label, so the keep-one search ran instead of the keep-two search and found the true triple, which the duel took.
+259 ran two stages instead of three, as in #100. The first part took 37.98 core-hours against #95's 66.48 (1.75 times)
+and #100's 30.82. 40.35 core-hours.
+
+**Interpretation.** 281's gain looks like it comes from the keep-one search running, not from a better pick (inferred:
+the pick is further from the truth than #95's). #103 runs the keep-one search on #95's own pick for 281, and on the two
+cases every run leaves at two faults found, to see whether the search alone fixes them.
+
+---
+
 ## 2026-12-02 — Roadmap #101: find a two-pass cut that keeps 257 exact
 
 Reran #100's order on case 257 alone with the two-pass cut at 5,000, 10,000 and 20,000 triples and compared each with

@@ -1080,6 +1080,32 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_two_pass_10k_evidence(self):
+        """#102: a 10,000-triple two-pass committee keeps every case under the line and is adopted."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/two-pass-10k"
+        compare = json.loads((folder / "compare.json").read_text())
+        self.assertEqual(compare["keep"], 10000)
+        self.assertEqual(len(compare["seeds"]), 16)
+        self.assertEqual((compare["result"]["under_0.01%"], compare["result"]["exact"]), (16, 14))
+        self.assertEqual(compare["result"]["over_line"], {})
+        self.assertEqual((compare["result_100"]["under_0.01%"], compare["result_100"]["exact"]), (14, 12))
+        self.assertEqual(compare["result_vs_95"]["lost"], [])
+        self.assertEqual(compare["result_vs_95"]["lost_exact"], [])
+        self.assertEqual(compare["result_vs_95"]["gained_exact"], [281])
+        self.assertEqual(compare["result_vs_100"]["gained_exact"], [257, 281])
+        self.assertTrue(compare["rule_holds"])
+        self.assertEqual(compare["stages_changed"], [259])
+        self.assertEqual((compare["core_hours_first_95"], compare["core_hours_first"], compare["speedup_first"]),
+                         (66.48, 37.98, 1.75))
+        self.assertEqual(compare["per_case"]["281"]["result"][1], [2e-06, 3])
+        rows = {r["seed"]: r for r in json.loads((folder / "two-pass-10k.json").read_text())}
+        self.assertEqual(rows[281]["search"], "keep-one")
+        self.assertTrue(rows[281]["true_perfect"])
+        check = json.loads((folder / "check.json").read_text())
+        self.assertAlmostEqual(sum(check["core_hours"].values()), 40.35, delta=0.01)
+        self.assertEqual(len(list((folder / "first-part").glob("case-*.json"))), 16)
+
     def test_two_pass_cut_evidence(self):
         """#101: a 10,000-triple two-pass cut keeps 257 exact, so the 16-case rerun is allowed."""
         import json

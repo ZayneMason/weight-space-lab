@@ -258,3 +258,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [TWO_PASS_REPAIR.md](TWO_PASS_REPAIR.md) (roadmap #100) reruns #95's repair on its 16 three-stage cases with a two-pass committee at 2,000 triples: the first part is 2.16 times cheaper, but 257 leaves the line (its pick shares no edit with the broken weights), so 14 of 16 are under it against 15 and the change is not adopted.
 
 [TWO_PASS_CUT.md](TWO_PASS_CUT.md) (roadmap #101) reruns case 257 at two-pass cuts of 5,000, 10,000 and 20,000 triples: 10,000 is the smallest that keeps it exact, on #95's pick, at about #100's cost, so #102 reruns the 16 cases at 10,000.
+
+[TWO_PASS_10K.md](TWO_PASS_10K.md) (roadmap #102) reruns #95's repair on its 16 three-stage cases with a two-pass committee at 10,000 triples: all 16 results are under the line and 14 exact (#95: 15 and 13), 281 becomes exact through the keep-one search, and the first part is 1.75 times cheaper, so the cut is adopted.

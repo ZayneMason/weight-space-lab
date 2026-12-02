@@ -1910,6 +1910,24 @@ line and no exact is lost against #95.
 
 **Cost.** CPU, about 32 to 40 core-hours, near #100's 32.59.
 
+**Status (December 2): done, the rule holds.** All 16 results are under the line (#95: 15) and 14 exact (#95: 13): no
+case leaves the line and no exact is lost, and 281 becomes exact because its pick missed a final label and so got the
+keep-one search. The first part took 37.98 core-hours against #95's 66.48 (1.75 times). Adopted. 40.35 core-hours. See
+[TWO_PASS_10K.md](../experiments/locate-repair/TWO_PASS_10K.md).
+
+## 103. Run the keep-one search on #95's picks where the keep-two search fell short
+
+*Added December 2 after #102.*
+
+#102 made 281 exact without a better pick: its pick missed one final label, so the keep-one search ran instead of the
+keep-two search, and it found the true triple. In #95, 281's pick fit every label and the keep-two search's only
+perfect fit was the pick itself. Run the keep-one search, then the duel and line step, on #95's own picks and labels
+for 281 and for 258 and 267, the two cases every run leaves at two faults found, and record whether the true triple was
+among the triples #95's keep-two search fitted. The rule, fixed before running: if the keep-one search makes 281 exact
+on #95's pick, a later item tests running both searches on every case where the pick is not exact.
+
+**Cost.** CPU, about 1 to 2 core-hours.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
