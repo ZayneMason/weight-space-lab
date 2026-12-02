@@ -1,0 +1,124 @@
+{
+ "seeds": [
+  257
+ ],
+ "width": 32,
+ "repair65": {
+  "under_0.01%": 0,
+  "under_0.1%": 1,
+  "exact": 0,
+  "median": 0.000406,
+  "over_line": {
+   "257": 0.000406
+  }
+ },
+ "pick": {
+  "under_0.01%": 0,
+  "under_0.1%": 1,
+  "exact": 0,
+  "median": 0.000406,
+  "over_line": {
+   "257": 0.000406
+  }
+ },
+ "duel": {
+  "under_0.01%": 1,
+  "under_0.1%": 1,
+  "exact": 1,
+  "median": 4e-06,
+  "over_line": {}
+ },
+ "gated_line": {
+  "under_0.01%": 1,
+  "under_0.1%": 1,
+  "exact": 1,
+  "median": 4e-06,
+  "over_line": {}
+ },
+ "result": {
+  "under_0.01%": 1,
+  "under_0.1%": 1,
+  "exact": 1,
+  "median": 4e-06,
+  "over_line": {}
+ },
+ "result_vs_pick": {
+  "closer": [
+   257
+  ],
+  "further": [],
+  "gained": [
+   257
+  ],
+  "lost": [],
+  "gained_exact": [
+   257
+  ],
+  "lost_exact": []
+ },
+ "result_vs_gated_line": {
+  "closer": [],
+  "further": [],
+  "gained": [],
+  "lost": [],
+  "gained_exact": [],
+  "lost_exact": []
+ },
+ "keep_one": [
+  257
+ ],
+ "with_candidates": [
+  257
+ ],
+ "true_perfect": [
+  257
+ ],
+ "took_other": [
+  257
+ ],
+ "flat": [
+  257
+ ],
+ "triples_fitted": {
+  "keep-one": 2000,
+  "keep-two": 0
+ },
+ "labels_asked": {
+  "duel": 119,
+  "line": 32
+ },
+ "core_hours": {
+  "first_part": 2.9490555555555558,
+  "keep_one_search": 0.2813333333333333,
+  "keep_two_search": 0.0,
+  "duel_and_line": 0.006666666666666667
+ },
+ "per_case": {
+  "257": {
+   "repair65": [
+    0.000406,
+    1
+   ],
+   "pick": [
+    0.000406,
+    1
+   ],
+   "duel": [
+    4e-06,
+    3
+   ],
+   "gated_line": [
+    4e-06,
+    3
+   ],
+   "result": [
+    4e-06,
+    3
+   ],
+   "search": "keep-one",
+   "searched": 2000,
+   "candidates": 7,
+   "winner": "t1"
+  }
+ }
+}

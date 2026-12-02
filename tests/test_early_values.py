@@ -1080,6 +1080,30 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_two_pass_cut_evidence(self):
+        """#101: a 10,000-triple two-pass cut keeps 257 exact, so the 16-case rerun is allowed."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/two-pass-cut"
+        summary = json.loads((folder / "summary.json").read_text())
+        self.assertEqual(summary["seed"], 257)
+        self.assertEqual(summary["triples_71_in_99"], 116354)
+        self.assertEqual(summary["run_95"]["result"], [4e-06, 3])
+        self.assertEqual(summary["run_100"]["result"], [0.000439, 0])
+        cuts = summary["cuts"]
+        self.assertEqual(sorted(cuts, key=int), ["5000", "10000", "20000"])
+        self.assertEqual([cuts[c]["exact"] for c in ("5000", "10000", "20000")], [False, True, True])
+        self.assertEqual(cuts["5000"]["result"], [2e-06, 2])
+        self.assertTrue(cuts["5000"]["under_line"])
+        for c in ("10000", "20000"):
+            self.assertEqual(cuts[c]["pick_arm"], summary["run_95"]["pick_arm"])
+            self.assertEqual(cuts[c]["pick"], summary["run_95"]["pick"])
+            self.assertEqual(cuts[c]["result"], summary["run_95"]["result"])
+        self.assertEqual(summary["smallest_exact"], 10000)
+        self.assertTrue(summary["rerun_allowed"])
+        self.assertAlmostEqual(summary["core_hours"], 9.46, delta=0.01)
+        for c in cuts:
+            self.assertTrue((folder / c / "first-part" / "case-257.json").exists())
+
     def test_two_pass_repair_evidence(self):
         """#100: a 2,000-triple two-pass committee halves the first part but loses 257, so it is not adopted."""
         import json

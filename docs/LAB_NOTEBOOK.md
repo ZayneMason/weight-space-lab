@@ -8,6 +8,22 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-02 — Roadmap #101: find a two-pass cut that keeps 257 exact
+
+Reran #100's order on case 257 alone with the two-pass cut at 5,000, 10,000 and 20,000 triples and compared each with
+#95 and #100. Details in [TWO_PASS_CUT.md](../experiments/locate-repair/TWO_PASS_CUT.md).
+
+**Measured.** 10,000 is the smallest cut that keeps 257 exact: at 10,000 and 20,000 the pick is #95's (same arm, same
+three edited weights), and the result is #95's 0.0004% with all three faults found. At 5,000 the pick comes from
+another arm but keeps one true edit, so the result is 0.0002% with two faults found. 10,000 is 8.6% of 257's triples,
+under the rule's fifth, so the 16-case rerun is allowed. The first part took 10,195 to 10,617 seconds at every cut,
+against 10,264 at #100's 2,000 and 20,005 in #95. 9.46 core-hours.
+
+**Interpretation.** The cut size costs little between 2,000 and 20,000 (inferred: the first pass dominates), so a
+larger cut keeps most of #100's saving on 257. #102 reruns the 16 cases at 10,000.
+
+---
+
 ## 2026-12-02 — Roadmap #100: rerun #95's repair with a two-pass committee at 2,000 triples
 
 Reran #95's whole order on its 16 three-stage cases with one change: every committee build refines all triples from
