@@ -1982,6 +1982,25 @@ case leaves the line and no exact is lost against #95.
 
 **Cost.** CPU, about 15 to 25 core-hours (about 200 refits of 6 seconds per keep-two case, more on keep-one cases).
 
+**Status (December 2): done, adopted.** [RESTART_SEARCH.md](../experiments/locate-repair/RESTART_SEARCH.md): all 50
+cases end under the line, up from 49, and 32 are exact, up from 31, with none lost; 281's search now fits its true
+triple and the duel takes it. The search costs 21.6 core-hours against #95's 4.9 and the duel asks 997 more labels;
+25.8 core-hours in all.
+
+## 107. Restart only where the stock search finds at most one perfect fit
+
+*Added December 2 after #106.*
+
+#106's restarts fixed 281 but made the search 4.4 times as costly, and only 281 needed them. On 281 the stock search's
+only perfect fit was the pick, so the duel had nothing to weigh it against. Gate the restarts: run #95's stock search,
+and only on a case where it leaves at most one perfect fit, rerun the search with #106's restarts. From #95's and
+#106's evidence, list the gated cases and the gated pipeline's results and cost, and rerun the gated cases' searches
+to confirm they match #106's. The rule, fixed before computing: adopt the gate if it keeps #106's 50 under the line
+and 32 exact with a search under a third of #106's core-hours. The gate is chosen after seeing #106's 50 cases, so a
+later item tests it on fresh seeds.
+
+**Cost.** CPU, about 1 to 5 core-hours (the gated cases' searches rerun; the rest is read from evidence).
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
