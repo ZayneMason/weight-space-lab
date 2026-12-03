@@ -1,0 +1,117 @@
+{
+ "gated": [
+  250,
+  252,
+  272,
+  281,
+  292
+ ],
+ "cases": {
+  "250": {
+   "stock_matches_95": true,
+   "restart_different_from_106": [],
+   "stock_search_seconds": 206.1,
+   "restart_search_seconds": 518.0,
+   "search_seconds_95": 287.0,
+   "search_seconds_106": 708.1,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 96,
+    "improved": 25,
+    "made_perfect": 0
+   }
+  },
+  "252": {
+   "stock_matches_95": true,
+   "restart_different_from_106": [],
+   "stock_search_seconds": 932.6,
+   "restart_search_seconds": 4198.8,
+   "search_seconds_95": 1291.8,
+   "search_seconds_106": 5069.4,
+   "cache": {
+    "stored": 2000,
+    "reused": 2000,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 2000,
+    "restarted": 954,
+    "improved": 527,
+    "made_perfect": 0
+   }
+  },
+  "272": {
+   "stock_matches_95": true,
+   "restart_different_from_106": [],
+   "stock_search_seconds": 159.0,
+   "restart_search_seconds": 1273.5,
+   "search_seconds_95": 214.9,
+   "search_seconds_106": 1473.6,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 285,
+    "improved": 157,
+    "made_perfect": 1
+   }
+  },
+  "281": {
+   "stock_matches_95": true,
+   "restart_different_from_106": [],
+   "stock_search_seconds": 207.3,
+   "restart_search_seconds": 1045.5,
+   "search_seconds_95": 231.8,
+   "search_seconds_106": 1136.4,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 197,
+    "improved": 74,
+    "made_perfect": 2
+   }
+  },
+  "292": {
+   "stock_matches_95": true,
+   "restart_different_from_106": [],
+   "stock_search_seconds": 207.1,
+   "restart_search_seconds": 864.3,
+   "search_seconds_95": 243.9,
+   "search_seconds_106": 1135.3,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 159,
+    "improved": 109,
+    "made_perfect": 0
+   }
+  }
+ },
+ "all_match_106": true,
+ "all_stock_match_95": true,
+ "core_hours": {
+  "search_95_other_45": 4.265,
+  "gated_5_stock_and_restarts": 2.67,
+  "gated_5_in_107": 3.276,
+  "search_gated": 6.935,
+  "search_106": 21.62
+ },
+ "third_of_106": 7.207,
+ "rule_holds": true
+}
