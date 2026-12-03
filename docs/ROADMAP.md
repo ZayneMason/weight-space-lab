@@ -2074,6 +2074,26 @@ not anchored on the pick on those cases; otherwise, 224 is recorded as a rare fa
 
 **Cost.** Under 0.1 core-hours (read from evidence).
 
+**Status (December 3): done; the rule does not hold, so the search line of work stops.**
+[PICK_FAULTS.md](../experiments/locate-repair/PICK_FAULTS.md): 1 of 100 picks (224) holds no broken weight, 8 hold
+one, 29 two and 62 three. Four of the five searches that cannot reach all three faults still end under the line with
+1 found. 7 cases end with fewer faults found than their pick held, all under the line.
+
+## 112. Read the duel rounds where the repair ends with fewer faults than the pick held
+
+*Added December 3 after #111.*
+
+On 7 of the 100 width-32 cases (216, 239, 241, 243, 246, 276, 295) the duel takes a refit holding fewer broken
+weights than the pick, and all 7 stay under the line. On 276 the winner ties the true triple on all 60 duel labels.
+From #95's and #109's evidence, read each of the 7 duels: whether the winner tied, on its final labels, a candidate
+holding more broken weights, and whether a tie-break known at run time (keep the tied candidate sharing the most
+weights with the pick) would choose that candidate, and how it would change the other 93 cases' winners. The rule,
+fixed before computing: if the tie-break keeps a candidate with more broken weights on at least 4 of the 7 and
+changes no other case's winner to one holding fewer, a later item reruns the duel with it; otherwise the duel's
+choice is recorded as sound for behaviour and exactness is left as it is.
+
+**Cost.** Under 0.1 core-hours (read from evidence).
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

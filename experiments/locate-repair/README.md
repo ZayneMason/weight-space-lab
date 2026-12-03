@@ -276,3 +276,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [GATED_FRESH.md](GATED_FRESH.md) (roadmap #109) tests #108's gated restarts on #92's and #93's 50 width-32 cases: the gate fires on 10, all already exact, and loses nothing (49 under the line, 35 exact), but changes no outcome and costs 2.45 times the stock search; the one case over the line has a pick with no broken weight.
 
 [NARROW_GATE.md](NARROW_GATE.md) (roadmap #110) restricts the gated restarts to keep-two searches: over #108's and #109's 100 width-32 cases it gives the same results as #109's gate and cuts the restarted search from 8.89 to 3.16 core-hours, 1.33 times the stock search in all.
+
+[PICK_FAULTS.md](PICK_FAULTS.md) (roadmap #111) counts the broken weights in each of the 100 width-32 picks: 62 hold all three, 29 two, 8 one and only 224 none, so 224 is recorded as a rare failure and the search line of work stops; four of the five searches that cannot reach all three faults still end under the line.
