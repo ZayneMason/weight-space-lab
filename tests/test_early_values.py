@@ -1080,6 +1080,21 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_duel_ties_evidence(self):
+        """#112: a tie-break keeping the pick's triple helps #111's 7 cases but costs 202 and 234 a broken weight."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/duel-ties/duel-ties.json").read_text())
+        self.assertEqual(len(result["seeds"]), 100)
+        self.assertEqual(result["duels"], 96)
+        self.assertEqual(result["no_duel"], [219, 220, 228, 252])
+        self.assertEqual((len(result["pick_tied"]), len(result["refits_tied_without_pick"])), (25, 65))
+        self.assertEqual(len(result["tied_top"]), 87)
+        self.assertEqual(result["more"], [216, 239, 241, 243, 246, 276, 295])
+        self.assertEqual(result["fewer"], [202, 234])
+        self.assertEqual(len(result["changed"]), 25)
+        self.assertFalse(result["rule_holds"])
+        self.assertTrue(all(c["true_tied"] for c in result["seven"].values()))
+
     def test_pick_faults_evidence(self):
         """#111: only 224's pick holds no broken weight, so the rule for an unanchored search does not hold."""
         import json

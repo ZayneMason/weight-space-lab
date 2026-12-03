@@ -2094,6 +2094,26 @@ choice is recorded as sound for behaviour and exactness is left as it is.
 
 **Cost.** Under 0.1 core-hours (read from evidence).
 
+**Status (December 3): done; the rule does not hold, so the duel stays as it is.**
+[DUEL_TIES.md](../experiments/locate-repair/DUEL_TIES.md): all 7 cases are ties, and 87 of the 96 duels end tied. The
+tie-break keeps more broken weights on all 7 but fewer on 202 and 234 (3 to 2); on 24 of its 25 changes it takes the
+pick's own triple refitted. Counted by broken weights, 70 exact against 67.
+
+## 113. Run the adopted width-32 repair on 50 fresh seeds
+
+*Added December 3 after #112.*
+
+Two changes were adopted on the same width-32 cases they were chosen on: #102's two-pass committee at 10,000 triples
+in the first part (#95's 16 three-stage cases) and #110's narrow gate in the search (#95's and #109's 100 cases). On 50
+width-32 seeds not used before, run the whole repair with both: #102's first part, #95's search, duel and line step,
+and #108's restarts with reuse where a keep-two search leaves at most one perfect fit. Report under the line, exact and
+over, the gate's cases and what they change, and the core-hours of each part. The rule, fixed before running: keep
+both changes if at least 48 of the 50 end under the line; otherwise a later item reruns the failing cases with #95's
+first part and stock search to find which change is at fault.
+
+**Cost.** CPU, about 60 to 70 core-hours: #102's first part at about 1.2 core-hours a case and the search at about
+0.13.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

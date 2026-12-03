@@ -8,6 +8,23 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-03 — Roadmap #112: read the duel rounds where the repair ends with fewer faults than the pick held
+
+From #95's, #109's and #110's evidence, read all 96 duels among the 100 width-32 cases and tried a run-time tie-break
+(keep the tied refit sharing the most weights with the pick). Details in
+[DUEL_TIES.md](../experiments/locate-repair/DUEL_TIES.md).
+
+**Measured.** All 7 of #111's cases are ties: a refit holding as many broken weights as the pick gets as many labels
+right as the winner. 87 of 96 duels end tied. The tie-break keeps more broken weights on all 7 but fewer on 202 and
+234, so the rule (no loss elsewhere) does not hold. On 24 of its 25 changes it takes the pick's own triple refitted.
+Counted by broken weights it would end 70 exact against 67. Read from evidence.
+
+**Interpretation.** The duel cannot split tied refits from its labels, and the choice among them barely changes
+behaviour (all 7 stay under the line). Keeping the pick's triple helps only when the pick holds no wrong weight, which
+is not known at run time. The duel stays as it is; #113 tests the adopted changes on fresh width-32 seeds.
+
+---
+
 ## 2026-12-03 — Roadmap #111: count the picks that hold fewer than two broken weights
 
 From #95's, #109's and #110's evidence, counted how many broken weights each of the 100 width-32 picks holds, whether
