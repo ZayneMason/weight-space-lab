@@ -1080,6 +1080,21 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_pick_faults_evidence(self):
+        """#111: only 224's pick holds no broken weight, so the rule for an unanchored search does not hold."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/pick-faults/pick-faults.json").read_text())
+        self.assertEqual(len(result["seeds"]), 100)
+        self.assertEqual(result["pick_holds"], {"0": 1, "1": 8, "2": 29, "3": 62})
+        self.assertEqual(result["by_holds"]["0"]["seeds"], [224])
+        self.assertEqual(result["unreachable"], [210, 215, 224, 230, 283])
+        self.assertEqual(result["unreachable_under_line"], [210, 215, 230, 283])
+        self.assertEqual(result["over_line"], [224])
+        self.assertEqual((result["under_line"], result["exact"]), (99, 67))
+        self.assertFalse(result["rule_holds"])
+        fewer = [s for s, c in result["per_case"].items() if c["result"][1] < c["pick_holds"]]
+        self.assertEqual(fewer, ["216", "239", "241", "243", "246", "276", "295"])
+
     def test_narrow_gate_evidence(self):
         """#110: restarting only keep-two searches keeps every result and cuts the restarted search by 64%."""
         import json

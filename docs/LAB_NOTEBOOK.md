@@ -8,6 +8,23 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-03 — Roadmap #111: count the picks that hold fewer than two broken weights
+
+From #95's, #109's and #110's evidence, counted how many broken weights each of the 100 width-32 picks holds, whether
+its search could reach all three, and where it ends. Details in
+[PICK_FAULTS.md](../experiments/locate-repair/PICK_FAULTS.md).
+
+**Measured.** 62 picks hold all three broken weights, 29 hold two, 8 hold one and 1 (224) holds none, so the rule
+(at least 3 with none) does not hold and 224 is recorded as a rare failure. Five keep-two searches cannot reach all
+three faults; four of them (210, 215, 230, 283) still end under the line with 1 fault found. 7 cases end with fewer
+faults found than their pick held, all under the line. 99 under the line, 67 exact. Read from evidence.
+
+**Interpretation.** The search line of work stops here: the only failure in 100 is the only pick with no broken
+weight. Exactness is lost in the duel on 7 cases; #112 reads their duel rounds for ties a run-time tie-break could
+settle.
+
+---
+
 ## 2026-12-03 — Roadmap #110: restrict the gated restarts to keep-two searches
 
 From #108's and #109's runs, compared #109's gate with one that restarts only keep-two searches, over both sets'
