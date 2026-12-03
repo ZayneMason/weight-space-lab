@@ -2020,6 +2020,24 @@ core-hours. The gate was chosen after seeing #106's cases, so a later item tests
 
 **Cost.** CPU, about 2 to 4 core-hours (the 5 gated cases' stock searches and restarts, 252 the largest).
 
+**Status (December 3): done, adopted pending fresh seeds.** [REUSE_FITS.md](../experiments/locate-repair/REUSE_FITS.md):
+all 5 gated cases match #106, every restart-pass fit came from the cache, and the gated search takes 6.94 core-hours
+(7.09 with #95's own stock timings) against the 7.21 allowed: 1.4 times #95's search cost instead of #106's 4.4.
+
+## 109. Test the gated restarts on #92's and #93's 50 width-32 cases
+
+*Added December 3 after #108.*
+
+#107 chose its gate (restart only where the stock search leaves at most one perfect fit) after seeing #95's 50 cases,
+and #108 made it cheap there. Seeds 200 to 249 at H = 32 have first parts and final labels from #92 and #93, which ran
+#95's order without the screened keep-one search. From those first parts and labels, run #95's search, duel and line
+step (with its screen), then, on each case where that search leaves at most one perfect fit, #108's gated restarts
+with reuse. The rule, fixed before running: adopt the gated restarts for later runs if no case that #95's pipeline puts
+under the line leaves it and no exact is lost. Report how many cases the gate fires on, how many results over the line
+or short of exact it changes, and the search cost against #95's pipeline on the same cases.
+
+**Cost.** CPU, about 10 to 15 core-hours (#95's search, duel and line step on 50 cases, and the gated restarts).
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

@@ -270,3 +270,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [RESTART_SEARCH.md](RESTART_SEARCH.md) (roadmap #106) reruns #95's 50 cases with the fitter restarted from its grid's 20 best points on every search fit that misses 1 to 30 labels: all 50 end under the line and 32 are exact, up from 49 and 31, with none lost, at 4.4 times #95's search cost.
 
 [GATED_RESTARTS.md](GATED_RESTARTS.md) (roadmap #107) restarts the fitter only on the 5 of #95's 50 cases where the stock search leaves at most one perfect fit: it keeps #106's 50 under the line and 32 exact, but its search takes 7.54 core-hours, just over a third of #106's, so it is not adopted as it stands.
+
+[REUSE_FITS.md](REUSE_FITS.md) (roadmap #108) reruns #107's 5 gated cases with the restarted search reusing the stock search's cached fits: all 5 match #106 and the gated search takes 6.94 core-hours, under a third of #106's, so the gate with reuse is adopted pending fresh seeds.

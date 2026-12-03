@@ -1080,6 +1080,22 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_reuse_fits_evidence(self):
+        """#108: reusing the stock fits, the 5 gated cases match #106 and the gated search is under a third of #106's."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/reuse-fits/reuse-fits.json").read_text())
+        self.assertEqual(result["gated"], [250, 252, 272, 281, 292])
+        self.assertTrue(result["all_match_106"])
+        self.assertTrue(result["all_stock_match_95"])
+        for case in result["cases"].values():
+            self.assertEqual(case["cache"]["missed"], 0)
+            self.assertEqual(case["cache"]["reused"], case["cache"]["stored"])
+        self.assertEqual(sum(c["cache"]["reused"] for c in result["cases"].values()), 3912)
+        hours = result["core_hours"]
+        self.assertEqual((hours["search_gated"], result["third_of_106"]), (6.935, 7.207))
+        self.assertLess(hours["search_gated"], hours["gated_5_in_107"] + hours["search_95_other_45"])
+        self.assertTrue(result["rule_holds"])
+
     def test_gated_restarts_evidence(self):
         """#107: the gate restarts 5 cases and keeps 50 under the line, but its search is over a third of #106's."""
         import json

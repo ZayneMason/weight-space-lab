@@ -8,6 +8,21 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-03 — Roadmap #108: reuse the stock search's fits in the gated restarts
+
+Ran #107's 5 gated cases twice in one process: #95's stock search caching every fit, then #106's restarted search
+drawing each triple's stock fit from the cache and restarting only the fits that miss 1 to 30 labels. Details in
+[REUSE_FITS.md](../experiments/locate-repair/REUSE_FITS.md).
+
+**Measured.** All 5 restart passes match #106 and all 5 stock passes match #95; every search fit on the restart pass
+came from the cache. The gated search comes to 6.94 core-hours (7.09 with #95's own stock timings), under the 7.21
+the rule allows, so the rule holds and the gate with reuse is adopted. 2.7 core-hours.
+
+**Interpretation.** Gated restarts with reuse give #106's 50 under the line and 32 exact at 1.4 times #95's search
+cost instead of 4.4. The gate was chosen on these cases; #109 tests it on #92's and #93's 50 width-32 cases.
+
+---
+
 ## 2026-12-03 — Roadmap #107: restart only where the stock search finds at most one perfect fit
 
 Gated #106's restarts to the cases where #95's stock search leaves at most one perfect fit, read the gated pipeline's
