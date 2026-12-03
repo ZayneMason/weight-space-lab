@@ -274,3 +274,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [REUSE_FITS.md](REUSE_FITS.md) (roadmap #108) reruns #107's 5 gated cases with the restarted search reusing the stock search's cached fits: all 5 match #106 and the gated search takes 6.94 core-hours, under a third of #106's, so the gate with reuse is adopted pending fresh seeds.
 
 [GATED_FRESH.md](GATED_FRESH.md) (roadmap #109) tests #108's gated restarts on #92's and #93's 50 width-32 cases: the gate fires on 10, all already exact, and loses nothing (49 under the line, 35 exact), but changes no outcome and costs 2.45 times the stock search; the one case over the line has a pick with no broken weight.
+
+[NARROW_GATE.md](NARROW_GATE.md) (roadmap #110) restricts the gated restarts to keep-two searches: over #108's and #109's 100 width-32 cases it gives the same results as #109's gate and cuts the restarted search from 8.89 to 3.16 core-hours, 1.33 times the stock search in all.

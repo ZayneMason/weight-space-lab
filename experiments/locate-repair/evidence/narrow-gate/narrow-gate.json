@@ -1,0 +1,412 @@
+{
+ "seeds": [
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252,
+  253,
+  254,
+  255,
+  256,
+  257,
+  258,
+  259,
+  260,
+  261,
+  262,
+  263,
+  264,
+  265,
+  266,
+  267,
+  268,
+  269,
+  270,
+  271,
+  272,
+  273,
+  274,
+  275,
+  276,
+  277,
+  278,
+  279,
+  280,
+  281,
+  282,
+  283,
+  284,
+  285,
+  286,
+  287,
+  288,
+  289,
+  290,
+  291,
+  292,
+  293,
+  294,
+  295,
+  296,
+  297,
+  298,
+  299
+ ],
+ "gated_wide": [
+  200,
+  203,
+  219,
+  220,
+  222,
+  226,
+  228,
+  236,
+  237,
+  247,
+  250,
+  252,
+  272,
+  281,
+  292
+ ],
+ "gated_narrow": [
+  200,
+  203,
+  222,
+  236,
+  237,
+  247,
+  250,
+  272,
+  281,
+  292
+ ],
+ "dropped": [
+  219,
+  220,
+  226,
+  228,
+  252
+ ],
+ "result_wide": {
+  "95": {
+   "under_0.01%": 50,
+   "under_0.1%": 50,
+   "exact": 32,
+   "median": 7.499999999999999e-06,
+   "over_line": {}
+  },
+  "109": {
+   "under_0.01%": 49,
+   "under_0.1%": 50,
+   "exact": 35,
+   "median": 1e-05,
+   "over_line": {
+    "224": 0.000211
+   }
+  }
+ },
+ "result_narrow": {
+  "95": {
+   "under_0.01%": 50,
+   "under_0.1%": 50,
+   "exact": 32,
+   "median": 7.499999999999999e-06,
+   "over_line": {}
+  },
+  "109": {
+   "under_0.01%": 49,
+   "under_0.1%": 50,
+   "exact": 35,
+   "median": 1e-05,
+   "over_line": {
+    "224": 0.000211
+   }
+  }
+ },
+ "same_results": true,
+ "differ": [],
+ "duel_labels_wide": 6171,
+ "duel_labels_narrow": 6105,
+ "duel_labels_stock": 5840,
+ "restart_core_hours_wide": 8.888,
+ "restart_core_hours_narrow": 3.159,
+ "stock_search_core_hours": 9.497,
+ "rule_holds": true,
+ "per_gated_case": {
+  "200": {
+   "set": "109",
+   "search": "keep-two",
+   "stock": [
+    8e-06,
+    3
+   ],
+   "restart": [
+    8e-06,
+    3
+   ],
+   "restart_search_seconds": 2346.2,
+   "duel_stock": 0,
+   "duel_restart": 0
+  },
+  "203": {
+   "set": "109",
+   "search": "keep-two",
+   "stock": [
+    1.9e-05,
+    3
+   ],
+   "restart": [
+    1.9e-05,
+    3
+   ],
+   "restart_search_seconds": 525.1,
+   "duel_stock": 0,
+   "duel_restart": 0
+  },
+  "219": {
+   "set": "109",
+   "search": "keep-one",
+   "stock": [
+    1.1e-05,
+    3
+   ],
+   "restart": [
+    1.1e-05,
+    3
+   ],
+   "restart_search_seconds": 8381.7,
+   "duel_stock": 0,
+   "duel_restart": 0
+  },
+  "220": {
+   "set": "109",
+   "search": "keep-one",
+   "stock": [
+    3.1e-05,
+    3
+   ],
+   "restart": [
+    3.1e-05,
+    3
+   ],
+   "restart_search_seconds": 3434.8,
+   "duel_stock": 0,
+   "duel_restart": 66
+  },
+  "222": {
+   "set": "109",
+   "search": "keep-two",
+   "stock": [
+    1e-05,
+    3
+   ],
+   "restart": [
+    1e-05,
+    3
+   ],
+   "restart_search_seconds": 1283.6,
+   "duel_stock": 4,
+   "duel_restart": 4
+  },
+  "226": {
+   "set": "109",
+   "search": "keep-one",
+   "stock": [
+    2.3e-05,
+    3
+   ],
+   "restart": [
+    2.3e-05,
+    3
+   ],
+   "restart_search_seconds": 2392.6,
+   "duel_stock": 18,
+   "duel_restart": 18
+  },
+  "228": {
+   "set": "109",
+   "search": "keep-one",
+   "stock": [
+    7e-06,
+    3
+   ],
+   "restart": [
+    7e-06,
+    3
+   ],
+   "restart_search_seconds": 2215.8,
+   "duel_stock": 0,
+   "duel_restart": 0
+  },
+  "236": {
+   "set": "109",
+   "search": "keep-two",
+   "stock": [
+    7e-06,
+    3
+   ],
+   "restart": [
+    7e-06,
+    3
+   ],
+   "restart_search_seconds": 970.2,
+   "duel_stock": 11,
+   "duel_restart": 11
+  },
+  "237": {
+   "set": "109",
+   "search": "keep-two",
+   "stock": [
+    2.8e-05,
+    3
+   ],
+   "restart": [
+    4e-05,
+    3
+   ],
+   "restart_search_seconds": 1015.0,
+   "duel_stock": 0,
+   "duel_restart": 100
+  },
+  "247": {
+   "set": "109",
+   "search": "keep-two",
+   "stock": [
+    4e-06,
+    3
+   ],
+   "restart": [
+    4e-06,
+    3
+   ],
+   "restart_search_seconds": 1530.4,
+   "duel_stock": 30,
+   "duel_restart": 30
+  },
+  "250": {
+   "set": "95",
+   "search": "keep-two",
+   "stock": [
+    2e-06,
+    3
+   ],
+   "restart": [
+    2e-06,
+    3
+   ],
+   "restart_search_seconds": 518.0,
+   "duel_stock": 20,
+   "duel_restart": 20
+  },
+  "252": {
+   "set": "95",
+   "search": "keep-one",
+   "stock": [
+    2.1e-05,
+    3
+   ],
+   "restart": [
+    2.1e-05,
+    3
+   ],
+   "restart_search_seconds": 4198.8,
+   "duel_stock": 0,
+   "duel_restart": 0
+  },
+  "272": {
+   "set": "95",
+   "search": "keep-two",
+   "stock": [
+    4e-06,
+    3
+   ],
+   "restart": [
+    4e-06,
+    3
+   ],
+   "restart_search_seconds": 1273.5,
+   "duel_stock": 83,
+   "duel_restart": 82
+  },
+  "281": {
+   "set": "95",
+   "search": "keep-two",
+   "stock": [
+    0.000224,
+    2
+   ],
+   "restart": [
+    3e-06,
+    3
+   ],
+   "restart_search_seconds": 1045.5,
+   "duel_stock": 11,
+   "duel_restart": 177
+  },
+  "292": {
+   "set": "95",
+   "search": "keep-two",
+   "stock": [
+    1.5e-05,
+    3
+   ],
+   "restart": [
+    1.5e-05,
+    3
+   ],
+   "restart_search_seconds": 864.3,
+   "duel_stock": 1,
+   "duel_restart": 1
+  }
+ }
+}

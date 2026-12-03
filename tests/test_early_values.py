@@ -1080,6 +1080,22 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_narrow_gate_evidence(self):
+        """#110: restarting only keep-two searches keeps every result and cuts the restarted search by 64%."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/narrow-gate/narrow-gate.json").read_text())
+        self.assertEqual(len(result["seeds"]), 100)
+        self.assertEqual(result["dropped"], [219, 220, 226, 228, 252])
+        self.assertEqual(len(result["gated_wide"]), 15)
+        self.assertEqual(len(result["gated_narrow"]), 10)
+        self.assertTrue(result["same_results"])
+        self.assertEqual(result["differ"], [])
+        self.assertEqual((result["restart_core_hours_wide"], result["restart_core_hours_narrow"]), (8.888, 3.159))
+        self.assertEqual((result["duel_labels_stock"], result["duel_labels_narrow"]), (5840, 6105))
+        self.assertTrue(result["rule_holds"])
+        not_exact = [s for s, v in result["per_gated_case"].items() if v["stock"][1] != 3]
+        self.assertEqual(not_exact, ["281"])
+
     def test_gated_fresh_evidence(self):
         """#109: on seeds 200 to 249 the gate fires on 10 already-exact cases and loses nothing."""
         import json

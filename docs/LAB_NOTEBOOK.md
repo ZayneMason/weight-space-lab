@@ -8,6 +8,21 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-03 — Roadmap #110: restrict the gated restarts to keep-two searches
+
+From #108's and #109's runs, compared #109's gate with one that restarts only keep-two searches, over both sets'
+100 width-32 cases. Details in [NARROW_GATE.md](../experiments/locate-repair/NARROW_GATE.md).
+
+**Measured.** Dropping the 5 gated keep-one cases changes no result, and the restarted search falls from 8.89 to 3.16
+core-hours, so the rule holds and the narrower gate is adopted. 14 of the 15 cases #109's gate restarts were already
+exact; only 281 needed it. With the narrower gate the search costs 12.66 core-hours against the stock 9.50 over 100
+cases. Read from evidence.
+
+**Interpretation.** The restarts now cost a third more than the stock search and fix 1 case in 100, on the set the
+gate was chosen on. The remaining failure is a pick with no broken weight (224); #111 counts how often that happens.
+
+---
+
 ## 2026-12-03 — Roadmap #109: test the gated restarts on #92's and #93's 50 width-32 cases
 
 From #92's and #93's first parts and final labels (seeds 200 to 249), ran #95's search, duel and line step, then

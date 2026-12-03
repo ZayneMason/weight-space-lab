@@ -2056,6 +2056,24 @@ these 100 cases, so a later run on fresh first parts should test it.
 
 **Cost.** Under 0.1 core-hours (read from evidence).
 
+**Status (December 3): done, adopted pending fresh first parts.**
+[NARROW_GATE.md](../experiments/locate-repair/NARROW_GATE.md): restarting only keep-two searches gives the same
+results as #109's gate on all 100 cases and cuts the restarted search from 8.89 to 3.16 core-hours (64%); the search
+then costs 1.33 times the stock search. 14 of the 15 cases #109's gate restarts were already exact.
+
+## 111. Count the picks that hold fewer than two broken weights
+
+*Added December 3 after #110.*
+
+The one case still over the line after #109, 224, has a pick that holds none of its three broken weights, which the
+keep-two search (two of the pick's weights kept) and the keep-one search (one kept) cannot reach. From #95's and #109's
+evidence over the 100 width-32 cases, count how many picks hold 0, 1, 2 or 3 broken weights, which search each case
+ran, how many of its triples could hold all three faults, and where each case ends (under the line, exact, or over).
+The rule, fixed before computing: if at least 3 of the 100 picks hold no broken weight, a later item tries a search
+not anchored on the pick on those cases; otherwise, 224 is recorded as a rare failure and the line of work stops here.
+
+**Cost.** Under 0.1 core-hours (read from evidence).
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
