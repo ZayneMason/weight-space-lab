@@ -1,0 +1,1576 @@
+{
+ "seeds": [
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  210,
+  211,
+  212,
+  213,
+  214,
+  215,
+  216,
+  217,
+  218,
+  219,
+  220,
+  221,
+  222,
+  223,
+  224,
+  225,
+  226,
+  227,
+  228,
+  229,
+  230,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248,
+  249
+ ],
+ "gate": 1,
+ "gated": [
+  200,
+  203,
+  219,
+  220,
+  222,
+  226,
+  228,
+  236,
+  237,
+  247
+ ],
+ "gated_search": {
+  "200": "keep-two",
+  "203": "keep-two",
+  "219": "keep-one",
+  "220": "keep-one",
+  "222": "keep-two",
+  "226": "keep-one",
+  "228": "keep-one",
+  "236": "keep-two",
+  "237": "keep-two",
+  "247": "keep-two"
+ },
+ "result_92_93": {
+  "under_0.01%": 49,
+  "under_0.1%": 50,
+  "exact": 34,
+  "median": 1e-05,
+  "over_line": {
+   "224": 0.000211
+  }
+ },
+ "result_stock": {
+  "under_0.01%": 49,
+  "under_0.1%": 50,
+  "exact": 35,
+  "median": 1e-05,
+  "over_line": {
+   "224": 0.000211
+  }
+ },
+ "result": {
+  "under_0.01%": 49,
+  "under_0.1%": 50,
+  "exact": 35,
+  "median": 1e-05,
+  "over_line": {
+   "224": 0.000211
+  }
+ },
+ "stock_vs_92_93": {
+  "closer": [],
+  "further": [
+   228
+  ],
+  "gained": [],
+  "lost": [],
+  "gained_exact": [
+   242
+  ],
+  "lost_exact": []
+ },
+ "result_vs_stock": {
+  "closer": [],
+  "further": [
+   237
+  ],
+  "gained": [],
+  "lost": [],
+  "gained_exact": [],
+  "lost_exact": []
+ },
+ "rule_holds": true,
+ "true_perfect_stock": [
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  212,
+  213,
+  214,
+  216,
+  217,
+  218,
+  221,
+  222,
+  223,
+  225,
+  226,
+  227,
+  229,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248
+ ],
+ "true_perfect": [
+  200,
+  201,
+  202,
+  203,
+  204,
+  205,
+  206,
+  207,
+  208,
+  209,
+  212,
+  213,
+  214,
+  216,
+  217,
+  218,
+  220,
+  221,
+  222,
+  223,
+  225,
+  226,
+  227,
+  229,
+  231,
+  232,
+  233,
+  234,
+  235,
+  236,
+  237,
+  238,
+  239,
+  240,
+  241,
+  242,
+  243,
+  244,
+  245,
+  246,
+  247,
+  248
+ ],
+ "duel_labels_stock": 2579,
+ "duel_labels": 2745,
+ "core_hours": {
+  "stock_search": 4.602,
+  "restart_search": 6.693,
+  "search": 11.295,
+  "stock_pipeline": 6.745,
+  "restart_pipeline": 6.706
+ },
+ "per_case": {
+  "200": {
+   "search": "keep-two",
+   "perfect_stock": 1,
+   "perfect": 1,
+   "result_92_93": [
+    8e-06,
+    3
+   ],
+   "result_stock": [
+    8e-06,
+    3
+   ],
+   "result": [
+    8e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 340,
+    "improved": 189,
+    "made_perfect": 0
+   }
+  },
+  "201": {
+   "search": "keep-two",
+   "perfect_stock": 158,
+   "perfect": 158,
+   "result_92_93": [
+    3e-06,
+    2
+   ],
+   "result_stock": [
+    3e-06,
+    2
+   ],
+   "result": [
+    3e-06,
+    2
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "202": {
+   "search": "keep-two",
+   "perfect_stock": 8,
+   "perfect": 8,
+   "result_92_93": [
+    1.1e-05,
+    3
+   ],
+   "result_stock": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "203": {
+   "search": "keep-two",
+   "perfect_stock": 1,
+   "perfect": 1,
+   "result_92_93": [
+    1.9e-05,
+    3
+   ],
+   "result_stock": [
+    1.9e-05,
+    3
+   ],
+   "result": [
+    1.9e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 81,
+    "improved": 29,
+    "made_perfect": 0
+   }
+  },
+  "204": {
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "perfect": 2,
+   "result_92_93": [
+    1.1e-05,
+    3
+   ],
+   "result_stock": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "205": {
+   "search": "keep-two",
+   "perfect_stock": 4,
+   "perfect": 4,
+   "result_92_93": [
+    1e-06,
+    3
+   ],
+   "result_stock": [
+    1e-06,
+    3
+   ],
+   "result": [
+    1e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "206": {
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "perfect": 2,
+   "result_92_93": [
+    2.4e-05,
+    3
+   ],
+   "result_stock": [
+    2.4e-05,
+    3
+   ],
+   "result": [
+    2.4e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "207": {
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "perfect": 3,
+   "result_92_93": [
+    1.4e-05,
+    3
+   ],
+   "result_stock": [
+    1.4e-05,
+    3
+   ],
+   "result": [
+    1.4e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "208": {
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "perfect": 2,
+   "result_92_93": [
+    6e-06,
+    3
+   ],
+   "result_stock": [
+    6e-06,
+    3
+   ],
+   "result": [
+    6e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "209": {
+   "search": "keep-two",
+   "perfect_stock": 157,
+   "perfect": 157,
+   "result_92_93": [
+    5e-06,
+    2
+   ],
+   "result_stock": [
+    5e-06,
+    2
+   ],
+   "result": [
+    5e-06,
+    2
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "210": {
+   "search": "keep-two",
+   "perfect_stock": 18,
+   "perfect": 18,
+   "result_92_93": [
+    1.3e-05,
+    1
+   ],
+   "result_stock": [
+    1.3e-05,
+    1
+   ],
+   "result": [
+    1.3e-05,
+    1
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": false,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "211": {
+   "search": "keep-two",
+   "perfect_stock": 22,
+   "perfect": 22,
+   "result_92_93": [
+    0.0,
+    3
+   ],
+   "result_stock": [
+    0.0,
+    3
+   ],
+   "result": [
+    0.0,
+    3
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": false,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "212": {
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "perfect": 3,
+   "result_92_93": [
+    9e-06,
+    3
+   ],
+   "result_stock": [
+    9e-06,
+    3
+   ],
+   "result": [
+    9e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "213": {
+   "search": "keep-two",
+   "perfect_stock": 6,
+   "perfect": 6,
+   "result_92_93": [
+    3.4e-05,
+    3
+   ],
+   "result_stock": [
+    3.4e-05,
+    3
+   ],
+   "result": [
+    3.4e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "214": {
+   "search": "keep-two",
+   "perfect_stock": 171,
+   "perfect": 171,
+   "result_92_93": [
+    0.0,
+    2
+   ],
+   "result_stock": [
+    0.0,
+    2
+   ],
+   "result": [
+    0.0,
+    2
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "215": {
+   "search": "keep-two",
+   "perfect_stock": 319,
+   "perfect": 319,
+   "result_92_93": [
+    8e-06,
+    1
+   ],
+   "result_stock": [
+    8e-06,
+    1
+   ],
+   "result": [
+    8e-06,
+    1
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": false,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "216": {
+   "search": "keep-two",
+   "perfect_stock": 5,
+   "perfect": 5,
+   "result_92_93": [
+    1e-06,
+    2
+   ],
+   "result_stock": [
+    1e-06,
+    2
+   ],
+   "result": [
+    1e-06,
+    2
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "217": {
+   "search": "keep-two",
+   "perfect_stock": 11,
+   "perfect": 11,
+   "result_92_93": [
+    1.8e-05,
+    3
+   ],
+   "result_stock": [
+    1.8e-05,
+    3
+   ],
+   "result": [
+    1.8e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "218": {
+   "search": "keep-two",
+   "perfect_stock": 7,
+   "perfect": 7,
+   "result_92_93": [
+    7e-06,
+    3
+   ],
+   "result_stock": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "219": {
+   "search": "keep-one",
+   "perfect_stock": 0,
+   "perfect": 0,
+   "result_92_93": [
+    1.1e-05,
+    3
+   ],
+   "result_stock": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": false,
+   "gated": true,
+   "cache": {
+    "stored": 2000,
+    "reused": 2000,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 2000,
+    "restarted": 1991,
+    "improved": 1379,
+    "made_perfect": 0
+   }
+  },
+  "220": {
+   "search": "keep-one",
+   "perfect_stock": 0,
+   "perfect": 1,
+   "result_92_93": [
+    3.1e-05,
+    3
+   ],
+   "result_stock": [
+    3.1e-05,
+    3
+   ],
+   "result": [
+    3.1e-05,
+    3
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": true,
+   "gated": true,
+   "cache": {
+    "stored": 2000,
+    "reused": 2000,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 2000,
+    "restarted": 723,
+    "improved": 371,
+    "made_perfect": 1
+   }
+  },
+  "221": {
+   "search": "keep-two",
+   "perfect_stock": 159,
+   "perfect": 159,
+   "result_92_93": [
+    6e-06,
+    2
+   ],
+   "result_stock": [
+    6e-06,
+    2
+   ],
+   "result": [
+    6e-06,
+    2
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "222": {
+   "search": "keep-two",
+   "perfect_stock": 1,
+   "perfect": 1,
+   "result_92_93": [
+    1e-05,
+    3
+   ],
+   "result_stock": [
+    1e-05,
+    3
+   ],
+   "result": [
+    1e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 220,
+    "improved": 130,
+    "made_perfect": 0
+   }
+  },
+  "223": {
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "perfect": 3,
+   "result_92_93": [
+    8e-06,
+    3
+   ],
+   "result_stock": [
+    8e-06,
+    3
+   ],
+   "result": [
+    8e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "224": {
+   "search": "keep-two",
+   "perfect_stock": 42,
+   "perfect": 42,
+   "result_92_93": [
+    0.000211,
+    0
+   ],
+   "result_stock": [
+    0.000211,
+    0
+   ],
+   "result": [
+    0.000211,
+    0
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": false,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "225": {
+   "search": "keep-one",
+   "perfect_stock": 2,
+   "perfect": 2,
+   "result_92_93": [
+    3e-06,
+    3
+   ],
+   "result_stock": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "226": {
+   "search": "keep-one",
+   "perfect_stock": 1,
+   "perfect": 1,
+   "result_92_93": [
+    2.3e-05,
+    3
+   ],
+   "result_stock": [
+    2.3e-05,
+    3
+   ],
+   "result": [
+    2.3e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": true,
+   "cache": {
+    "stored": 2000,
+    "reused": 2000,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 2000,
+    "restarted": 491,
+    "improved": 261,
+    "made_perfect": 0
+   }
+  },
+  "227": {
+   "search": "keep-two",
+   "perfect_stock": 158,
+   "perfect": 158,
+   "result_92_93": [
+    2e-06,
+    2
+   ],
+   "result_stock": [
+    2e-06,
+    2
+   ],
+   "result": [
+    2e-06,
+    2
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "228": {
+   "search": "keep-one",
+   "perfect_stock": 0,
+   "perfect": 0,
+   "result_92_93": [
+    1e-06,
+    3
+   ],
+   "result_stock": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": false,
+   "gated": true,
+   "cache": {
+    "stored": 2000,
+    "reused": 2000,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 2000,
+    "restarted": 508,
+    "improved": 246,
+    "made_perfect": 0
+   }
+  },
+  "229": {
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "perfect": 3,
+   "result_92_93": [
+    1.7e-05,
+    3
+   ],
+   "result_stock": [
+    1.7e-05,
+    3
+   ],
+   "result": [
+    1.7e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "230": {
+   "search": "keep-two",
+   "perfect_stock": 178,
+   "perfect": 178,
+   "result_92_93": [
+    4e-06,
+    1
+   ],
+   "result_stock": [
+    4e-06,
+    1
+   ],
+   "result": [
+    4e-06,
+    1
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": false,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "231": {
+   "search": "keep-one",
+   "perfect_stock": 4,
+   "perfect": 4,
+   "result_92_93": [
+    2.8e-05,
+    3
+   ],
+   "result_stock": [
+    2.8e-05,
+    3
+   ],
+   "result": [
+    2.8e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "232": {
+   "search": "keep-two",
+   "perfect_stock": 125,
+   "perfect": 125,
+   "result_92_93": [
+    1.1e-05,
+    3
+   ],
+   "result_stock": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "233": {
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "perfect": 3,
+   "result_92_93": [
+    3e-05,
+    3
+   ],
+   "result_stock": [
+    3e-05,
+    3
+   ],
+   "result": [
+    3e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "234": {
+   "search": "keep-two",
+   "perfect_stock": 5,
+   "perfect": 5,
+   "result_92_93": [
+    1e-06,
+    3
+   ],
+   "result_stock": [
+    1e-06,
+    3
+   ],
+   "result": [
+    1e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "235": {
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "perfect": 3,
+   "result_92_93": [
+    1.1e-05,
+    3
+   ],
+   "result_stock": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "236": {
+   "search": "keep-two",
+   "perfect_stock": 1,
+   "perfect": 1,
+   "result_92_93": [
+    7e-06,
+    3
+   ],
+   "result_stock": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 182,
+    "improved": 170,
+    "made_perfect": 0
+   }
+  },
+  "237": {
+   "search": "keep-two",
+   "perfect_stock": 0,
+   "perfect": 1,
+   "result_92_93": [
+    2.8e-05,
+    3
+   ],
+   "result_stock": [
+    2.8e-05,
+    3
+   ],
+   "result": [
+    4e-05,
+    3
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": true,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 193,
+    "improved": 155,
+    "made_perfect": 1
+   }
+  },
+  "238": {
+   "search": "keep-two",
+   "perfect_stock": 5,
+   "perfect": 5,
+   "result_92_93": [
+    0.0,
+    3
+   ],
+   "result_stock": [
+    0.0,
+    3
+   ],
+   "result": [
+    0.0,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "239": {
+   "search": "keep-two",
+   "perfect_stock": 79,
+   "perfect": 79,
+   "result_92_93": [
+    3.3e-05,
+    2
+   ],
+   "result_stock": [
+    3.3e-05,
+    2
+   ],
+   "result": [
+    3.3e-05,
+    2
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "240": {
+   "search": "keep-two",
+   "perfect_stock": 6,
+   "perfect": 6,
+   "result_92_93": [
+    1.4e-05,
+    3
+   ],
+   "result_stock": [
+    1.4e-05,
+    3
+   ],
+   "result": [
+    1.4e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "241": {
+   "search": "keep-two",
+   "perfect_stock": 6,
+   "perfect": 6,
+   "result_92_93": [
+    0.0,
+    1
+   ],
+   "result_stock": [
+    0.0,
+    1
+   ],
+   "result": [
+    0.0,
+    1
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "242": {
+   "search": "keep-one",
+   "perfect_stock": 8,
+   "perfect": 8,
+   "result_92_93": [
+    1.1e-05,
+    2
+   ],
+   "result_stock": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "243": {
+   "search": "keep-two",
+   "perfect_stock": 15,
+   "perfect": 15,
+   "result_92_93": [
+    1.6e-05,
+    1
+   ],
+   "result_stock": [
+    1.6e-05,
+    1
+   ],
+   "result": [
+    1.6e-05,
+    1
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "244": {
+   "search": "keep-one",
+   "perfect_stock": 2,
+   "perfect": 2,
+   "result_92_93": [
+    1e-05,
+    3
+   ],
+   "result_stock": [
+    1e-05,
+    3
+   ],
+   "result": [
+    1e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "245": {
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "perfect": 3,
+   "result_92_93": [
+    2.8e-05,
+    3
+   ],
+   "result_stock": [
+    2.8e-05,
+    3
+   ],
+   "result": [
+    2.8e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "246": {
+   "search": "keep-two",
+   "perfect_stock": 159,
+   "perfect": 159,
+   "result_92_93": [
+    3e-06,
+    2
+   ],
+   "result_stock": [
+    3e-06,
+    2
+   ],
+   "result": [
+    3e-06,
+    2
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "247": {
+   "search": "keep-two",
+   "perfect_stock": 1,
+   "perfect": 1,
+   "result_92_93": [
+    4e-06,
+    3
+   ],
+   "result_stock": [
+    4e-06,
+    3
+   ],
+   "result": [
+    4e-06,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 361,
+    "improved": 278,
+    "made_perfect": 0
+   }
+  },
+  "248": {
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "perfect": 3,
+   "result_92_93": [
+    1.4e-05,
+    3
+   ],
+   "result_stock": [
+    1.4e-05,
+    3
+   ],
+   "result": [
+    1.4e-05,
+    3
+   ],
+   "true_perfect_stock": true,
+   "true_perfect": true,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "249": {
+   "search": "keep-one",
+   "perfect_stock": 2,
+   "perfect": 2,
+   "result_92_93": [
+    2e-06,
+    2
+   ],
+   "result_stock": [
+    2e-06,
+    2
+   ],
+   "result": [
+    2e-06,
+    2
+   ],
+   "true_perfect_stock": false,
+   "true_perfect": false,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  }
+ }
+}

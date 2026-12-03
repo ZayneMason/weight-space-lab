@@ -8,6 +8,23 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-03 — Roadmap #109: test the gated restarts on #92's and #93's 50 width-32 cases
+
+From #92's and #93's first parts and final labels (seeds 200 to 249), ran #95's search, duel and line step, then
+#108's gated restarts with reuse where the search left at most one perfect fit. Details in
+[GATED_FRESH.md](../experiments/locate-repair/GATED_FRESH.md).
+
+**Measured.** The gate fires on 10 of 50 cases, all already exact. No case leaves the line and no exact is lost, so
+the rule holds; 49 stay under the line and 35 exact, with and without the gate. The one result it changes is 237,
+from 0.0028% to 0.0040%, still exact. The one case over the line, 224, has 42 perfect fits and a pick with none of
+the broken weights, out of the gate's reach. The search costs 11.30 core-hours against the stock 4.60, 4.56 of the
+6.69 restart hours on 4 keep-one cases. 13.5 core-hours.
+
+**Interpretation.** The gate is safe but bought nothing here; over 100 cases it fired on 15 and fixed one (281). No
+gated keep-one case on either set changed. #110 restricts the gate to keep-two searches, from both sets' evidence.
+
+---
+
 ## 2026-12-03 — Roadmap #108: reuse the stock search's fits in the gated restarts
 
 Ran #107's 5 gated cases twice in one process: #95's stock search caching every fit, then #106's restarted search

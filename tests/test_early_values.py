@@ -1080,6 +1080,25 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_gated_fresh_evidence(self):
+        """#109: on seeds 200 to 249 the gate fires on 10 already-exact cases and loses nothing."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/gated-fresh"
+        result = json.loads((folder / "gated-fresh.json").read_text())
+        self.assertEqual(result["seeds"], list(range(200, 250)))
+        self.assertEqual(result["gated"], [200, 203, 219, 220, 222, 226, 228, 236, 237, 247])
+        for key in ("result_stock", "result"):
+            self.assertEqual((result[key]["under_0.01%"], result[key]["exact"]), (49, 35))
+            self.assertEqual(result[key]["over_line"], {"224": 0.000211})
+        moves = result["result_vs_stock"]
+        self.assertEqual((moves["lost"], moves["lost_exact"], moves["further"]), ([], [], [237]))
+        self.assertTrue(result["rule_holds"])
+        self.assertEqual(sorted(set(result["true_perfect"]) - set(result["true_perfect_stock"])), [220, 237])
+        self.assertTrue(all(result["per_case"][str(s)]["result_stock"][1] == 3 for s in result["gated"]))
+        hours = result["core_hours"]
+        self.assertEqual((hours["stock_search"], hours["search"]), (4.602, 11.295))
+        self.assertEqual(len(list((folder / "counts").glob("case-*.json"))), 50)
+
     def test_reuse_fits_evidence(self):
         """#108: reusing the stock fits, the 5 gated cases match #106 and the gated search is under a third of #106's."""
         import json
