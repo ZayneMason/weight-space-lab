@@ -1,0 +1,105 @@
+{
+ "cases": {
+  "250": {
+   "same": [
+    "chosen",
+    "duel",
+    "every_winner",
+    "faults",
+    "line",
+    "perfect",
+    "pick",
+    "pick_wrong",
+    "result",
+    "search",
+    "searched",
+    "seed",
+    "true_perfect"
+   ],
+   "different": [],
+   "search_seconds": 670.6,
+   "search_seconds_106": 708.1
+  },
+  "252": {
+   "same": [
+    "chosen",
+    "duel",
+    "every_winner",
+    "faults",
+    "line",
+    "perfect",
+    "pick",
+    "pick_wrong",
+    "result",
+    "search",
+    "searched",
+    "seed",
+    "true_perfect"
+   ],
+   "different": [],
+   "search_seconds": 4650.3,
+   "search_seconds_106": 5069.4
+  },
+  "272": {
+   "same": [
+    "chosen",
+    "duel",
+    "every_winner",
+    "faults",
+    "line",
+    "perfect",
+    "pick",
+    "pick_wrong",
+    "result",
+    "search",
+    "searched",
+    "seed",
+    "true_perfect"
+   ],
+   "different": [],
+   "search_seconds": 1376.2,
+   "search_seconds_106": 1473.6
+  },
+  "281": {
+   "same": [
+    "chosen",
+    "duel",
+    "every_winner",
+    "faults",
+    "line",
+    "perfect",
+    "pick",
+    "pick_wrong",
+    "result",
+    "search",
+    "searched",
+    "seed",
+    "true_perfect"
+   ],
+   "different": [],
+   "search_seconds": 1211.9,
+   "search_seconds_106": 1136.4
+  },
+  "292": {
+   "same": [
+    "chosen",
+    "duel",
+    "every_winner",
+    "faults",
+    "line",
+    "perfect",
+    "pick",
+    "pick_wrong",
+    "result",
+    "search",
+    "searched",
+    "seed",
+    "true_perfect"
+   ],
+   "different": [],
+   "search_seconds": 976.4,
+   "search_seconds_106": 1135.3
+  }
+ },
+ "all_match": true
+}

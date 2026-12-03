@@ -1080,6 +1080,23 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_gated_restarts_evidence(self):
+        """#107: the gate restarts 5 cases and keeps 50 under the line, but its search is over a third of #106's."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/gated-restarts"
+        result = json.loads((folder / "gated-restarts.json").read_text())
+        self.assertEqual((result["gate"], result["gated"]), (1, [250, 252, 272, 281, 292]))
+        self.assertEqual((result["result"]["under_0.01%"], result["result"]["exact"]), (50, 32))
+        self.assertEqual((result["duel_labels_95"], result["duel_labels_106"], result["duel_labels"]),
+                         (3261, 4258, 3426))
+        hours = result["core_hours"]
+        self.assertEqual((hours["search_106"], hours["search_gated"], result["third_of_106"]), (21.62, 7.541, 7.207))
+        self.assertLess(hours["search_gated_reusing_fits"], result["third_of_106"])
+        self.assertFalse(result["rule_holds"])
+        match = json.loads((folder / "match.json").read_text())
+        self.assertTrue(match["all_match"])
+        self.assertEqual(sorted(match["cases"]), ["250", "252", "272", "281", "292"])
+
     def test_restart_search_evidence(self):
         """#106: restarts in #95's search put all 50 cases under the line and make 281 exact; none lost."""
         import json
