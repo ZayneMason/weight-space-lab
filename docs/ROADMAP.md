@@ -2038,6 +2038,24 @@ or short of exact it changes, and the search cost against #95's pipeline on the 
 
 **Cost.** CPU, about 10 to 15 core-hours (#95's search, duel and line step on 50 cases, and the gated restarts).
 
+**Status (December 3): done, adopted.** [GATED_FRESH.md](../experiments/locate-repair/GATED_FRESH.md): the gate fires
+on 10 of 50 cases, all already exact; nothing is lost (49 under the line, 35 exact, as without it) and the one result
+it moves, 237, stays exact. The over-the-line case, 224, has a pick with no broken weight and is out of reach. The
+search costs 2.45 times the stock search, two-thirds of the restarts on 4 keep-one cases.
+
+## 110. Restrict the gated restarts to keep-two searches
+
+*Added December 3 after #109.*
+
+Over #95's cases and #109's, the gate fired on 15 of 100 and changed one result for the better (281, a keep-two
+case). All five gated keep-one cases (252, 219, 220, 226, 228) ended exactly as without the restarts, and they carry
+most of the gate's cost. From #108's and #109's evidence, compute the results, duel labels and search cost of a gate
+that restarts only keep-two searches. The rule, fixed before computing: adopt the narrower gate if, on all 100 cases,
+it gives the same results as #109's gate and cuts the restarted-search core-hours by at least half. It is chosen on
+these 100 cases, so a later run on fresh first parts should test it.
+
+**Cost.** Under 0.1 core-hours (read from evidence).
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
