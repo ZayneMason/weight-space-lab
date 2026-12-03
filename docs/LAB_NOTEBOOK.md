@@ -8,6 +8,22 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-03 — Roadmap #107: restart only where the stock search finds at most one perfect fit
+
+Gated #106's restarts to the cases where #95's stock search leaves at most one perfect fit, read the gated pipeline's
+results and cost from #95's and #106's evidence, and reran the gated cases to check they match #106's. Details in
+[GATED_RESTARTS.md](../experiments/locate-repair/GATED_RESTARTS.md).
+
+**Measured.** The gate restarts 5 of 50 cases (250, 252, 272, 281, 292) and keeps #106's 50 under the line and 32
+exact; the reruns match #106 on every case. The duel asks 3,426 labels, against #95's 3,261 and #106's 4,258. The
+search takes 7.54 core-hours, over the third of #106's 21.62 (7.21) the rule allows, so the rule fails narrowly.
+2.5 core-hours.
+
+**Interpretation.** The gate catches 281 and spares most of the restarts' cost, but a gated case pays for its stock
+search twice (inferred: without that, 6.91 core-hours). #108 has the restarted search reuse the stock search's fits.
+
+---
+
 ## 2026-12-02 — Roadmap #106: add grid restarts to #95's search
 
 Reran #95's search, refit duel and line step on its 50 cases from its own first parts and final labels, with every
