@@ -1080,6 +1080,23 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_wide_keep_one_evidence(self):
+        """#114: refitting screen ranks 2,001 to 8,000 fixes 304 but moves 302 further, so it is not adopted."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/wide-keep-one/wide-keep-one.json").read_text())
+        self.assertEqual(result["seeds"], [219, 220, 228, 252, 302, 304, 339])
+        self.assertEqual(result["ranks"], [2001, 8000])
+        self.assertEqual(result["found_perfect"], [228, 252, 302, 304, 339])
+        self.assertEqual(result["true_perfect"], result["found_perfect"])
+        self.assertTrue(result["rescued_304"])
+        self.assertEqual((result["further"], result["fewer"]), ([302], []))
+        self.assertFalse(result["rule_holds"])
+        cases = result["per_case"]
+        self.assertEqual(cases["304"]["after"], [1e-05, 3])
+        self.assertTrue(all(c["after"][1] == 3 and c["after"][0] < 1e-4 for c in cases.values()))
+        self.assertTrue(all(sorted(c["perfect_ranks"]) == c["true_ranks"] for c in cases.values() if c["perfect"]))
+        self.assertEqual((cases["219"]["true_ranks"][0], cases["220"]["true_ranks"][0]), (2923, 99))
+
     def test_adopted_fresh_evidence(self):
         """#113: the adopted width-32 repair puts 49 of 50 fresh cases under the line; 304's screen cuts its triple."""
         import json

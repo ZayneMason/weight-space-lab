@@ -2135,6 +2135,25 @@ second rare failure beside 224.
 
 **Cost.** CPU, about 6 core-hours: a screen of about 0.12 core-hours and 6,000 refits of about 0.75 a case.
 
+**Status (December 4): done; the rule does not hold, so the wider search is not adopted.**
+[WIDE_KEEP_ONE.md](../experiments/locate-repair/WIDE_KEEP_ONE.md): 304 ends exact at 0.0010%, and all 12 perfect fits
+found are true triples, but 302 moves from 0.0033% to 0.0039% (still exact) when its refitted true triple wins the
+duel. 304 is recorded as a second rare failure beside 224. On 219 and 220 the stock fitter did not fit the true triple.
+
+## 115. Refit the true triple with restarts where the keep-one search could not fit it
+
+*Added December 4 after #114.*
+
+On 219 and 220 the screened keep-one search refitted the true triple (screen ranks 2,923 and 99) and found no perfect
+fit: the stock fitter did not fit it to every final label. #106's restarted fitter, which starts again from the 20 best
+points of its grid, was built for keep-two searches leaving few perfect fits. Refit each case's true triple, every
+equivalent form of it, with the stock fitter and with #106's restarts on the same final labels, and report the labels
+each gets right and, where it fits every label, the disagreement. The rule, fixed before computing: if the restarts
+fit the true triple to every label on both cases, a later item adds restarts to the keep-one search where it finds no
+perfect fit; otherwise the two are recorded as fitter limits and the width-32 search line of work closes.
+
+**Cost.** CPU, under 0.1 core-hours: a few stock and restarted fits.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

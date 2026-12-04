@@ -8,6 +8,25 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-04 — Roadmap #114: widen the screened keep-one search where it finds no perfect fit
+
+On the seven width-32 keep-one cases whose screened search found no perfect fit (219, 220, 228, 252, 302, 304, 339),
+refitted the triples ranked 2,001 to 8,000 on the screen and ran the duel and line step as usual. Details in
+[WIDE_KEEP_ONE.md](../experiments/locate-repair/WIDE_KEEP_ONE.md).
+
+**Measured.** 304 ends exact at 0.0010% (from 0.1011%, 1 fault found). Five cases find perfect fits (12 in all), every
+one the true triple; 228 and 252 move closer to the original, 339 keeps its pick, and 302 moves further (0.0033% to
+0.0039%, still exact) because its refitted true triple wins the duel over a pick missing one label. The rule asked
+that no case move further, so it does not hold: the wider search is not adopted and 304 is recorded as a second rare
+failure beside 224. On 219 and 220 the true triple was refitted (ranks 2,923 and 99) but the stock fitter did not fit
+it to every label. About 5.7 core-hours.
+
+**Interpretation.** The no-fit flag picks out screen cuts reliably: every perfect fit found was the true triple. The
+loss on 302 is the duel's usual choice between two near-identical functions (inferred). 219 and 220 are a fitter
+limit, not a screen cut; #115 refits their true triples with #106's restarts.
+
+---
+
 ## 2026-12-04 — Roadmap #113: run the adopted width-32 repair on 50 fresh seeds
 
 Ran the whole width-32 repair with both adopted changes (#102's two-pass committee, #110's narrow gate) on seeds 300 to
