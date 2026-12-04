@@ -1080,6 +1080,20 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_restart_keep_one_evidence(self):
+        """#116: keep-one restarts on the no-fit cases make only 220's true triple perfect, and no result moves."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/restart-keep-one/restart-keep-one.json")
+                            .read_text())
+        self.assertEqual(result["seeds"], [219, 220, 228, 252, 302, 304, 339])
+        self.assertEqual((result["found_perfect"], result["true_perfect"]), ([220], [220]))
+        self.assertEqual((result["further"], result["fewer"], result["closer"]), ([], [], []))
+        self.assertTrue(result["rule_holds"])
+        cases = result["per_case"]
+        self.assertEqual(cases["220"]["duel"]["winner"], "pick")
+        self.assertEqual(sum(c["calls"]["restarted"] for c in cases.values()), 6463)
+        self.assertTrue(all(c["before"] == c["after"] for c in cases.values()))
+
     def test_restart_true_evidence(self):
         """#115: #106's restarts fit 219's and 220's true triples, which the stock fitter misses by 18 to 23 labels."""
         import json

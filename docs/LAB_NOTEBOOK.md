@@ -8,6 +8,24 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-04 — Roadmap #116: add restarts to the keep-one search where it finds no perfect fit
+
+Reran the screened keep-one search on its 2,000 triples with #106's restarted fitter on the seven width-32 keep-one
+cases whose search found no perfect fit, then the duel and line step. Details in
+[RESTART_KEEP_ONE.md](../experiments/locate-repair/RESTART_KEEP_ONE.md).
+
+**Measured.** No result moves. The restarts make one perfect fit, 220's true triple, which ties the pick on all 66
+duel labels, so the pick is kept. The other six true triples rank 2,923rd or lower on the screen, outside the search;
+naming 219 as a reason for this item was a mistake. 6,463 of 14,000 fits are restarted, up to 1,995 of 2,000 on one
+case, for about 13.2 core-hours. The rule (no case further, none with fewer faults) holds, so the restarts are adopted
+on the no-fit flag.
+
+**Interpretation.** Adopted, but worth little: no result changed, and where the flag fires (3 in 50 in #113) the
+restarts would add about 0.11 core-hours a case on average (inferred). The width-32 search line of work ends here.
+The first part is now most of the cost; #117 asks whether #71's stage, about half of it, is needed at width 32.
+
+---
+
 ## 2026-12-04 — Roadmap #115: refit the true triple with restarts where the keep-one search could not fit it
 
 On 219 and 220, whose keep-one search refitted the true triple without a perfect fit, refitted every form of the true
