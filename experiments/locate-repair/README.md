@@ -286,3 +286,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [WIDE_KEEP_ONE.md](WIDE_KEEP_ONE.md) (roadmap #114) refits screen ranks 2,001 to 8,000 on the seven width-32 keep-one cases whose search found no perfect fit: 304 ends exact and every perfect fit found is the true triple, but 302 moves from 0.0033% to 0.0039%, so the wider search is not adopted and 304 is recorded as a second rare failure.
 
 [RESTART_TRUE.md](RESTART_TRUE.md) (roadmap #115) refits 219's and 220's true triples, which the keep-one search's stock fitter misses by 18 to 23 labels: #106's restarts fit every form of both perfectly, at 0.0004% to 0.0025%.
+
+[RESTART_KEEP_ONE.md](RESTART_KEEP_ONE.md) (roadmap #116) reruns the keep-one search with #106's restarts on the seven width-32 cases where it found no perfect fit: the only perfect fit made is 220's true triple, which ties the pick, so no result moves; adopted by the rule, at about 13.2 core-hours.

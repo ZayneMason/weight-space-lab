@@ -2173,6 +2173,26 @@ search stays as it is and the width-32 search line of work closes.
 **Cost.** CPU, about 7 to 10 core-hours: 2,000 fits a case and restarts on those missing 1 to 30 labels, at about 7
 seconds each.
 
+**Status (December 4): done; the rule holds because no result moves, so restarts are adopted on the no-fit flag.**
+[RESTART_KEEP_ONE.md](../experiments/locate-repair/RESTART_KEEP_ONE.md): the one perfect fit made is 220's true
+triple, which ties the pick in the duel. The other six true triples rank outside the 2,000 searched (naming 219 here
+was a mistake). About 13.2 core-hours; the width-32 search line of work ends.
+
+## 117. Rerun the search with #65's repair as the pick, without #71's stage
+
+*Added December 4 after #116.*
+
+In #113 the first part cost 66.9 of 76 core-hours, and 32.9 of those are recorded as #71's stage, which builds the
+candidates (#68's pick, restarts, boundary, bigger) and the duel among them. #65's stages alone end with a saved repair
+(`repair65`) and the final labels the search uses. At width 32 the search now follows the first part and refits
+around the pick. On #113's 50 cases, rerun #113's search, duel and line step (with #110's gate and #116's keep-one
+restarts where the search finds no perfect fit) with `repair65` as the pick on every case where it is not already the
+pick, and report under the line, exact and the core-hours, against #113. The rule, fixed before running: if at least
+48 of the 50 end under the line with `repair65` as the pick, a later item tests a first part without #71's stage on
+fresh seeds; otherwise #71's stage stays.
+
+**Cost.** CPU, about 10 to 15 core-hours: #113's search at about 0.2 core-hours a case, more where restarts fire.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
