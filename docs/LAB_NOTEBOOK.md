@@ -8,6 +8,27 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-04 — Roadmap #113: run the adopted width-32 repair on 50 fresh seeds
+
+Ran the whole width-32 repair with both adopted changes (#102's two-pass committee, #110's narrow gate) on seeds 300 to
+349, which nothing had been run on at width 32. Details in
+[ADOPTED_FRESH.md](../experiments/locate-repair/ADOPTED_FRESH.md).
+
+**Measured.** 49 of the 50 end under the line and 38 exact (picks: 46 and 35), so the rule (at least 48) holds. The one
+failure, 304, runs the screened keep-one search, and its true triple ranks 4,167th of 38,161 on the coarse screen,
+outside the 2,000 refitted; none of the 2,000 fits perfectly, and it ends at 0.1011% with 1 fault found. The other two
+keep-one searches finding no perfect fit (302, 339) also cut the true triple (3,964th, 6,937th) but end exact, because
+their picks already are it. The gate fires on 4 cases (301, 315, 338, 343), each already holding the true triple as its
+one perfect fit, and changes no result. About 76 core-hours: 66.9 in the first part (1.34 a case, above the planned
+1.2), 9.2 in the search, duel, line step and restarts.
+
+**Interpretation.** Both changes stay, but this run credits neither: the gate changed nothing, and there is no first
+part without the two-pass committee to compare. Across 150 width-32 cases the repair puts 148 under the line. A screened
+keep-one search that finds no perfect fit (302, 304, 339 here, #95's 252 at 4,733rd) is known at run time (inferred: a
+cheap flag for a screen that cut the true triple). #114 widens the search only there.
+
+---
+
 ## 2026-12-03 — Roadmap #112: read the duel rounds where the repair ends with fewer faults than the pick held
 
 From #95's, #109's and #110's evidence, read all 96 duels among the 100 width-32 cases and tried a run-time tie-break

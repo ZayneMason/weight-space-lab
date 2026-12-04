@@ -2114,6 +2114,27 @@ first part and stock search to find which change is at fault.
 **Cost.** CPU, about 60 to 70 core-hours: #102's first part at about 1.2 core-hours a case and the search at about
 0.13.
 
+**Status (December 4): done; the rule holds, so both changes stay.**
+[ADOPTED_FRESH.md](../experiments/locate-repair/ADOPTED_FRESH.md): 49 of 50 under the line and 38 exact. The one
+failure, 304, is the screened keep-one search cutting the true triple (rank 4,167 of 38,161, 2,000 refitted, none
+perfect). The gate fires on 4 cases and changes no result. About 76 core-hours, 66.9 of them in the first part.
+
+## 114. Widen the screened keep-one search where it finds no perfect fit
+
+*Added December 4 after #113.*
+
+#113's one failure (304) ran the screened keep-one search, found no perfect fit among the 2,000 triples refitted, and
+had the true triple ranked 4,167th on #94's coarse screen. The same happened on 302 and 339 in #113 (3,964th, 6,937th)
+and on #95's 252 (4,733rd), which end exact only because their picks already are the true triple. That no fit is
+perfect is known at run time. On every width-32 keep-one case whose screened search found no perfect fit (219, 220,
+228 and 252 from #95 and #109, 302, 304 and 339 from #113), refit the next 6,000 triples by screen rank (ranks 2,001
+to 8,000), then run the duel and line step as usual. Report which cases find a perfect fit, where each ends, and the
+core-hours. The rule, fixed before running: adopt the wider search on a no-fit flag if it puts 304 under the line and
+leaves none of the other six further from the original or with fewer faults found; otherwise 304 is recorded as a
+second rare failure beside 224.
+
+**Cost.** CPU, about 6 core-hours: a screen of about 0.12 core-hours and 6,000 refits of about 0.75 a case.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

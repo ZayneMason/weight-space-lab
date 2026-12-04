@@ -280,3 +280,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [PICK_FAULTS.md](PICK_FAULTS.md) (roadmap #111) counts the broken weights in each of the 100 width-32 picks: 62 hold all three, 29 two, 8 one and only 224 none, so 224 is recorded as a rare failure and the search line of work stops; four of the five searches that cannot reach all three faults still end under the line.
 
 [DUEL_TIES.md](DUEL_TIES.md) (roadmap #112) reads the 96 duels among the 100 width-32 cases: 87 end tied, and a tie-break keeping the pick's own triple would keep more broken weights on #111's 7 cases but fewer on 202 and 234, so the duel stays as it is.
+
+[ADOPTED_FRESH.md](ADOPTED_FRESH.md) (roadmap #113) runs the adopted width-32 repair (#102's two-pass committee, #110's narrow gate) on 50 fresh seeds: 49 end under the line and 38 exact, so both changes stay; the one failure, 304, is the keep-one screen cutting the true triple, and the gate fires on 4 cases without changing a result.

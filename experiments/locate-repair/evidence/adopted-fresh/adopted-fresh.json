@@ -1,0 +1,1471 @@
+{
+ "seeds": [
+  300,
+  301,
+  302,
+  303,
+  304,
+  305,
+  306,
+  307,
+  308,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348,
+  349
+ ],
+ "keep": 10000,
+ "gate": 1,
+ "gated": [
+  301,
+  315,
+  338,
+  343
+ ],
+ "pick": {
+  "under_0.01%": 46,
+  "under_0.1%": 49,
+  "exact": 35,
+  "median": 1.3e-05,
+  "over_line": {
+   "304": 0.001011,
+   "330": 0.000203,
+   "344": 0.000235,
+   "348": 0.000463
+  }
+ },
+ "result_stock": {
+  "under_0.01%": 49,
+  "under_0.1%": 49,
+  "exact": 38,
+  "median": 9.5e-06,
+  "over_line": {
+   "304": 0.001011
+  }
+ },
+ "result": {
+  "under_0.01%": 49,
+  "under_0.1%": 49,
+  "exact": 38,
+  "median": 9.5e-06,
+  "over_line": {
+   "304": 0.001011
+  }
+ },
+ "under_line": 49,
+ "exact": 38,
+ "over_line": {
+  "304": 0.001011
+ },
+ "result_vs_stock": {
+  "closer": [],
+  "further": [],
+  "gained": [],
+  "lost": [],
+  "gained_exact": [],
+  "lost_exact": []
+ },
+ "rule_holds": true,
+ "keep_one": [
+  300,
+  302,
+  303,
+  304,
+  305,
+  321,
+  324,
+  339,
+  344,
+  348
+ ],
+ "three_stage": [
+  300,
+  304,
+  309,
+  314,
+  315,
+  316,
+  317,
+  320,
+  326,
+  327,
+  328,
+  329,
+  330,
+  334,
+  335,
+  339,
+  342,
+  344
+ ],
+ "pick_holds": {
+  "0": 0,
+  "1": 3,
+  "2": 12,
+  "3": 35
+ },
+ "true_perfect": [
+  300,
+  301,
+  303,
+  305,
+  306,
+  307,
+  309,
+  310,
+  311,
+  312,
+  313,
+  314,
+  315,
+  316,
+  317,
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327,
+  328,
+  329,
+  330,
+  332,
+  333,
+  334,
+  335,
+  336,
+  338,
+  340,
+  341,
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348,
+  349
+ ],
+ "duel_labels_stock": 3303,
+ "duel_labels": 3303,
+ "core_hours": {
+  "first_part": 66.863,
+  "stock_search": 5.934,
+  "restart_search": 1.274,
+  "stock_pipeline": 7.914,
+  "restart_pipeline": 1.278
+ },
+ "per_case": {
+  "300": {
+   "stages_run": 3,
+   "pick": [
+    1.4e-05,
+    3
+   ],
+   "search": "keep-one",
+   "perfect_stock": 2,
+   "result_stock": [
+    6e-06,
+    3
+   ],
+   "result": [
+    6e-06,
+    3
+   ],
+   "first_part_seconds": 8232.3,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "301": {
+   "stages_run": 1,
+   "pick": [
+    4e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 1,
+   "result_stock": [
+    2.4e-05,
+    3
+   ],
+   "result": [
+    2.4e-05,
+    3
+   ],
+   "first_part_seconds": 1695.7,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 291,
+    "improved": 187,
+    "made_perfect": 0
+   }
+  },
+  "302": {
+   "stages_run": 1,
+   "pick": [
+    3.3e-05,
+    3
+   ],
+   "search": "keep-one",
+   "perfect_stock": 0,
+   "result_stock": [
+    3.3e-05,
+    3
+   ],
+   "result": [
+    3.3e-05,
+    3
+   ],
+   "first_part_seconds": 2041.5,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "303": {
+   "stages_run": 1,
+   "pick": [
+    1.6e-05,
+    3
+   ],
+   "search": "keep-one",
+   "perfect_stock": 10,
+   "result_stock": [
+    1.2e-05,
+    3
+   ],
+   "result": [
+    1.2e-05,
+    3
+   ],
+   "first_part_seconds": 1999.0,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "304": {
+   "stages_run": 3,
+   "pick": [
+    0.001011,
+    1
+   ],
+   "search": "keep-one",
+   "perfect_stock": 0,
+   "result_stock": [
+    0.001011,
+    1
+   ],
+   "result": [
+    0.001011,
+    1
+   ],
+   "first_part_seconds": 11318.6,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "305": {
+   "stages_run": 1,
+   "pick": [
+    1.8e-05,
+    3
+   ],
+   "search": "keep-one",
+   "perfect_stock": 1,
+   "result_stock": [
+    1.8e-05,
+    3
+   ],
+   "result": [
+    1.8e-05,
+    3
+   ],
+   "first_part_seconds": 1747.6,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "306": {
+   "stages_run": 1,
+   "pick": [
+    7.2e-05,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 7,
+   "result_stock": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "first_part_seconds": 1913.2,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "307": {
+   "stages_run": 2,
+   "pick": [
+    1.6e-05,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 159,
+   "result_stock": [
+    1.6e-05,
+    2
+   ],
+   "result": [
+    1.6e-05,
+    2
+   ],
+   "first_part_seconds": 2856.9,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "308": {
+   "stages_run": 2,
+   "pick": [
+    1.1e-05,
+    1
+   ],
+   "search": "keep-two",
+   "perfect_stock": 303,
+   "result_stock": [
+    1.1e-05,
+    1
+   ],
+   "result": [
+    1.1e-05,
+    1
+   ],
+   "first_part_seconds": 2843.8999999999996,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "309": {
+   "stages_run": 3,
+   "pick": [
+    1.7e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "result_stock": [
+    1.7e-05,
+    3
+   ],
+   "result": [
+    1.7e-05,
+    3
+   ],
+   "first_part_seconds": 7887.200000000001,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "310": {
+   "stages_run": 1,
+   "pick": [
+    7e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "first_part_seconds": 1928.9,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "311": {
+   "stages_run": 1,
+   "pick": [
+    1e-05,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 140,
+   "result_stock": [
+    1e-05,
+    2
+   ],
+   "result": [
+    1e-05,
+    2
+   ],
+   "first_part_seconds": 1814.2,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "312": {
+   "stages_run": 1,
+   "pick": [
+    8e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "result_stock": [
+    8e-06,
+    3
+   ],
+   "result": [
+    8e-06,
+    3
+   ],
+   "first_part_seconds": 1983.0,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "313": {
+   "stages_run": 1,
+   "pick": [
+    1.2e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    1.2e-05,
+    3
+   ],
+   "result": [
+    1.2e-05,
+    3
+   ],
+   "first_part_seconds": 2032.6,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "314": {
+   "stages_run": 3,
+   "pick": [
+    1e-05,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 135,
+   "result_stock": [
+    2e-06,
+    2
+   ],
+   "result": [
+    2e-06,
+    2
+   ],
+   "first_part_seconds": 7189.299999999999,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "315": {
+   "stages_run": 3,
+   "pick": [
+    1.8e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 1,
+   "result_stock": [
+    1.8e-05,
+    3
+   ],
+   "result": [
+    1.8e-05,
+    3
+   ],
+   "first_part_seconds": 7988.3,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 98,
+    "improved": 72,
+    "made_perfect": 0
+   }
+  },
+  "316": {
+   "stages_run": 3,
+   "pick": [
+    2.2e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 6,
+   "result_stock": [
+    2.8e-05,
+    3
+   ],
+   "result": [
+    2.8e-05,
+    3
+   ],
+   "first_part_seconds": 14026.8,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "317": {
+   "stages_run": 3,
+   "pick": [
+    1.1e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "result_stock": [
+    4e-06,
+    3
+   ],
+   "result": [
+    4e-06,
+    3
+   ],
+   "first_part_seconds": 8209.4,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "318": {
+   "stages_run": 1,
+   "pick": [
+    1.6e-05,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 15,
+   "result_stock": [
+    3e-06,
+    2
+   ],
+   "result": [
+    3e-06,
+    2
+   ],
+   "first_part_seconds": 1796.9,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "319": {
+   "stages_run": 1,
+   "pick": [
+    1e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "result_stock": [
+    1.2e-05,
+    3
+   ],
+   "result": [
+    1.2e-05,
+    3
+   ],
+   "first_part_seconds": 2246.0,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "320": {
+   "stages_run": 3,
+   "pick": [
+    2e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    2e-06,
+    3
+   ],
+   "result": [
+    2e-06,
+    3
+   ],
+   "first_part_seconds": 8170.700000000001,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "321": {
+   "stages_run": 2,
+   "pick": [
+    9e-06,
+    2
+   ],
+   "search": "keep-one",
+   "perfect_stock": 12,
+   "result_stock": [
+    9e-06,
+    2
+   ],
+   "result": [
+    9e-06,
+    2
+   ],
+   "first_part_seconds": 5821.700000000001,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "322": {
+   "stages_run": 2,
+   "pick": [
+    7e-06,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 6,
+   "result_stock": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "first_part_seconds": 3309.3,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "323": {
+   "stages_run": 2,
+   "pick": [
+    1.1e-05,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 14,
+   "result_stock": [
+    6e-06,
+    2
+   ],
+   "result": [
+    6e-06,
+    2
+   ],
+   "first_part_seconds": 4967.7,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "324": {
+   "stages_run": 2,
+   "pick": [
+    7.5e-05,
+    3
+   ],
+   "search": "keep-one",
+   "perfect_stock": 4,
+   "result_stock": [
+    1.7e-05,
+    3
+   ],
+   "result": [
+    1.7e-05,
+    3
+   ],
+   "first_part_seconds": 2896.9,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "325": {
+   "stages_run": 1,
+   "pick": [
+    5e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    5e-06,
+    3
+   ],
+   "result": [
+    5e-06,
+    3
+   ],
+   "first_part_seconds": 2161.4,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "326": {
+   "stages_run": 3,
+   "pick": [
+    1.1e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    1.5e-05,
+    3
+   ],
+   "result": [
+    1.5e-05,
+    3
+   ],
+   "first_part_seconds": 8469.5,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "327": {
+   "stages_run": 3,
+   "pick": [
+    3e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 7,
+   "result_stock": [
+    3e-06,
+    3
+   ],
+   "result": [
+    3e-06,
+    3
+   ],
+   "first_part_seconds": 8773.1,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "328": {
+   "stages_run": 3,
+   "pick": [
+    3.6e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 6,
+   "result_stock": [
+    9e-06,
+    3
+   ],
+   "result": [
+    9e-06,
+    3
+   ],
+   "first_part_seconds": 7224.3,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "329": {
+   "stages_run": 3,
+   "pick": [
+    9e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 9,
+   "result_stock": [
+    8e-06,
+    3
+   ],
+   "result": [
+    8e-06,
+    3
+   ],
+   "first_part_seconds": 8644.6,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "330": {
+   "stages_run": 3,
+   "pick": [
+    0.000203,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "result_stock": [
+    1.5e-05,
+    3
+   ],
+   "result": [
+    1.5e-05,
+    3
+   ],
+   "first_part_seconds": 11768.4,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "331": {
+   "stages_run": 1,
+   "pick": [
+    1.3e-05,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 10,
+   "result_stock": [
+    1.3e-05,
+    2
+   ],
+   "result": [
+    1.3e-05,
+    2
+   ],
+   "first_part_seconds": 1816.8,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "332": {
+   "stages_run": 1,
+   "pick": [
+    1.2e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    1.2e-05,
+    3
+   ],
+   "result": [
+    1.2e-05,
+    3
+   ],
+   "first_part_seconds": 1660.3000000000002,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "333": {
+   "stages_run": 2,
+   "pick": [
+    1.6e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 11,
+   "result_stock": [
+    4e-06,
+    3
+   ],
+   "result": [
+    4e-06,
+    3
+   ],
+   "first_part_seconds": 2881.5,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "334": {
+   "stages_run": 3,
+   "pick": [
+    1.3e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "first_part_seconds": 8044.8,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "335": {
+   "stages_run": 3,
+   "pick": [
+    6e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "result_stock": [
+    4e-06,
+    3
+   ],
+   "result": [
+    4e-06,
+    3
+   ],
+   "first_part_seconds": 7358.0,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "336": {
+   "stages_run": 1,
+   "pick": [
+    2.5e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 4,
+   "result_stock": [
+    6e-06,
+    3
+   ],
+   "result": [
+    6e-06,
+    3
+   ],
+   "first_part_seconds": 3288.0,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "337": {
+   "stages_run": 1,
+   "pick": [
+    1.3e-05,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 32,
+   "result_stock": [
+    1e-06,
+    2
+   ],
+   "result": [
+    1e-06,
+    2
+   ],
+   "first_part_seconds": 1836.9,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "338": {
+   "stages_run": 1,
+   "pick": [
+    3.4e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 1,
+   "result_stock": [
+    3.4e-05,
+    3
+   ],
+   "result": [
+    3.4e-05,
+    3
+   ],
+   "first_part_seconds": 3627.6000000000004,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 56,
+    "improved": 31,
+    "made_perfect": 0
+   }
+  },
+  "339": {
+   "stages_run": 3,
+   "pick": [
+    1.1e-05,
+    3
+   ],
+   "search": "keep-one",
+   "perfect_stock": 0,
+   "result_stock": [
+    1.1e-05,
+    3
+   ],
+   "result": [
+    1.1e-05,
+    3
+   ],
+   "first_part_seconds": 11682.400000000001,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "340": {
+   "stages_run": 1,
+   "pick": [
+    7e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 3,
+   "result_stock": [
+    7e-06,
+    3
+   ],
+   "result": [
+    7e-06,
+    3
+   ],
+   "first_part_seconds": 1753.6,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "341": {
+   "stages_run": 1,
+   "pick": [
+    2.1e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    1.3e-05,
+    3
+   ],
+   "result": [
+    1.3e-05,
+    3
+   ],
+   "first_part_seconds": 1972.1,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "342": {
+   "stages_run": 3,
+   "pick": [
+    2e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 9,
+   "result_stock": [
+    5e-06,
+    2
+   ],
+   "result": [
+    5e-06,
+    2
+   ],
+   "first_part_seconds": 7230.599999999999,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "343": {
+   "stages_run": 1,
+   "pick": [
+    1.1e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 1,
+   "result_stock": [
+    1.6e-05,
+    3
+   ],
+   "result": [
+    1.6e-05,
+    3
+   ],
+   "first_part_seconds": 1607.4,
+   "gated": true,
+   "cache": {
+    "stored": 478,
+    "reused": 478,
+    "missed": 0
+   },
+   "calls": {
+    "fits": 478,
+    "restarted": 313,
+    "improved": 212,
+    "made_perfect": 0
+   }
+  },
+  "344": {
+   "stages_run": 3,
+   "pick": [
+    0.000235,
+    1
+   ],
+   "search": "keep-one",
+   "perfect_stock": 1,
+   "result_stock": [
+    5e-06,
+    3
+   ],
+   "result": [
+    5e-06,
+    3
+   ],
+   "first_part_seconds": 12584.5,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "345": {
+   "stages_run": 1,
+   "pick": [
+    2.9e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    2e-06,
+    3
+   ],
+   "result": [
+    2e-06,
+    3
+   ],
+   "first_part_seconds": 1997.2,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "346": {
+   "stages_run": 1,
+   "pick": [
+    1.5e-05,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    1.2e-05,
+    3
+   ],
+   "result": [
+    1.2e-05,
+    3
+   ],
+   "first_part_seconds": 1713.4,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "347": {
+   "stages_run": 1,
+   "pick": [
+    4e-06,
+    2
+   ],
+   "search": "keep-two",
+   "perfect_stock": 145,
+   "result_stock": [
+    1e-05,
+    2
+   ],
+   "result": [
+    1e-05,
+    2
+   ],
+   "first_part_seconds": 1733.3000000000002,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "348": {
+   "stages_run": 1,
+   "pick": [
+    0.000463,
+    2
+   ],
+   "search": "keep-one",
+   "perfect_stock": 13,
+   "result_stock": [
+    1.6e-05,
+    3
+   ],
+   "result": [
+    1.6e-05,
+    3
+   ],
+   "first_part_seconds": 1921.1999999999998,
+   "gated": false,
+   "cache": {
+    "stored": 2000,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  },
+  "349": {
+   "stages_run": 1,
+   "pick": [
+    8e-06,
+    3
+   ],
+   "search": "keep-two",
+   "perfect_stock": 2,
+   "result_stock": [
+    8e-06,
+    3
+   ],
+   "result": [
+    8e-06,
+    3
+   ],
+   "first_part_seconds": 2038.0,
+   "gated": false,
+   "cache": {
+    "stored": 478,
+    "reused": 0,
+    "missed": 0
+   },
+   "calls": null
+  }
+ }
+}
