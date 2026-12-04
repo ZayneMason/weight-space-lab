@@ -1080,6 +1080,27 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_adopted_fresh_evidence(self):
+        """#113: the adopted width-32 repair puts 49 of 50 fresh cases under the line; 304's screen cuts its triple."""
+        import json
+        folder = ROOT / "experiments/locate-repair/evidence/adopted-fresh"
+        result = json.loads((folder / "adopted-fresh.json").read_text())
+        self.assertEqual(result["seeds"], list(range(300, 350)))
+        self.assertEqual((result["keep"], result["gate"]), (10000, 1))
+        self.assertEqual((result["under_line"], result["exact"]), (49, 38))
+        self.assertEqual(list(result["over_line"]), ["304"])
+        self.assertTrue(result["rule_holds"])
+        self.assertEqual(result["gated"], [301, 315, 338, 343])
+        self.assertEqual(result["result"], result["result_stock"])
+        self.assertEqual(result["pick_holds"], {"0": 0, "1": 3, "2": 12, "3": 35})
+        self.assertEqual(len(result["keep_one"]), 10)
+        self.assertEqual(len(result["three_stage"]), 18)
+        self.assertEqual(len(result["true_perfect"]), 44)
+        screen = json.loads((folder / "screen.json").read_text())
+        self.assertEqual(sorted(screen), ["302", "304", "339"])
+        self.assertEqual({s: c["true_ranks"][0] for s, c in screen.items()}, {"302": 3964, "304": 4167, "339": 6937})
+        self.assertEqual(screen["304"]["searched"], 38161)
+
     def test_duel_ties_evidence(self):
         """#112: a tie-break keeping the pick's triple helps #111's 7 cases but costs 202 and 234 a broken weight."""
         import json

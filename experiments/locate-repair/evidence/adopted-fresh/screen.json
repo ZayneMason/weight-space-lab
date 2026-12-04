@@ -1,0 +1,29 @@
+{
+ "302": {
+  "true_ranks": [
+   3964
+  ],
+  "searched": 38161,
+  "kept": 2000,
+  "screen_seconds": 453.2
+ },
+ "304": {
+  "true_ranks": [
+   4167
+  ],
+  "searched": 38161,
+  "kept": 2000,
+  "screen_seconds": 425.2
+ },
+ "339": {
+  "true_ranks": [
+   6937,
+   6938,
+   7444,
+   7447
+  ],
+  "searched": 38161,
+  "kept": 2000,
+  "screen_seconds": 377.2
+ }
+}
