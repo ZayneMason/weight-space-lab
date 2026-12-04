@@ -1080,6 +1080,19 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_restart_true_evidence(self):
+        """#115: #106's restarts fit 219's and 220's true triples, which the stock fitter misses by 18 to 23 labels."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/restart-true/restart-true.json").read_text())
+        self.assertTrue(result["rule_holds"])
+        forms = {s: c["forms"] for s, c in result["cases"].items()}
+        self.assertEqual((len(forms["219"]), len(forms["220"])), (4, 1))
+        for rows in forms.values():
+            for r in rows:
+                self.assertTrue(18 <= r["stock_missed"] <= 23)
+                self.assertEqual(r["restart_missed"], 0)
+                self.assertLess(r["restart_disagreement"], 1e-4)
+
     def test_wide_keep_one_evidence(self):
         """#114: refitting screen ranks 2,001 to 8,000 fixes 304 but moves 302 further, so it is not adopted."""
         import json

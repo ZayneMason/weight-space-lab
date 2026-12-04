@@ -1,0 +1,183 @@
+{
+ "cases": {
+  "219": {
+   "faults": [
+    [
+     "weight",
+     23
+    ],
+    [
+     "weight",
+     27
+    ],
+    [
+     "hidden_weight",
+     34
+    ]
+   ],
+   "pick": [
+    [
+     "hidden_weight",
+     34
+    ],
+    [
+     "weight",
+     55
+    ],
+    [
+     "weight",
+     59
+    ]
+   ],
+   "pick_wrong": 1,
+   "forms": [
+    {
+     "triple": [
+      [
+       "hidden_weight",
+       34
+      ],
+      [
+       "weight",
+       23
+      ],
+      [
+       "weight",
+       27
+      ]
+     ],
+     "labels": 1096,
+     "stock_missed": 18,
+     "restart_missed": 0,
+     "best_of_starts_missed": 0,
+     "restart_disagreement": 2e-05,
+     "seconds": 6.9
+    },
+    {
+     "triple": [
+      [
+       "hidden_weight",
+       34
+      ],
+      [
+       "weight",
+       23
+      ],
+      [
+       "weight",
+       59
+      ]
+     ],
+     "labels": 1096,
+     "stock_missed": 18,
+     "restart_missed": 0,
+     "best_of_starts_missed": 0,
+     "restart_disagreement": 2.5e-05,
+     "seconds": 7.1
+    },
+    {
+     "triple": [
+      [
+       "hidden_weight",
+       34
+      ],
+      [
+       "weight",
+       27
+      ],
+      [
+       "weight",
+       55
+      ]
+     ],
+     "labels": 1096,
+     "stock_missed": 18,
+     "restart_missed": 0,
+     "best_of_starts_missed": 0,
+     "restart_disagreement": 2.5e-05,
+     "seconds": 6.7
+    },
+    {
+     "triple": [
+      [
+       "hidden_weight",
+       34
+      ],
+      [
+       "weight",
+       55
+      ],
+      [
+       "weight",
+       59
+      ]
+     ],
+     "labels": 1096,
+     "stock_missed": 21,
+     "restart_missed": 0,
+     "best_of_starts_missed": 0,
+     "restart_disagreement": 2.5e-05,
+     "seconds": 6.6
+    }
+   ],
+   "restart_fits": true
+  },
+  "220": {
+   "faults": [
+    [
+     "hidden_weight",
+     44
+    ],
+    [
+     "hidden_weight",
+     8
+    ],
+    [
+     "hidden_weight",
+     32
+    ]
+   ],
+   "pick": [
+    [
+     "hidden_weight",
+     8
+    ],
+    [
+     "hidden_weight",
+     32
+    ],
+    [
+     "hidden_weight",
+     44
+    ]
+   ],
+   "pick_wrong": 1,
+   "forms": [
+    {
+     "triple": [
+      [
+       "hidden_weight",
+       8
+      ],
+      [
+       "hidden_weight",
+       32
+      ],
+      [
+       "hidden_weight",
+       44
+      ]
+     ],
+     "labels": 1096,
+     "stock_missed": 23,
+     "restart_missed": 0,
+     "best_of_starts_missed": 0,
+     "restart_disagreement": 4e-06,
+     "seconds": 9.2
+    }
+   ],
+   "restart_fits": true
+  }
+ },
+ "rule_holds": true
+}
