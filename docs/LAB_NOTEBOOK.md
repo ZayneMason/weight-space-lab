@@ -8,6 +8,26 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-04 — Roadmap #117: rerun the search with #65's repair as the pick, without #71's stage
+
+On #113's 50 width-32 cases, reran #113's search, duel and line step (with #110's gate and #116's keep-one restarts)
+with #65's saved repair as the pick on the 49 where #113 picked another candidate. Details in
+[WITHOUT_71.md](../experiments/locate-repair/WITHOUT_71.md).
+
+**Measured.** 43 of 50 end under the line and 32 exact, against 49 and 38 in #113. Six cases cross the line (326,
+327, 328, 330, 335, 342) and 339 loses a fault; none gains. On five of the six the keep-one search finds no perfect
+fit, so the result is #65's repair itself. 13 of 49 searches are rerun with restarts (4 in #113), and the searches
+cost 23.8 core-hours against 9.2 for all 50 in #113. The rule (at least 48 of 50 under the line) fails, so #71's
+stage stays. After the fact: #65's triple refitted to its own final labels misses at least one on 22 cases, and all
+seven losses are among them; on the other 28, `repair65` with the search matches #113's tallies (49 under, 38 exact
+overall) and skips 9.8 of #71's 32.9 core-hours.
+
+**Interpretation.** The search does not replace #71's stage where #65's repair is far off. Whether #65's repair fits
+its own labels looks like a cheap gate for the stage, worth about 13% of #113's cost on these 50 (inferred), but it
+was found after the run; #118 tests it on fresh seeds 350 to 399.
+
+---
+
 ## 2026-12-04 — Roadmap #116: add restarts to the keep-one search where it finds no perfect fit
 
 Reran the screened keep-one search on its 2,000 triples with #106's restarted fitter on the seven width-32 keep-one

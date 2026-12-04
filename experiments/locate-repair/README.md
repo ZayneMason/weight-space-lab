@@ -288,3 +288,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [RESTART_TRUE.md](RESTART_TRUE.md) (roadmap #115) refits 219's and 220's true triples, which the keep-one search's stock fitter misses by 18 to 23 labels: #106's restarts fit every form of both perfectly, at 0.0004% to 0.0025%.
 
 [RESTART_KEEP_ONE.md](RESTART_KEEP_ONE.md) (roadmap #116) reruns the keep-one search with #106's restarts on the seven width-32 cases where it found no perfect fit: the only perfect fit made is 220's true triple, which ties the pick, so no result moves; adopted by the rule, at about 13.2 core-hours.
+
+[WITHOUT_71.md](WITHOUT_71.md) (roadmap #117) reruns the width-32 search with #65's repair as the pick, skipping #71's stage: 43 of 50 end under the line against 49, so the stage stays; after the fact, every loss is a case where #65's repair misses one of its own labels.
