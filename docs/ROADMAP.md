@@ -2154,6 +2154,25 @@ perfect fit; otherwise the two are recorded as fitter limits and the width-32 se
 
 **Cost.** CPU, under 0.1 core-hours: a few stock and restarted fits.
 
+**Status (December 4): done; the rule holds.** [RESTART_TRUE.md](../experiments/locate-repair/RESTART_TRUE.md): the
+stock fitter misses 18 to 23 of 1,096 labels on every form of 219's and 220's true triples, and #106's restarts fit
+all of them perfectly (0.0020% to 0.0025% on 219, 0.0004% on 220).
+
+## 116. Add restarts to the keep-one search where it finds no perfect fit
+
+*Added December 4 after #115.*
+
+#115 found that #106's restarts fit 219's and 220's true triples where the keep-one search's stock fits miss 18 to 23
+labels. On the seven width-32 keep-one cases whose screened search found no perfect fit (219, 220, 228, 252, 302, 304,
+339), rerun the screened keep-one search on its 2,000 triples with #106's restarted fitter (restarts on fits missing 1
+to 30 labels), then the duel and line step as usual. Report the perfect fits found, which are true triples, where each
+case ends, and the core-hours. The rule, fixed before running and the same as #114's: adopt the restarts on the no-fit
+flag if they leave none of the seven further from the original or with fewer faults found; otherwise the keep-one
+search stays as it is and the width-32 search line of work closes.
+
+**Cost.** CPU, about 7 to 10 core-hours: 2,000 fits a case and restarts on those missing 1 to 30 labels, at about 7
+seconds each.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

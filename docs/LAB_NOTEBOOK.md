@@ -8,6 +8,21 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-04 — Roadmap #115: refit the true triple with restarts where the keep-one search could not fit it
+
+On 219 and 220, whose keep-one search refitted the true triple without a perfect fit, refitted every form of the true
+triple with the stock fitter and with #106's restarts. Details in
+[RESTART_TRUE.md](../experiments/locate-repair/RESTART_TRUE.md).
+
+**Measured.** The stock fitter misses 18 to 23 of 1,096 final labels on each form; the restarted fitter fits every
+form to all of them, at 0.0020% to 0.0025% on 219 and 0.0004% on 220. The rule holds. Under 0.02 core-hours.
+
+**Interpretation.** On these two the keep-one no-fit flag fired because of the fitter's single start, not the screen.
+#116 adds #106's restarts to the keep-one search where it finds no perfect fit and holds it to #114's rule (inferred:
+219 is likely to move further from the original in the duel, as 302 did in #114).
+
+---
+
 ## 2026-12-04 — Roadmap #114: widen the screened keep-one search where it finds no perfect fit
 
 On the seven width-32 keep-one cases whose screened search found no perfect fit (219, 220, 228, 252, 302, 304, 339),
