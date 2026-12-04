@@ -2193,6 +2193,26 @@ fresh seeds; otherwise #71's stage stays.
 
 **Cost.** CPU, about 10 to 15 core-hours: #113's search at about 0.2 core-hours a case, more where restarts fire.
 
+**Status (December 4): done; the rule fails, 43 of 50 under the line against 49 in #113, so #71's stage stays.**
+[WITHOUT_71.md](../experiments/locate-repair/WITHOUT_71.md): six cases cross the line, five of them keep-one searches
+with no perfect fit, so the result is #65's repair itself. After the fact, all seven losses are among the 22 cases
+where #65's triple, refitted to #65's own labels, misses one; #118 tests that as a gate. About 23.8 core-hours.
+
+## 118. Run #71's stage only where #65's repair misses one of its own labels
+
+*Added December 4 after #117.*
+
+#117 found, after the run, that every case losing the line or a fault without #71's stage is one where #65's triple,
+refitted to #65's own final labels (`rebuilt65`), misses at least one label. On fresh seeds 350 to 399, run #65's
+stages, then refit #65's triple to its final labels. Where it fits every label, run both #113's pipeline (#71's stage,
+the gated pick, search, duel, line step) and #117's search with `repair65` as the pick, and report under the line,
+exact and the core-hours for each, with how many of the 50 fit. The rule, fixed before running: adopt the gate (#71's
+stage only where #65's refit misses a label) if, on the cases that fit, `repair65` ends under the line and exact on at
+least as many as #113's pipeline; otherwise #71's stage runs on every case.
+
+**Cost.** CPU, about 50 to 60 core-hours: #65's stages at about 0.7 core-hours a case, and on the cases that fit
+(about 28 in #117), #71's stage at about 0.35 and two searches at about 0.2 each.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

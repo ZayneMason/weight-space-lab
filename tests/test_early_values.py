@@ -1080,6 +1080,21 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_without_71_evidence(self):
+        """#117: #65's repair as the pick without #71's stage leaves 43 of 50 under the line, so the stage stays."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/without-71/without-71.json").read_text())
+        self.assertEqual(result["seeds"], list(range(300, 350)))
+        self.assertEqual(len(result["changed"]), 49)
+        self.assertNotIn(338, result["changed"])
+        self.assertEqual((result["under_line"], result["exact"], result["under_line_113"]), (43, 32, 49))
+        self.assertFalse(result["rule_holds"])
+        self.assertEqual(result["lost_line"], [326, 327, 328, 330, 335, 342])
+        self.assertEqual((result["gained_line"], result["gained_exact"]), ([], []))
+        after = result["after_the_fact"]
+        self.assertEqual((len(after["fits_65"]), after["under_line"], after["exact"]), (28, 49, 38))
+        self.assertTrue(set(result["lost_line"] + result["lost_exact"]) <= set(after["misses_65"]))
+
     def test_restart_keep_one_evidence(self):
         """#116: keep-one restarts on the no-fit cases make only 220's true triple perfect, and no result moves."""
         import json
