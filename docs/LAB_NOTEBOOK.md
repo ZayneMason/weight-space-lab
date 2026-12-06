@@ -8,6 +8,26 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-06 — Roadmap #118: run #71's stage only where #65's repair misses one of its own labels
+
+On fresh width-32 seeds 350 to 399, ran #113's first part, then the adopted search with #113's pick on all 50 and
+with #65's saved repair as the pick on the 31 where #65's triple, refitted to its own final labels, fits every label.
+Details in [GATE_71.md](../experiments/locate-repair/GATE_71.md).
+
+**Measured.** On the 31 that fit, `repair65` as the pick ends under the line on 31 and exact on 21, the same as
+#113's pipeline; no case loses or gains either, and 393 finds one fault fewer (neither arm exact). The rule holds, so
+the gate is adopted. On all 50, #113's pipeline and the gated one both end 50 under the line and 37 exact. #71's stage
+ran its third stage on 14 of the 19 that miss and 5 of the 31 that fit. Recorded core-hours: #65's stages 41.7, #71's
+stage 40.1 (14.6 on the cases that fit), #113's search 14.0, `repair65`'s search on the 31 4.7. The run cost about
+100.5 core-hours, well over the 50 to 60 estimated.
+
+**Interpretation.** The gate keeps #113's tallies on fresh seeds and would cut the pipeline from about 95.8 to 78.0
+core-hours on these 50 (inferred: the deciding refit ran inside #71's stage, so its own cost is not counted). #65's
+stages are now the largest cost. #119 runs the gated pipeline end to end on fresh seeds with the refit as its own
+step.
+
+---
+
 ## 2026-12-04 — Roadmap #117: rerun the search with #65's repair as the pick, without #71's stage
 
 On #113's 50 width-32 cases, reran #113's search, duel and line step (with #110's gate and #116's keep-one restarts)

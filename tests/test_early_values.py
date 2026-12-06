@@ -1080,6 +1080,22 @@ class EarlyValuesTests(unittest.TestCase):
             self.assertEqual(v["original_values_wrong"], 0)
             self.assertIn(v["fitted_wrong"], (1, 2))
 
+    def test_gate_71_evidence(self):
+        """#118: where #65's refit fits its labels, repair65 as the pick matches #113's pipeline; the gate is adopted."""
+        import json
+        result = json.loads((ROOT / "experiments/locate-repair/evidence/gate-71/gate-71.json").read_text())
+        self.assertEqual(result["seeds"], list(range(350, 400)))
+        self.assertEqual((len(result["fits_65"]), len(result["misses_65"])), (31, 19))
+        self.assertEqual(result["repair65_already_pick"], [])
+        self.assertEqual(result["fits"]["pipeline"], {"under_line": 31, "exact": 21})
+        self.assertEqual(result["fits"]["repair65"], {"under_line": 31, "exact": 21})
+        self.assertEqual([result[k] for k in ("lost_line", "gained_line", "lost_exact", "gained_exact")], [[]] * 4)
+        self.assertEqual(result["fewer_faults"], [393])
+        self.assertTrue(result["rule_holds"])
+        self.assertEqual(result["all_50"]["gated"], {"under_line": 50, "exact": 37})
+        self.assertEqual((result["all_50"]["pipeline"]["under_line"], result["all_50"]["pipeline"]["exact"]), (50, 37))
+        self.assertAlmostEqual(result["core_hours"]["seconds_71_fits"], 14.608, places=3)
+
     def test_without_71_evidence(self):
         """#117: #65's repair as the pick without #71's stage leaves 43 of 50 under the line, so the stage stays."""
         import json

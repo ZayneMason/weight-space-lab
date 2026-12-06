@@ -2213,6 +2213,26 @@ least as many as #113's pipeline; otherwise #71's stage runs on every case.
 **Cost.** CPU, about 50 to 60 core-hours: #65's stages at about 0.7 core-hours a case, and on the cases that fit
 (about 28 in #117), #71's stage at about 0.35 and two searches at about 0.2 each.
 
+**Status (December 6): done; the rule holds, so the gate is adopted.**
+[GATE_71.md](../experiments/locate-repair/GATE_71.md): on the 31 of 50 cases where #65's refit fits its labels,
+`repair65` as the pick ends under the line on 31 and exact on 21, the same as #113's pipeline. All 50 end under the line and 37 exact either way. Gating would skip 14.6 of #71's
+40.1 core-hours (inferred: the refit's own cost is not counted). About 100.5 core-hours, over the estimate.
+
+## 119. Run the gated pipeline end to end on fresh seeds, with the refit as its own step
+
+*Added December 6 after #118.*
+
+#118 adopted the gate on seeds 350 to 399, but there the refit that decides it (`rebuilt65`) ran inside #71's stage,
+which ran on every case. On fresh seeds 400 to 449, run #65's stages, then the refit alone, timed; then #71's stage,
+the gated pick and #113's search only where the refit misses a label, and the search with `repair65` as the pick
+where it fits. Report under the line, exact, how many fit, the refit's own core-hours and the total. The rule, fixed
+before running: keep the gated pipeline as the width-32 default if at least 48 of the 50 end under the line (#113 had
+49 of 50 and #118's gated tally 50 of 50); otherwise return to #71's stage on every case and look for the cases the
+gate let through.
+
+**Cost.** CPU, about 75 to 85 core-hours: #65's stages at about 0.83 core-hours a case, #71's stage at about 1.3 on
+the roughly 19 cases that miss, and a search at about 0.15 to 0.3 a case.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**

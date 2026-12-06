@@ -290,3 +290,5 @@ is undone but nothing is gained (22 and 16, #37's cases exactly), because the ca
 [RESTART_KEEP_ONE.md](RESTART_KEEP_ONE.md) (roadmap #116) reruns the keep-one search with #106's restarts on the seven width-32 cases where it found no perfect fit: the only perfect fit made is 220's true triple, which ties the pick, so no result moves; adopted by the rule, at about 13.2 core-hours.
 
 [WITHOUT_71.md](WITHOUT_71.md) (roadmap #117) reruns the width-32 search with #65's repair as the pick, skipping #71's stage: 43 of 50 end under the line against 49, so the stage stays; after the fact, every loss is a case where #65's repair misses one of its own labels.
+
+[GATE_71.md](GATE_71.md) (roadmap #118) runs #71's stage only where #65's repair misses one of its own labels, on fresh width-32 seeds 350 to 399: on the 31 that fit, `repair65` as the pick matches #113's pipeline (31 under the line, 21 exact), so the gate is adopted, skipping 14.6 of #71's 40.1 core-hours.
