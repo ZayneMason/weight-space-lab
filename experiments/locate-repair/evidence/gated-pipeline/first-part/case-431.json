@@ -1,0 +1,1 @@
+{"seed": 431, "stages_run": 1, "seconds_65": 968.1, "fits_65": false, "refit": {"practice_accuracy": 0.9990875912408759, "seconds": 0.5}, "seconds_71": 2567.4, "seconds_65_in_71": 968.1, "pick": {"pick": "boundary", "winner": [["hidden_weight", 8], ["hidden_weight", 61], ["weight", 55]], "disagreement": 9e-06, "faults_found": 3}}

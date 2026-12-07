@@ -1,0 +1,1 @@
+{"seed": 424, "stages_run": 2, "seconds_65": 2477.9, "fits_65": true, "refit": {"practice_accuracy": 1.0, "seconds": 0.9}, "seconds_71": 0.0, "pick": {"pick": "repair65", "winner": [["hidden_weight", 6], ["hidden_weight", 60], ["weight", 61]], "disagreement": 2.7e-05, "faults_found": 3, "recorded_disagreement": 2.7e-05}}
