@@ -8,6 +8,26 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-07 — Roadmap #120: run #71's stage on the cases the gate let through in #119
+
+On the 23 of seeds 400 to 449 where #65's refit fits every label, resumed from #119's saved rows and ran #71's stage,
+#81's gated pick and the adopted search, completing #113's pipeline on all 50. Details in
+[GATE_MISSES.md](../experiments/locate-repair/GATE_MISSES.md).
+
+**Measured.** #113's pipeline ends under the line on 49 of 50 and exact on 42, against the gated pipeline's 47 and 39,
+so the rule holds and it stays the width-32 default. #71's stage catches both gate losses: on 433 and 449 it picks a
+boundary candidate that finds all three faults (0.0008% and 0.0012%), and both end under the line and exact. On the
+23 no case loses the line or a fault, and 419 also gains exactness; all 23 end under the line and 20 exact, against
+21 and 17. The stage picks `repair65` on only one of the 23 (417). Core-hours: #71's stage 8.3 on the 23, searches
+4.5, so #113's pipeline comes to 86.2 on the 50 against the gated 75.9.
+
+**Interpretation.** The gate saves about 12% of the pipeline but cost two cases over the line in 100 fresh ones.
+After the fact, running #71's stage also where #65's stages ran three stages would have caught both losses at 78.2
+core-hours, with one fewer exact case (419) (inferred: chosen after seeing the losses, so not a test). #121 tests that
+narrower gate on fresh seeds 450 to 499 against #113's pipeline on the same cases.
+
+---
+
 ## 2026-12-07 — Roadmap #119: run the gated width-32 pipeline end to end on fresh seeds
 
 On fresh width-32 seeds 400 to 449, ran #65's stages, the refit of #65's triple to its own labels as its own timed

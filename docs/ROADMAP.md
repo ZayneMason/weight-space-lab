@@ -2254,6 +2254,27 @@ pipelines' tallies over all 100 fresh cases before choosing between them.
 **Cost.** CPU, about 15 to 20 core-hours: #71's stage at about 0.47 core-hours a case on cases that fit (14.6 for 31
 in #118) and a search at about 0.2 to 0.3 a case.
 
+**Status (December 7): done; the rule holds, 49 of 50 under the line, so #113's pipeline stays the default.**
+[GATE_MISSES.md](../experiments/locate-repair/GATE_MISSES.md): #71's stage catches both gate losses (433, 449, now
+exact) and loses nothing on the 23; 42 of 50 exact. #113's pipeline costs 86.2 core-hours against the gated 75.9.
+
+## 121. Test a narrower gate for #71's stage on fresh seeds
+
+*Added December 7 after #120.*
+
+In #120, #71's stage caught both of #119's gate losses, and both are cases where #65's stages ran three stages. After
+the fact, a narrower gate that runs #71's stage where the refit misses a label or #65's stages ran three stages would
+have ended 49 of 50 under the line at 78.2 core-hours against 86.2, but with one fewer exact case. On fresh seeds 450
+to 499, run #113's pipeline on all 50 (#65's stages, #71's stage, #81's gated pick and the adopted search), and the
+search with `repair65` as the pick on every case the narrower gate skips. Report both tallies on the skipped cases and
+on all 50, and the core-hours each pipeline would cost. The rule, fixed before running: adopt the narrower gate if, on
+the cases it skips, `repair65` ends under the line and exact on at least as many as #113's pipeline, and the narrower
+pipeline ends under the line on at least 48 of the 50; otherwise #113's pipeline stays the width-32 default and the
+search for a gate stops at width 32.
+
+**Cost.** CPU, about 85 to 100 core-hours: #65's stages at about 0.73 core-hours a case, #71's stage on every case at
+about 0.36 where the refit fits and 1.1 where it misses, and searches for both arms at about 0.2 a case.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
