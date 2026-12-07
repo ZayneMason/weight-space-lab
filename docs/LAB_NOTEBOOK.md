@@ -8,6 +8,26 @@ The [roadmap](ROADMAP.md) turns the open questions into ranked experiments.
 
 ---
 
+## 2026-12-07 — Roadmap #119: run the gated width-32 pipeline end to end on fresh seeds
+
+On fresh width-32 seeds 400 to 449, ran #65's stages, the refit of #65's triple to its own labels as its own timed
+step, #71's stage and #81's pick only where the refit misses a label (`repair65` as the pick where it fits), then the
+adopted search on all 50. Details in [GATED_PIPELINE.md](../experiments/locate-repair/GATED_PIPELINE.md).
+
+**Measured.** 47 of 50 end under the line and 39 exact, one short of the 48 the rule needs, so #71's stage returns to
+every case. The refit fits every label on 23 of 50. Two of the three cases over the line are ones the gate let
+through: 433 (0.0270%, one fault) and 449 (0.0726%, none), where `repair65` started over the line and the keep-two
+search's 2 and 7 perfect fits did not bring it under. The third, 415 (0.1059%), ran #71's stage; its keep-one search
+found no perfect fit even after restarts. The refit took 21.8 seconds across all 50 (0.006 core-hours). Core-hours:
+#65's stages 36.5, #71's stage 29.8 on 27 cases, search 9.7, total 75.9.
+
+**Interpretation.** The gate's saving holds end to end (the refit is free, and the pipeline costs about 76
+core-hours against #118's inferred 78.0), but its tally does not: 97 of 100 under the line across #118's and #119's
+fresh seeds. After the fact, both gate losses ran #65's stages to a third stage, as only 3 of the 23 fits did
+(inferred: not a test). #120 runs #71's stage on the 23 that fit to see whether it catches the two.
+
+---
+
 ## 2026-12-06 — Roadmap #118: run #71's stage only where #65's repair misses one of its own labels
 
 On fresh width-32 seeds 350 to 399, ran #113's first part, then the adopted search with #113's pick on all 50 and

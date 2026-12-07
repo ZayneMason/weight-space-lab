@@ -1,0 +1,1448 @@
+{
+ "seeds": [
+  400,
+  401,
+  402,
+  403,
+  404,
+  405,
+  406,
+  407,
+  408,
+  409,
+  410,
+  411,
+  412,
+  413,
+  414,
+  415,
+  416,
+  417,
+  418,
+  419,
+  420,
+  421,
+  422,
+  423,
+  424,
+  425,
+  426,
+  427,
+  428,
+  429,
+  430,
+  431,
+  432,
+  433,
+  434,
+  435,
+  436,
+  437,
+  438,
+  439,
+  440,
+  441,
+  442,
+  443,
+  444,
+  445,
+  446,
+  447,
+  448,
+  449
+ ],
+ "fits_65": [
+  401,
+  402,
+  403,
+  407,
+  408,
+  409,
+  410,
+  412,
+  417,
+  419,
+  423,
+  424,
+  426,
+  428,
+  433,
+  435,
+  436,
+  439,
+  440,
+  441,
+  444,
+  448,
+  449
+ ],
+ "misses_65": [
+  400,
+  404,
+  405,
+  406,
+  411,
+  413,
+  414,
+  415,
+  416,
+  418,
+  420,
+  421,
+  422,
+  425,
+  427,
+  429,
+  430,
+  431,
+  432,
+  434,
+  437,
+  438,
+  442,
+  443,
+  445,
+  446,
+  447
+ ],
+ "under_line": 47,
+ "exact": 39,
+ "over_line": {
+  "415": 0.001059,
+  "433": 0.00027,
+  "449": 0.000726
+ },
+ "rule_holds": false,
+ "by_gate": {
+  "fits": {
+   "under_line": 21,
+   "exact": 17
+  },
+  "misses": {
+   "under_line": 26,
+   "exact": 22
+  }
+ },
+ "pick": {
+  "under_0.01%": 44,
+  "under_0.1%": 49,
+  "exact": 35,
+  "median": 2.2e-05,
+  "over_line": {
+   "414": 0.000693,
+   "415": 0.001059,
+   "433": 0.000259,
+   "440": 0.000156,
+   "444": 0.000101,
+   "449": 0.000875
+  }
+ },
+ "result": {
+  "under_0.01%": 47,
+  "under_0.1%": 49,
+  "exact": 39,
+  "median": 1.0500000000000001e-05,
+  "over_line": {
+   "415": 0.001059,
+   "433": 0.00027,
+   "449": 0.000726
+  }
+ },
+ "picks": {
+  "boundary": 16,
+  "pick68": 11,
+  "repair65": 23
+ },
+ "gated_searches": [
+  405,
+  412,
+  415,
+  428,
+  430,
+  439,
+  444,
+  447
+ ],
+ "three_stage": [
+  400,
+  402,
+  404,
+  405,
+  411,
+  414,
+  415,
+  416,
+  418,
+  422,
+  429,
+  430,
+  432,
+  433,
+  434,
+  442,
+  443,
+  445,
+  446,
+  449
+ ],
+ "refit_seconds_max": 1.1,
+ "core_hours": {
+  "seconds_65": 36.467,
+  "refit": 0.006,
+  "seconds_71": 29.75,
+  "search": 9.725,
+  "total": 75.948
+ },
+ "per_case": {
+  "400": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9990875912408759,
+    "seconds": 0.3
+   },
+   "pick": "boundary",
+   "seconds_65": 5398.5,
+   "seconds_71": 9231.5,
+   "search": {
+    "pick": [
+     1.9e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     1.9e-05,
+     3
+    ],
+    "seconds": 182.5
+   }
+  },
+  "401": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.5
+   },
+   "pick": "repair65",
+   "seconds_65": 843.4,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     1.9e-05,
+     2
+    ],
+    "search": "keep-two",
+    "perfect_stock": 5,
+    "gated": false,
+    "result": [
+     1.1e-05,
+     2
+    ],
+    "seconds": 247.6
+   }
+  },
+  "402": {
+   "stages_run": 3,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.4
+   },
+   "pick": "repair65",
+   "seconds_65": 4472.7,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     4.2e-05,
+     2
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     1.8e-05,
+     3
+    ],
+    "seconds": 217.3
+   }
+  },
+  "403": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.3
+   },
+   "pick": "repair65",
+   "seconds_65": 900.6,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     6.2e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     1.3e-05,
+     3
+    ],
+    "seconds": 192.1
+   }
+  },
+  "404": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9936131386861314,
+    "seconds": 0.4
+   },
+   "pick": "pick68",
+   "seconds_65": 4773.4,
+   "seconds_71": 2808.1,
+   "search": {
+    "pick": [
+     1.4e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     3e-06,
+     3
+    ],
+    "seconds": 194.6
+   }
+  },
+  "405": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9990875912408759,
+    "seconds": 0.3
+   },
+   "pick": "boundary",
+   "seconds_65": 4773.4,
+   "seconds_71": 7777.1,
+   "search": {
+    "pick": [
+     1.3e-05,
+     3
+    ],
+    "search": "keep-one",
+    "perfect_stock": 0,
+    "gated": true,
+    "result": [
+     1.3e-05,
+     3
+    ],
+    "seconds": 4841.4
+   }
+  },
+  "406": {
+   "stages_run": 1,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9990875912408759,
+    "seconds": 0.3
+   },
+   "pick": "pick68",
+   "seconds_65": 904.2,
+   "seconds_71": 2676.4,
+   "search": {
+    "pick": [
+     1.7e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     2.8e-05,
+     3
+    ],
+    "seconds": 168.7
+   }
+  },
+  "407": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.3
+   },
+   "pick": "repair65",
+   "seconds_65": 872.5,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     2.8e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     2e-06,
+     3
+    ],
+    "seconds": 159.2
+   }
+  },
+  "408": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.3
+   },
+   "pick": "repair65",
+   "seconds_65": 848.7,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     1.1e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     1.1e-05,
+     3
+    ],
+    "seconds": 140.4
+   }
+  },
+  "409": {
+   "stages_run": 2,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.3
+   },
+   "pick": "repair65",
+   "seconds_65": 1949.8,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     5.4e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     1.9e-05,
+     3
+    ],
+    "seconds": 148.2
+   }
+  },
+  "410": {
+   "stages_run": 2,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.3
+   },
+   "pick": "repair65",
+   "seconds_65": 2276.7,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     1.7e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     4e-06,
+     3
+    ],
+    "seconds": 147.2
+   }
+  },
+  "411": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9954379562043796,
+    "seconds": 0.5
+   },
+   "pick": "pick68",
+   "seconds_65": 4587.5,
+   "seconds_71": 2926.6,
+   "search": {
+    "pick": [
+     2.3e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     1e-06,
+     3
+    ],
+    "seconds": 147.5
+   }
+  },
+  "412": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.6
+   },
+   "pick": "repair65",
+   "seconds_65": 957.7,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     7e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 1,
+    "gated": true,
+    "result": [
+     8e-06,
+     3
+    ],
+    "seconds": 1406.0
+   }
+  },
+  "413": {
+   "stages_run": 2,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9990875912408759,
+    "seconds": 0.3
+   },
+   "pick": "boundary",
+   "seconds_65": 1862.6,
+   "seconds_71": 2539.8,
+   "search": {
+    "pick": [
+     3e-05,
+     3
+    ],
+    "search": "keep-one",
+    "perfect_stock": 6,
+    "gated": false,
+    "result": [
+     3.3e-05,
+     3
+    ],
+    "seconds": 1058.5
+   }
+  },
+  "414": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.989963503649635,
+    "seconds": 1.0
+   },
+   "pick": "pick68",
+   "seconds_65": 3535.2,
+   "seconds_71": 5991.5,
+   "search": {
+    "pick": [
+     0.000693,
+     2
+    ],
+    "search": "keep-one",
+    "perfect_stock": 1,
+    "gated": false,
+    "result": [
+     1.9e-05,
+     3
+    ],
+    "seconds": 1329.9
+   }
+  },
+  "415": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9881386861313869,
+    "seconds": 0.4
+   },
+   "pick": "pick68",
+   "seconds_65": 4634.7,
+   "seconds_71": 8599.4,
+   "search": {
+    "pick": [
+     0.001059,
+     2
+    ],
+    "search": "keep-one",
+    "perfect_stock": 0,
+    "gated": true,
+    "result": [
+     0.001059,
+     2
+    ],
+    "seconds": 5959.799999999999
+   }
+  },
+  "416": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9936131386861314,
+    "seconds": 0.3
+   },
+   "pick": "boundary",
+   "seconds_65": 4661.8,
+   "seconds_71": 3078.0,
+   "search": {
+    "pick": [
+     1.2e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 4,
+    "gated": false,
+    "result": [
+     5e-06,
+     3
+    ],
+    "seconds": 195.8
+   }
+  },
+  "417": {
+   "stages_run": 2,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.4
+   },
+   "pick": "repair65",
+   "seconds_65": 2006.3,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     1.5e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     1.2e-05,
+     3
+    ],
+    "seconds": 178.7
+   }
+  },
+  "418": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9954379562043796,
+    "seconds": 0.5
+   },
+   "pick": "boundary",
+   "seconds_65": 4411.1,
+   "seconds_71": 7815.6,
+   "search": {
+    "pick": [
+     8e-06,
+     3
+    ],
+    "search": "keep-one",
+    "perfect_stock": 1,
+    "gated": false,
+    "result": [
+     8e-06,
+     3
+    ],
+    "seconds": 1056.7
+   }
+  },
+  "419": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.4
+   },
+   "pick": "repair65",
+   "seconds_65": 799.6,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     2.1e-05,
+     2
+    ],
+    "search": "keep-two",
+    "perfect_stock": 4,
+    "gated": false,
+    "result": [
+     1.1e-05,
+     2
+    ],
+    "seconds": 175.3
+   }
+  },
+  "420": {
+   "stages_run": 2,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9981751824817519,
+    "seconds": 0.7
+   },
+   "pick": "boundary",
+   "seconds_65": 2150.0,
+   "seconds_71": 2899.0,
+   "search": {
+    "pick": [
+     1e-06,
+     3
+    ],
+    "search": "keep-one",
+    "perfect_stock": 1,
+    "gated": false,
+    "result": [
+     1e-06,
+     3
+    ],
+    "seconds": 1197.8
+   }
+  },
+  "421": {
+   "stages_run": 2,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9990875912408759,
+    "seconds": 0.5
+   },
+   "pick": "pick68",
+   "seconds_65": 1906.4,
+   "seconds_71": 2651.8,
+   "search": {
+    "pick": [
+     1.6e-05,
+     2
+    ],
+    "search": "keep-one",
+    "perfect_stock": 5,
+    "gated": false,
+    "result": [
+     1.4e-05,
+     2
+    ],
+    "seconds": 1183.7
+   }
+  },
+  "422": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9963503649635036,
+    "seconds": 0.3
+   },
+   "pick": "pick68",
+   "seconds_65": 5541.7,
+   "seconds_71": 3621.7,
+   "search": {
+    "pick": [
+     1.5e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     3e-06,
+     3
+    ],
+    "seconds": 139.8
+   }
+  },
+  "423": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.4
+   },
+   "pick": "repair65",
+   "seconds_65": 844.7,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     3.3e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     6e-06,
+     3
+    ],
+    "seconds": 138.4
+   }
+  },
+  "424": {
+   "stages_run": 2,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.9
+   },
+   "pick": "repair65",
+   "seconds_65": 2477.9,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     2.7e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 5,
+    "gated": false,
+    "result": [
+     2e-06,
+     3
+    ],
+    "seconds": 172.9
+   }
+  },
+  "425": {
+   "stages_run": 1,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9990875912408759,
+    "seconds": 0.4
+   },
+   "pick": "boundary",
+   "seconds_65": 925.3,
+   "seconds_71": 2460.3,
+   "search": {
+    "pick": [
+     2.4e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     7e-06,
+     3
+    ],
+    "seconds": 160.6
+   }
+  },
+  "426": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.3
+   },
+   "pick": "repair65",
+   "seconds_65": 1012.8,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     2.7e-05,
+     2
+    ],
+    "search": "keep-two",
+    "perfect_stock": 159,
+    "gated": false,
+    "result": [
+     1e-05,
+     2
+    ],
+    "seconds": 421.5
+   }
+  },
+  "427": {
+   "stages_run": 1,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9990875912408759,
+    "seconds": 0.3
+   },
+   "pick": "boundary",
+   "seconds_65": 1017.5,
+   "seconds_71": 2727.4,
+   "search": {
+    "pick": [
+     1.3e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     4e-06,
+     3
+    ],
+    "seconds": 125.6
+   }
+  },
+  "428": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.6
+   },
+   "pick": "repair65",
+   "seconds_65": 1017.6,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     3.7e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 1,
+    "gated": true,
+    "result": [
+     1.6e-05,
+     3
+    ],
+    "seconds": 486.6
+   }
+  },
+  "429": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9917883211678832,
+    "seconds": 0.3
+   },
+   "pick": "boundary",
+   "seconds_65": 4768.1,
+   "seconds_71": 2992.0,
+   "search": {
+    "pick": [
+     1e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     7e-06,
+     3
+    ],
+    "seconds": 159.5
+   }
+  },
+  "430": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9972627737226277,
+    "seconds": 0.6
+   },
+   "pick": "boundary",
+   "seconds_65": 5000.3,
+   "seconds_71": 2659.1,
+   "search": {
+    "pick": [
+     1.5e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 0,
+    "gated": true,
+    "result": [
+     5e-06,
+     3
+    ],
+    "seconds": 1498.8000000000002
+   }
+  },
+  "431": {
+   "stages_run": 1,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9990875912408759,
+    "seconds": 0.5
+   },
+   "pick": "boundary",
+   "seconds_65": 968.1,
+   "seconds_71": 2567.4,
+   "search": {
+    "pick": [
+     9e-06,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     6e-06,
+     3
+    ],
+    "seconds": 168.9
+   }
+  },
+  "432": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9972627737226277,
+    "seconds": 0.5
+   },
+   "pick": "pick68",
+   "seconds_65": 5454.4,
+   "seconds_71": 3221.2,
+   "search": {
+    "pick": [
+     4e-06,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 4,
+    "gated": false,
+    "result": [
+     1.4e-05,
+     3
+    ],
+    "seconds": 166.2
+   }
+  },
+  "433": {
+   "stages_run": 3,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.4
+   },
+   "pick": "repair65",
+   "seconds_65": 4979.4,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     0.000259,
+     1
+    ],
+    "search": "keep-two",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     0.00027,
+     1
+    ],
+    "seconds": 155.8
+   }
+  },
+  "434": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9954379562043796,
+    "seconds": 0.3
+   },
+   "pick": "boundary",
+   "seconds_65": 4980.5,
+   "seconds_71": 8422.2,
+   "search": {
+    "pick": [
+     9.4e-05,
+     2
+    ],
+    "search": "keep-one",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     9.4e-05,
+     2
+    ],
+    "seconds": 1147.8
+   }
+  },
+  "435": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.4
+   },
+   "pick": "repair65",
+   "seconds_65": 813.2,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     3.4e-05,
+     0
+    ],
+    "search": "keep-two",
+    "perfect_stock": 97,
+    "gated": false,
+    "result": [
+     6e-06,
+     0
+    ],
+    "seconds": 580.5
+   }
+  },
+  "436": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.4
+   },
+   "pick": "repair65",
+   "seconds_65": 930.0,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     7e-06,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     1.1e-05,
+     3
+    ],
+    "seconds": 204.1
+   }
+  },
+  "437": {
+   "stages_run": 2,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9972627737226277,
+    "seconds": 0.5
+   },
+   "pick": "boundary",
+   "seconds_65": 2070.2,
+   "seconds_71": 1168.5,
+   "search": {
+    "pick": [
+     7e-06,
+     2
+    ],
+    "search": "keep-two",
+    "perfect_stock": 160,
+    "gated": false,
+    "result": [
+     8e-06,
+     2
+    ],
+    "seconds": 1074.4
+   }
+  },
+  "438": {
+   "stages_run": 1,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9990875912408759,
+    "seconds": 1.1
+   },
+   "pick": "boundary",
+   "seconds_65": 800.4,
+   "seconds_71": 901.9,
+   "search": {
+    "pick": [
+     9e-06,
+     2
+    ],
+    "search": "keep-two",
+    "perfect_stock": 159,
+    "gated": false,
+    "result": [
+     9e-06,
+     2
+    ],
+    "seconds": 1102.0
+   }
+  },
+  "439": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.6
+   },
+   "pick": "repair65",
+   "seconds_65": 976.9,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     2.6e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 1,
+    "gated": true,
+    "result": [
+     3.4e-05,
+     3
+    ],
+    "seconds": 1083.7
+   }
+  },
+  "440": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.4
+   },
+   "pick": "repair65",
+   "seconds_65": 756.9,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     0.000156,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     2e-06,
+     3
+    ],
+    "seconds": 184.6
+   }
+  },
+  "441": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.3
+   },
+   "pick": "repair65",
+   "seconds_65": 1089.4,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     9e-06,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     9e-06,
+     3
+    ],
+    "seconds": 186.2
+   }
+  },
+  "442": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9981751824817519,
+    "seconds": 0.3
+   },
+   "pick": "pick68",
+   "seconds_65": 4949.2,
+   "seconds_71": 7764.3,
+   "search": {
+    "pick": [
+     3.6e-05,
+     2
+    ],
+    "search": "keep-one",
+    "perfect_stock": 2,
+    "gated": false,
+    "result": [
+     1.1e-05,
+     3
+    ],
+    "seconds": 1066.4
+   }
+  },
+  "443": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.968978102189781,
+    "seconds": 0.3
+   },
+   "pick": "pick68",
+   "seconds_65": 4622.2,
+   "seconds_71": 2588.4,
+   "search": {
+    "pick": [
+     3.3e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 4,
+    "gated": false,
+    "result": [
+     8e-06,
+     3
+    ],
+    "seconds": 227.4
+   }
+  },
+  "444": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.6
+   },
+   "pick": "repair65",
+   "seconds_65": 953.8,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     0.000101,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 1,
+    "gated": true,
+    "result": [
+     8.4e-05,
+     3
+    ],
+    "seconds": 1643.6000000000001
+   }
+  },
+  "445": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9917883211678832,
+    "seconds": 0.6
+   },
+   "pick": "boundary",
+   "seconds_65": 3668.2,
+   "seconds_71": 2789.7,
+   "search": {
+    "pick": [
+     4e-06,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 5,
+    "gated": false,
+    "result": [
+     4e-06,
+     3
+    ],
+    "seconds": 235.0
+   }
+  },
+  "446": {
+   "stages_run": 3,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9972627737226277,
+    "seconds": 0.3
+   },
+   "pick": "boundary",
+   "seconds_65": 4894.4,
+   "seconds_71": 3111.9,
+   "search": {
+    "pick": [
+     7e-06,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 3,
+    "gated": false,
+    "result": [
+     2e-06,
+     3
+    ],
+    "seconds": 212.9
+   }
+  },
+  "447": {
+   "stages_run": 1,
+   "fits_65": false,
+   "refit": {
+    "practice_accuracy": 0.9881386861313869,
+    "seconds": 0.3
+   },
+   "pick": "pick68",
+   "seconds_65": 991.8,
+   "seconds_71": 1109.4,
+   "search": {
+    "pick": [
+     5e-05,
+     3
+    ],
+    "search": "keep-two",
+    "perfect_stock": 0,
+    "gated": true,
+    "result": [
+     2.7e-05,
+     3
+    ],
+    "seconds": 829.6
+   }
+  },
+  "448": {
+   "stages_run": 1,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.3
+   },
+   "pick": "repair65",
+   "seconds_65": 719.1,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     5.7e-05,
+     2
+    ],
+    "search": "keep-two",
+    "perfect_stock": 162,
+    "gated": false,
+    "result": [
+     3e-05,
+     3
+    ],
+    "seconds": 716.5
+   }
+  },
+  "449": {
+   "stages_run": 3,
+   "fits_65": true,
+   "refit": {
+    "practice_accuracy": 1.0,
+    "seconds": 0.3
+   },
+   "pick": "repair65",
+   "seconds_65": 4531.1,
+   "seconds_71": 0.0,
+   "search": {
+    "pick": [
+     0.000875,
+     0
+    ],
+    "search": "keep-two",
+    "perfect_stock": 7,
+    "gated": false,
+    "result": [
+     0.000726,
+     0
+    ],
+    "seconds": 190.2
+   }
+  }
+ }
+}

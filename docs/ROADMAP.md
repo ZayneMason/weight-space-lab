@@ -2233,6 +2233,27 @@ gate let through.
 **Cost.** CPU, about 75 to 85 core-hours: #65's stages at about 0.83 core-hours a case, #71's stage at about 1.3 on
 the roughly 19 cases that miss, and a search at about 0.15 to 0.3 a case.
 
+**Status (December 7): done; the rule fails, 47 of 50 under the line, so #71's stage returns to every case.**
+[GATED_PIPELINE.md](../experiments/locate-repair/GATED_PIPELINE.md): two of the three losses (433, 449) are cases
+where the refit fits and `repair65` started over the line; the third (415) ran #71's stage. The refit costs 0.006
+core-hours; the pipeline 75.9, against #118's inferred 78.0.
+
+## 120. Run #71's stage on the cases the gate let through in #119
+
+*Added December 7 after #119.*
+
+In #119 the gated pipeline ended under the line on 47 of 50, and two of the three losses (433 and 449) are among the
+23 cases where #65's refit fits every label, so #71's stage did not run. On those 23 of seeds 400 to 449, resume from
+#119's saved rows, run #71's stage and #81's gated pick, then the adopted search, and report under the line and exact
+against `repair65`'s results, with how many of the 50 #113's pipeline ends under the line on (the 27 that miss keep
+#119's results, since they already ran it). The rule, fixed before running: if #113's pipeline ends under the line on
+at least 48 of the 50, it stays the width-32 default and a narrower gate is tested only on fresh seeds; otherwise
+neither pipeline meets the 48 here, the two losses are cases #71's stage does not catch, and #121 compares the two
+pipelines' tallies over all 100 fresh cases before choosing between them.
+
+**Cost.** CPU, about 15 to 20 core-hours: #71's stage at about 0.47 core-hours a case on cases that fit (14.6 for 31
+in #118) and a search at about 0.2 to 0.3 a case.
+
 ## Posts the current results already support
 
 1. **"815 weights that beat PPO 20×: reproducing a hand-written Breakout network."**
